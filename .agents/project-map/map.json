@@ -1,0 +1,3249 @@
+{
+  "version": "1.0.0",
+  "project": {
+    "name": "peakyblinders",
+    "rootPath": "c:\\Users\\hsmov\\Desktop\\peakyblinders",
+    "frameworkHints": [
+      "Python"
+    ],
+    "analyzedAt": "2026-12-02T13:09:25.135Z",
+    "updatedAt": "2026-12-02T13:19:59.936Z",
+    "stats": {
+      "folders": 15,
+      "files": 58,
+      "components": 0,
+      "routes": 0,
+      "apiEndpoints": 0,
+      "models": 0,
+      "functions": 7,
+      "configs": 3,
+      "edges": 72
+    }
+  },
+  "folders": [
+    {
+      "path": ".",
+      "name": "peakyblinders",
+      "parent": null,
+      "fileCount": 8
+    },
+    {
+      "path": ".agent",
+      "name": ".agent",
+      "parent": ".",
+      "fileCount": 0
+    },
+    {
+      "path": ".agent/memory",
+      "name": "memory",
+      "parent": ".agent",
+      "fileCount": 1
+    },
+    {
+      "path": ".agents",
+      "name": ".agents",
+      "parent": ".",
+      "fileCount": 0
+    },
+    {
+      "path": "accessories",
+      "name": "accessories",
+      "parent": ".",
+      "fileCount": 1
+    },
+    {
+      "path": "gift-guide",
+      "name": "gift-guide",
+      "parent": ".",
+      "fileCount": 1
+    },
+    {
+      "path": "images",
+      "name": "images",
+      "parent": ".",
+      "fileCount": 39
+    },
+    {
+      "path": "men",
+      "name": "men",
+      "parent": ".",
+      "fileCount": 1
+    },
+    {
+      "path": "oversized",
+      "name": "oversized",
+      "parent": ".",
+      "fileCount": 1
+    },
+    {
+      "path": "product",
+      "name": "product",
+      "parent": ".",
+      "fileCount": 1
+    },
+    {
+      "path": "scripts",
+      "name": "scripts",
+      "parent": ".",
+      "fileCount": 1
+    },
+    {
+      "path": "search",
+      "name": "search",
+      "parent": ".",
+      "fileCount": 1
+    },
+    {
+      "path": "sweatshirts",
+      "name": "sweatshirts",
+      "parent": ".",
+      "fileCount": 1
+    },
+    {
+      "path": "t-shirts",
+      "name": "t-shirts",
+      "parent": ".",
+      "fileCount": 1
+    },
+    {
+      "path": "women",
+      "name": "women",
+      "parent": ".",
+      "fileCount": 1
+    }
+  ],
+  "files": {
+    ".agent/memory/project-map.md": {
+      "path": ".agent/memory/project-map.md",
+      "name": "project-map.md",
+      "dir": ".agent/memory",
+      "ext": ".md",
+      "language": "markdown",
+      "category": "doc",
+      "size": 1629,
+      "mtimeMs": 1796216951058,
+      "sha256": "1392feb657b9b5725c4bda8166c7f0b101bed12aee8ec355d1e83ea1809c9487",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    ".gitignore": {
+      "path": ".gitignore",
+      "name": ".gitignore",
+      "dir": ".",
+      "ext": "",
+      "language": "text",
+      "category": "config",
+      "size": 47,
+      "mtimeMs": 1796216951060,
+      "sha256": "628af03729efab72e0851eac18c18d085e44ca94b45c18b24136e60ab6a359c3",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "app.css": {
+      "path": "app.css",
+      "name": "app.css",
+      "dir": ".",
+      "ext": ".css",
+      "language": "css",
+      "category": "style",
+      "size": 61997,
+      "mtimeMs": 1796217401445,
+      "sha256": "3b3136af663f4de34400033b55c707c49505d921de8cb70012d72ac272cad489",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "app.js": {
+      "path": "app.js",
+      "name": "app.js",
+      "dir": ".",
+      "ext": ".js",
+      "language": "javascript",
+      "category": "logic",
+      "size": 52900,
+      "mtimeMs": 1796216951064,
+      "sha256": "4b230063cf1204cca726c4a27bc722ef4476c52b6b3788be9eb1e1caf9cd40ff",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "renders": [],
+      "calls": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": []
+    },
+    "images/img-01-peaky-blinders.png": {
+      "path": "images/img-01-peaky-blinders.png",
+      "name": "img-01-peaky-blinders.png",
+      "dir": "images",
+      "ext": ".png",
+      "language": "png",
+      "category": "other",
+      "size": 36936,
+      "mtimeMs": 1796216951066,
+      "sha256": "e1df02b03f0c887d5983f560bc2e342615f4b235815b6910182f180c72741cb1",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-02-peaky-blinders-apparel.png": {
+      "path": "images/img-02-peaky-blinders-apparel.png",
+      "name": "img-02-peaky-blinders-apparel.png",
+      "dir": "images",
+      "ext": ".png",
+      "language": "png",
+      "category": "other",
+      "size": 217826,
+      "mtimeMs": 1796216951069,
+      "sha256": "bb5cac010b4156410be82d4855967804800c6d440f542cd8d462337d59eea244",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-03.png": {
+      "path": "images/img-03.png",
+      "name": "img-03.png",
+      "dir": "images",
+      "ext": ".png",
+      "language": "png",
+      "category": "other",
+      "size": 60016,
+      "mtimeMs": 1796216951071,
+      "sha256": "b8f83a7a44579899a6207aceac81cc1cd2e56fbdbe64bbb28fe5ff447b7638c5",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-04.png": {
+      "path": "images/img-04.png",
+      "name": "img-04.png",
+      "dir": "images",
+      "ext": ".png",
+      "language": "png",
+      "category": "other",
+      "size": 48564,
+      "mtimeMs": 1796216951072,
+      "sha256": "514a04703ec543f3b0fadcd72eb6d547ec5502144f715779ad7fec093c543516",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-05.png": {
+      "path": "images/img-05.png",
+      "name": "img-05.png",
+      "dir": "images",
+      "ext": ".png",
+      "language": "png",
+      "category": "other",
+      "size": 32308,
+      "mtimeMs": 1796216951073,
+      "sha256": "b0cc3af5bf9b9a2308d8eab2a62f2871704cd4fe71635a90a8ac509b80d2304d",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-06.png": {
+      "path": "images/img-06.png",
+      "name": "img-06.png",
+      "dir": "images",
+      "ext": ".png",
+      "language": "png",
+      "category": "other",
+      "size": 49094,
+      "mtimeMs": 1796216951074,
+      "sha256": "5c170ba6dc1d643599ceeba02ff6de681e06322770ff79cefd01aa486c7437db",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-07-peaky-blinders-christmas-jumpe.jpg": {
+      "path": "images/img-07-peaky-blinders-christmas-jumpe.jpg",
+      "name": "img-07-peaky-blinders-christmas-jumpe.jpg",
+      "dir": "images",
+      "ext": ".jpg",
+      "language": "jpg",
+      "category": "other",
+      "size": 45472,
+      "mtimeMs": 1796216951075,
+      "sha256": "3ac79d917697c1ec13203e3d5f62b9b27032b620c48fbc35375db98385567f41",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-08-no-f-king-fighting-hoodie.jpg": {
+      "path": "images/img-08-no-f-king-fighting-hoodie.jpg",
+      "name": "img-08-no-f-king-fighting-hoodie.jpg",
+      "dir": "images",
+      "ext": ".jpg",
+      "language": "jpg",
+      "category": "other",
+      "size": 33736,
+      "mtimeMs": 1796216951076,
+      "sha256": "1b0cd894f4489335e2d40d37dc4e51432bf257c44fcbfe328493a66407e414eb",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-09-peaky-blinders-winter-jumper.jpg": {
+      "path": "images/img-09-peaky-blinders-winter-jumper.jpg",
+      "name": "img-09-peaky-blinders-winter-jumper.jpg",
+      "dir": "images",
+      "ext": ".jpg",
+      "language": "jpg",
+      "category": "other",
+      "size": 56182,
+      "mtimeMs": 1796216951078,
+      "sha256": "c6fbdde8e6e3758881ec2b80ad6c74bd6b307560ccc0a1432149e842ec79d270",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-10-small-heath-t-shirt.jpg": {
+      "path": "images/img-10-small-heath-t-shirt.jpg",
+      "name": "img-10-small-heath-t-shirt.jpg",
+      "dir": "images",
+      "ext": ".jpg",
+      "language": "jpg",
+      "category": "other",
+      "size": 35406,
+      "mtimeMs": 1796216951079,
+      "sha256": "542ce6f538b394669ef7aebe3cdd43a9ea987153ca52375095952af0cefb42fc",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-11-final-notes-hoodie.jpg": {
+      "path": "images/img-11-final-notes-hoodie.jpg",
+      "name": "img-11-final-notes-hoodie.jpg",
+      "dir": "images",
+      "ext": ".jpg",
+      "language": "jpg",
+      "category": "other",
+      "size": 46224,
+      "mtimeMs": 1796216951080,
+      "sha256": "31158578cf863976e3cec7665cde7a8725b92546e07a441eb3ef0558c24f4688",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-12-king-of-hearts-limted-edition-.jpg": {
+      "path": "images/img-12-king-of-hearts-limted-edition-.jpg",
+      "name": "img-12-king-of-hearts-limted-edition-.jpg",
+      "dir": "images",
+      "ext": ".jpg",
+      "language": "jpg",
+      "category": "other",
+      "size": 30864,
+      "mtimeMs": 1796216951081,
+      "sha256": "bb056d5c4b7ce5455c3a78c4f4c195daa5b676125b46157b63c9d22683d32b3f",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-13-the-streets-belong-to-us-t-shi.jpg": {
+      "path": "images/img-13-the-streets-belong-to-us-t-shi.jpg",
+      "name": "img-13-the-streets-belong-to-us-t-shi.jpg",
+      "dir": "images",
+      "ext": ".jpg",
+      "language": "jpg",
+      "category": "other",
+      "size": 50796,
+      "mtimeMs": 1796216951082,
+      "sha256": "ef53dadce1e344191362e65a501fb3e20b56ca11b1bf6b52d6cc82a868f46fe1",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-14-the-garrison-tavern-oversized-.png": {
+      "path": "images/img-14-the-garrison-tavern-oversized-.png",
+      "name": "img-14-the-garrison-tavern-oversized-.png",
+      "dir": "images",
+      "ext": ".png",
+      "language": "png",
+      "category": "other",
+      "size": 52158,
+      "mtimeMs": 1796216951083,
+      "sha256": "0086f3c4abb475c52f532f1ead26c06af3a61d10acc20a651759d4594d0ba85a",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-15-solomons-bakery-oversized-swea.png": {
+      "path": "images/img-15-solomons-bakery-oversized-swea.png",
+      "name": "img-15-solomons-bakery-oversized-swea.png",
+      "dir": "images",
+      "ext": ".png",
+      "language": "png",
+      "category": "other",
+      "size": 29836,
+      "mtimeMs": 1796216951084,
+      "sha256": "547c3a610fb3baaeaf69e6849e439f6e14f2d42704f4c8119c66ee18ce8e759e",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-16-bleak-midwinter-oversized-swea.png": {
+      "path": "images/img-16-bleak-midwinter-oversized-swea.png",
+      "name": "img-16-bleak-midwinter-oversized-swea.png",
+      "dir": "images",
+      "ext": ".png",
+      "language": "png",
+      "category": "other",
+      "size": 26938,
+      "mtimeMs": 1796216951085,
+      "sha256": "00d670b6679e629ff4c85794fad806e8037e48bc23238508c1fee7b4161fcae5",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-17-the-streets-belong-to-us-t-shi.png": {
+      "path": "images/img-17-the-streets-belong-to-us-t-shi.png",
+      "name": "img-17-the-streets-belong-to-us-t-shi.png",
+      "dir": "images",
+      "ext": ".png",
+      "language": "png",
+      "category": "other",
+      "size": 12140,
+      "mtimeMs": 1796216951085,
+      "sha256": "ab0a95a57e753425b8918a8a6e3aa070a098f1066b58ebf053e08dfabae21ac3",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-18-take-over-t-shirt.png": {
+      "path": "images/img-18-take-over-t-shirt.png",
+      "name": "img-18-take-over-t-shirt.png",
+      "dir": "images",
+      "ext": ".png",
+      "language": "png",
+      "category": "other",
+      "size": 15968,
+      "mtimeMs": 1796216951087,
+      "sha256": "4d6d45721d7c86e91be7f2eb639b421b45522af070e510ad74cd9d8347b5995d",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-19-no-f-king-fighting-hoodie.png": {
+      "path": "images/img-19-no-f-king-fighting-hoodie.png",
+      "name": "img-19-no-f-king-fighting-hoodie.png",
+      "dir": "images",
+      "ext": ".png",
+      "language": "png",
+      "category": "other",
+      "size": 22436,
+      "mtimeMs": 1796216951088,
+      "sha256": "29b25ffbbed4e2e6a9577efb2520e164e01fa7f8a30f983873bf83732b49a4a5",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-20-peaky-blinders-bakerboy-hoodie.png": {
+      "path": "images/img-20-peaky-blinders-bakerboy-hoodie.png",
+      "name": "img-20-peaky-blinders-bakerboy-hoodie.png",
+      "dir": "images",
+      "ext": ".png",
+      "language": "png",
+      "category": "other",
+      "size": 35944,
+      "mtimeMs": 1796216951089,
+      "sha256": "89cd0196f0d0f5876f3545a4c95b9c0bc3bf42cbfbdb5301761f858b967fa6db",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-21-king-of-hearts-t-shirt.png": {
+      "path": "images/img-21-king-of-hearts-t-shirt.png",
+      "name": "img-21-king-of-hearts-t-shirt.png",
+      "dir": "images",
+      "ext": ".png",
+      "language": "png",
+      "category": "other",
+      "size": 10646,
+      "mtimeMs": 1796216951090,
+      "sha256": "10648aab7a61893f373e3b1a46d28cffc859268b13cd7f117c0d0816dacd8cf7",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-22-bleak-midwinter-t-shirt.png": {
+      "path": "images/img-22-bleak-midwinter-t-shirt.png",
+      "name": "img-22-bleak-midwinter-t-shirt.png",
+      "dir": "images",
+      "ext": ".png",
+      "language": "png",
+      "category": "other",
+      "size": 13086,
+      "mtimeMs": 1796216951090,
+      "sha256": "ecfd171c68f31f4850ef0a3f7591929a503909d44b38248b07b725e54cc51c81",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-23-solomons-bakery-t-shirt.png": {
+      "path": "images/img-23-solomons-bakery-t-shirt.png",
+      "name": "img-23-solomons-bakery-t-shirt.png",
+      "dir": "images",
+      "ext": ".png",
+      "language": "png",
+      "category": "other",
+      "size": 17562,
+      "mtimeMs": 1796216951091,
+      "sha256": "7d5e65e74f1ec05746a5a150c3f29771d9db0be4147bef43c6b2173c336156d8",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-24-letter-to-tom-shelby-t-shirt.png": {
+      "path": "images/img-24-letter-to-tom-shelby-t-shirt.png",
+      "name": "img-24-letter-to-tom-shelby-t-shirt.png",
+      "dir": "images",
+      "ext": ".png",
+      "language": "png",
+      "category": "other",
+      "size": 7620,
+      "mtimeMs": 1796216951091,
+      "sha256": "bcda14e25f0702925786d7d38f278e534e8f38b5e8eeb663b6024d0377c35cdc",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-25.jpg": {
+      "path": "images/img-25.jpg",
+      "name": "img-25.jpg",
+      "dir": "images",
+      "ext": ".jpg",
+      "language": "jpg",
+      "category": "other",
+      "size": 46976,
+      "mtimeMs": 1796216951093,
+      "sha256": "38ce7f52e9db5dd5a738cc167b188513f5cd55f484bca87b691048d2a6b799a7",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-26.jpg": {
+      "path": "images/img-26.jpg",
+      "name": "img-26.jpg",
+      "dir": "images",
+      "ext": ".jpg",
+      "language": "jpg",
+      "category": "other",
+      "size": 51150,
+      "mtimeMs": 1796216951094,
+      "sha256": "2c8bd37e965423da205ffec9db43890e57fe2d60fa92d7b8557ce386b1ce43bb",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-27.jpg": {
+      "path": "images/img-27.jpg",
+      "name": "img-27.jpg",
+      "dir": "images",
+      "ext": ".jpg",
+      "language": "jpg",
+      "category": "other",
+      "size": 60988,
+      "mtimeMs": 1796216951095,
+      "sha256": "b5f6c29e6d06ee419a40edaef8978a4a300c05fbfcfe31ef49a876aa4a32b903",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-28.jpg": {
+      "path": "images/img-28.jpg",
+      "name": "img-28.jpg",
+      "dir": "images",
+      "ext": ".jpg",
+      "language": "jpg",
+      "category": "other",
+      "size": 20464,
+      "mtimeMs": 1796216951095,
+      "sha256": "7aab8099597c6ac2c2d7347d100829ad7b25d54586e18bbbc6ac1bccef8553eb",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-29-banner.jpg": {
+      "path": "images/img-29-banner.jpg",
+      "name": "img-29-banner.jpg",
+      "dir": "images",
+      "ext": ".jpg",
+      "language": "jpg",
+      "category": "other",
+      "size": 347248,
+      "mtimeMs": 1796216951098,
+      "sha256": "bc87481b8be49ec5f404284ef7e4fc2f85211a9171651f951a9ee52a9bc02e80",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-30-men-s-bestsellers.jpg": {
+      "path": "images/img-30-men-s-bestsellers.jpg",
+      "name": "img-30-men-s-bestsellers.jpg",
+      "dir": "images",
+      "ext": ".jpg",
+      "language": "jpg",
+      "category": "other",
+      "size": 43626,
+      "mtimeMs": 1796216951098,
+      "sha256": "ffd5df95ceee8d7f76df2c6a19b92e2c03ffc24a8f7fd5a7c091b065aeb7ccb1",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-31-women-s-bestsellers.jpg": {
+      "path": "images/img-31-women-s-bestsellers.jpg",
+      "name": "img-31-women-s-bestsellers.jpg",
+      "dir": "images",
+      "ext": ".jpg",
+      "language": "jpg",
+      "category": "other",
+      "size": 49788,
+      "mtimeMs": 1796216951100,
+      "sha256": "456ba06f635a3c861f70561211e9cae978234265ae8f06f62b8cdeeb810fa83a",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-32-oversized-collection.png": {
+      "path": "images/img-32-oversized-collection.png",
+      "name": "img-32-oversized-collection.png",
+      "dir": "images",
+      "ext": ".png",
+      "language": "png",
+      "category": "other",
+      "size": 43012,
+      "mtimeMs": 1796216951100,
+      "sha256": "c38a7393b589b099ee4668e3c4956f4d0c8b1c7ba77a003daf6c30f788a9e2a5",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-33-shop-gifts.jpg": {
+      "path": "images/img-33-shop-gifts.jpg",
+      "name": "img-33-shop-gifts.jpg",
+      "dir": "images",
+      "ext": ".jpg",
+      "language": "jpg",
+      "category": "other",
+      "size": 19536,
+      "mtimeMs": 1796216951101,
+      "sha256": "7f279155cdfae58a05ef80f09327cea48d01a65b033bb38914b2a23eed7c3b94",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-34-banner.jpg": {
+      "path": "images/img-34-banner.jpg",
+      "name": "img-34-banner.jpg",
+      "dir": "images",
+      "ext": ".jpg",
+      "language": "jpg",
+      "category": "other",
+      "size": 152062,
+      "mtimeMs": 1796216951103,
+      "sha256": "c9444e2effb5d405d0ffc142efbda0e53b322e7a8db3500a8c7e6bd3fb04ea60",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-35-king-of-hearts-backprint.png": {
+      "path": "images/img-35-king-of-hearts-backprint.png",
+      "name": "img-35-king-of-hearts-backprint.png",
+      "dir": "images",
+      "ext": ".png",
+      "language": "png",
+      "category": "other",
+      "size": 41922,
+      "mtimeMs": 1796216951103,
+      "sha256": "b0af39005e785dc53d2785537a778fabd6802bd488d7f0ac3a220c03eda1319b",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-36-shelby-co-ltd-t-shirt.png": {
+      "path": "images/img-36-shelby-co-ltd-t-shirt.png",
+      "name": "img-36-shelby-co-ltd-t-shirt.png",
+      "dir": "images",
+      "ext": ".png",
+      "language": "png",
+      "category": "other",
+      "size": 54719,
+      "mtimeMs": 1796216951105,
+      "sha256": "acc72f5bfce0530a000fd75710f77cd5e6ca383be781002c5b66c9aaa23a7d55",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-37-garrison-tavern-flat.png": {
+      "path": "images/img-37-garrison-tavern-flat.png",
+      "name": "img-37-garrison-tavern-flat.png",
+      "dir": "images",
+      "ext": ".png",
+      "language": "png",
+      "category": "other",
+      "size": 45821,
+      "mtimeMs": 1796216951107,
+      "sha256": "d2696109464d7d6e168336dc9c1901027fd8583bd06f68233e433825beb48c7e",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-38-winter-jumper-flat.png": {
+      "path": "images/img-38-winter-jumper-flat.png",
+      "name": "img-38-winter-jumper-flat.png",
+      "dir": "images",
+      "ext": ".png",
+      "language": "png",
+      "category": "other",
+      "size": 107185,
+      "mtimeMs": 1796216951109,
+      "sha256": "7f2d560be806e33810eeeddc4300cc76132be665fc98462c565246a719e92be8",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "images/img-39-small-heath-flat.png": {
+      "path": "images/img-39-small-heath-flat.png",
+      "name": "img-39-small-heath-flat.png",
+      "dir": "images",
+      "ext": ".png",
+      "language": "png",
+      "category": "other",
+      "size": 53831,
+      "mtimeMs": 1796216951110,
+      "sha256": "c9654a07616219662ac9e1da40b5ae31974cec1129bd4be044d19bc420bcc90f",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "new_products.json": {
+      "path": "new_products.json",
+      "name": "new_products.json",
+      "dir": ".",
+      "ext": ".json",
+      "language": "json",
+      "category": "config",
+      "size": 307586,
+      "mtimeMs": 1796216951116,
+      "sha256": "f30397aa63c6a80252f2dace8031d242f7c3a1dd95f0035de6d13ccbe8748574",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "configSummary": {
+        "kind": "json"
+      },
+      "models": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "renders": []
+    },
+    "product/index.html": {
+      "path": "product/index.html",
+      "name": "index.html",
+      "dir": "product",
+      "ext": ".html",
+      "language": "html",
+      "category": "logic",
+      "size": 42550,
+      "mtimeMs": 1796217561019,
+      "sha256": "bf30aaaee43f1e22942155582b8466ea394de08acc0cdc2ca121ca044d9c464f",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "products-data.js": {
+      "path": "products-data.js",
+      "name": "products-data.js",
+      "dir": ".",
+      "ext": ".js",
+      "language": "javascript",
+      "category": "logic",
+      "size": 1047453,
+      "mtimeMs": 1796216951124,
+      "sha256": "81d99c536534ce3448a59e0d7c3e08af6b68526fbc9b734dd03cc465190e7c3e",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "renders": [],
+      "calls": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": []
+    },
+    "products.json": {
+      "path": "products.json",
+      "name": "products.json",
+      "dir": ".",
+      "ext": ".json",
+      "language": "json",
+      "category": "config",
+      "size": 1047421,
+      "mtimeMs": 1796216951129,
+      "sha256": "7b3c6b9f793ec893f9b835e44283c67effd120714d7d02102f4f9acd3d7cc722",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "configSummary": {
+        "kind": "json"
+      },
+      "models": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "renders": []
+    },
+    "scripts/scrape_new_products.py": {
+      "path": "scripts/scrape_new_products.py",
+      "name": "scrape_new_products.py",
+      "dir": "scripts",
+      "ext": ".py",
+      "language": "python",
+      "category": "logic",
+      "size": 5200,
+      "mtimeMs": 1796216951132,
+      "sha256": "aa0b13fa3a2d15af3795debea9579cc207c9283377288cb42915c2c682b7bf5a",
+      "imports": [
+        {
+          "specifier": "urllib.request",
+          "line": 1,
+          "kind": "import"
+        },
+        {
+          "specifier": "json",
+          "line": 2,
+          "kind": "import"
+        },
+        {
+          "specifier": "concurrent.futures",
+          "line": 3,
+          "kind": "import"
+        },
+        {
+          "specifier": "datetime",
+          "names": [
+            "datetime"
+          ],
+          "line": 4,
+          "kind": "from"
+        }
+      ],
+      "exports": [
+        "fetch_json",
+        "map_category",
+        "main"
+      ],
+      "symbols": [
+        {
+          "name": "fetch_json",
+          "kind": "function",
+          "line": 10,
+          "endLine": 13,
+          "async": false,
+          "exported": true,
+          "decorators": []
+        },
+        {
+          "name": "map_category",
+          "kind": "function",
+          "line": 15,
+          "endLine": 22,
+          "async": false,
+          "exported": true,
+          "decorators": []
+        },
+        {
+          "name": "main",
+          "kind": "function",
+          "line": 24,
+          "endLine": 141,
+          "async": false,
+          "exported": true,
+          "decorators": []
+        }
+      ],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "server.py": {
+      "path": "server.py",
+      "name": "server.py",
+      "dir": ".",
+      "ext": ".py",
+      "language": "python",
+      "category": "logic",
+      "size": 4425,
+      "mtimeMs": 1796216951134,
+      "sha256": "70767dd842555ef2145ccffb7e5e154f84cef9818d0abf803439413ee5893c54",
+      "imports": [
+        {
+          "specifier": "json",
+          "line": 1,
+          "kind": "import"
+        },
+        {
+          "specifier": "os",
+          "line": 2,
+          "kind": "import"
+        },
+        {
+          "specifier": "sqlite3",
+          "line": 3,
+          "kind": "import"
+        },
+        {
+          "specifier": "http.server",
+          "names": [
+            "SimpleHTTPRequestHandler",
+            "ThreadingHTTPServer"
+          ],
+          "line": 4,
+          "kind": "from"
+        },
+        {
+          "specifier": "urllib.parse",
+          "names": [
+            "parse_qs",
+            "urlparse"
+          ],
+          "line": 5,
+          "kind": "from"
+        }
+      ],
+      "exports": [
+        "init_db",
+        "StoreRequestHandler",
+        "StoreRequestHandler.send_json",
+        "StoreRequestHandler.do_GET",
+        "StoreRequestHandler.do_POST"
+      ],
+      "symbols": [
+        {
+          "name": "init_db",
+          "kind": "function",
+          "line": 10,
+          "endLine": 25,
+          "async": false,
+          "exported": true,
+          "decorators": []
+        },
+        {
+          "name": "StoreRequestHandler",
+          "kind": "class",
+          "line": 28,
+          "endLine": 104,
+          "bases": [
+            "SimpleHTTPRequestHandler"
+          ],
+          "exported": true
+        },
+        {
+          "name": "StoreRequestHandler.send_json",
+          "kind": "method",
+          "line": 29,
+          "endLine": 36,
+          "exported": true
+        },
+        {
+          "name": "StoreRequestHandler.do_GET",
+          "kind": "method",
+          "line": 38,
+          "endLine": 66,
+          "exported": true
+        },
+        {
+          "name": "StoreRequestHandler.do_POST",
+          "kind": "method",
+          "line": 68,
+          "endLine": 104,
+          "exported": true
+        }
+      ],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "accessories/index.html": {
+      "path": "accessories/index.html",
+      "name": "index.html",
+      "dir": "accessories",
+      "ext": ".html",
+      "language": "html",
+      "category": "logic",
+      "size": 44112,
+      "mtimeMs": 1796217526988,
+      "sha256": "12eddacce93ce4a942adb29753fec5dae066a8f27bc301e4e21d5d4c185a3f76",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "gift-guide/index.html": {
+      "path": "gift-guide/index.html",
+      "name": "index.html",
+      "dir": "gift-guide",
+      "ext": ".html",
+      "language": "html",
+      "category": "logic",
+      "size": 44124,
+      "mtimeMs": 1796217526993,
+      "sha256": "28c52e608a9bf328558924aa02117a0ecbba1d329d398e6a013f8181d5364985",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "index.html": {
+      "path": "index.html",
+      "name": "index.html",
+      "dir": ".",
+      "ext": ".html",
+      "language": "html",
+      "category": "logic",
+      "size": 51364,
+      "mtimeMs": 1796217526923,
+      "sha256": "a67e932dd7b4537a562b3ba458b2fbbcdd1c37670fb0398195a931b4066c736c",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "men/index.html": {
+      "path": "men/index.html",
+      "name": "index.html",
+      "dir": "men",
+      "ext": ".html",
+      "language": "html",
+      "category": "logic",
+      "size": 44080,
+      "mtimeMs": 1796217526934,
+      "sha256": "ce59720248d5f690fb45654c0ad0097f5860132a7a5111f9d0ddea803568d896",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "oversized/index.html": {
+      "path": "oversized/index.html",
+      "name": "index.html",
+      "dir": "oversized",
+      "ext": ".html",
+      "language": "html",
+      "category": "logic",
+      "size": 45060,
+      "mtimeMs": 1796217526984,
+      "sha256": "ef1140d0f5498755e7d7b515d7fe820d3bc62887ef9d794e6a69a2deea2b6031",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "search/index.html": {
+      "path": "search/index.html",
+      "name": "index.html",
+      "dir": "search",
+      "ext": ".html",
+      "language": "html",
+      "category": "logic",
+      "size": 36264,
+      "mtimeMs": 1796217527020,
+      "sha256": "e7cc2ed0ca3788e71311c4e3c079f6cd697a4394ab18c742e329617812d9e020",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "sweatshirts/index.html": {
+      "path": "sweatshirts/index.html",
+      "name": "index.html",
+      "dir": "sweatshirts",
+      "ext": ".html",
+      "language": "html",
+      "category": "logic",
+      "size": 44147,
+      "mtimeMs": 1796217526972,
+      "sha256": "d04f66a66945e27ee17e37c9776c3a51406cb24306995fc6cfb602b1d6d6045a",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "t-shirts/index.html": {
+      "path": "t-shirts/index.html",
+      "name": "index.html",
+      "dir": "t-shirts",
+      "ext": ".html",
+      "language": "html",
+      "category": "logic",
+      "size": 44770,
+      "mtimeMs": 1796217526967,
+      "sha256": "003988ea03e94ba4a6360d431fe95cfd3f1c1d01a7f2ddf500db98468b38f7d5",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "women/index.html": {
+      "path": "women/index.html",
+      "name": "index.html",
+      "dir": "women",
+      "ext": ".html",
+      "language": "html",
+      "category": "logic",
+      "size": 44115,
+      "mtimeMs": 1796217526961,
+      "sha256": "9173dc055559f1b46f3b70ff9a117760b1c3593e261acbc3f59079222ff3093f",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    }
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "folder:.",
+        "kind": "folder",
+        "label": "peakyblinders",
+        "filePath": ".",
+        "line": 1,
+        "group": "structure",
+        "meta": {
+          "fileCount": 8,
+          "parent": null
+        }
+      },
+      {
+        "id": "folder:.agent",
+        "kind": "folder",
+        "label": ".agent",
+        "filePath": ".agent",
+        "line": 1,
+        "group": "structure",
+        "meta": {
+          "fileCount": 0,
+          "parent": "."
+        }
+      },
+      {
+        "id": "folder:.agent/memory",
+        "kind": "folder",
+        "label": "memory",
+        "filePath": ".agent/memory",
+        "line": 1,
+        "group": "structure",
+        "meta": {
+          "fileCount": 1,
+          "parent": ".agent"
+        }
+      },
+      {
+        "id": "folder:.agents",
+        "kind": "folder",
+        "label": ".agents",
+        "filePath": ".agents",
+        "line": 1,
+        "group": "structure",
+        "meta": {
+          "fileCount": 0,
+          "parent": "."
+        }
+      },
+      {
+        "id": "folder:accessories",
+        "kind": "folder",
+        "label": "accessories",
+        "filePath": "accessories",
+        "line": 1,
+        "group": "structure",
+        "meta": {
+          "fileCount": 1,
+          "parent": "."
+        }
+      },
+      {
+        "id": "folder:gift-guide",
+        "kind": "folder",
+        "label": "gift-guide",
+        "filePath": "gift-guide",
+        "line": 1,
+        "group": "structure",
+        "meta": {
+          "fileCount": 1,
+          "parent": "."
+        }
+      },
+      {
+        "id": "folder:images",
+        "kind": "folder",
+        "label": "images",
+        "filePath": "images",
+        "line": 1,
+        "group": "structure",
+        "meta": {
+          "fileCount": 39,
+          "parent": "."
+        }
+      },
+      {
+        "id": "folder:men",
+        "kind": "folder",
+        "label": "men",
+        "filePath": "men",
+        "line": 1,
+        "group": "structure",
+        "meta": {
+          "fileCount": 1,
+          "parent": "."
+        }
+      },
+      {
+        "id": "folder:oversized",
+        "kind": "folder",
+        "label": "oversized",
+        "filePath": "oversized",
+        "line": 1,
+        "group": "structure",
+        "meta": {
+          "fileCount": 1,
+          "parent": "."
+        }
+      },
+      {
+        "id": "folder:product",
+        "kind": "folder",
+        "label": "product",
+        "filePath": "product",
+        "line": 1,
+        "group": "structure",
+        "meta": {
+          "fileCount": 1,
+          "parent": "."
+        }
+      },
+      {
+        "id": "folder:scripts",
+        "kind": "folder",
+        "label": "scripts",
+        "filePath": "scripts",
+        "line": 1,
+        "group": "structure",
+        "meta": {
+          "fileCount": 1,
+          "parent": "."
+        }
+      },
+      {
+        "id": "folder:search",
+        "kind": "folder",
+        "label": "search",
+        "filePath": "search",
+        "line": 1,
+        "group": "structure",
+        "meta": {
+          "fileCount": 1,
+          "parent": "."
+        }
+      },
+      {
+        "id": "folder:sweatshirts",
+        "kind": "folder",
+        "label": "sweatshirts",
+        "filePath": "sweatshirts",
+        "line": 1,
+        "group": "structure",
+        "meta": {
+          "fileCount": 1,
+          "parent": "."
+        }
+      },
+      {
+        "id": "folder:t-shirts",
+        "kind": "folder",
+        "label": "t-shirts",
+        "filePath": "t-shirts",
+        "line": 1,
+        "group": "structure",
+        "meta": {
+          "fileCount": 1,
+          "parent": "."
+        }
+      },
+      {
+        "id": "folder:women",
+        "kind": "folder",
+        "label": "women",
+        "filePath": "women",
+        "line": 1,
+        "group": "structure",
+        "meta": {
+          "fileCount": 1,
+          "parent": "."
+        }
+      },
+      {
+        "id": "file:.agent/memory/project-map.md",
+        "kind": "doc",
+        "label": "project-map.md",
+        "filePath": ".agent/memory/project-map.md",
+        "line": 1,
+        "endLine": 1,
+        "group": "doc",
+        "meta": {
+          "language": "markdown",
+          "size": 1629,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:.gitignore",
+        "kind": "config",
+        "label": ".gitignore",
+        "filePath": ".gitignore",
+        "line": 1,
+        "endLine": 1,
+        "group": "config",
+        "meta": {
+          "language": "text",
+          "size": 47,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:accessories/index.html",
+        "kind": "logic",
+        "label": "index.html",
+        "filePath": "accessories/index.html",
+        "line": 1,
+        "endLine": 1,
+        "group": "logic",
+        "meta": {
+          "language": "html",
+          "size": 44112,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:app.css",
+        "kind": "style",
+        "label": "app.css",
+        "filePath": "app.css",
+        "line": 1,
+        "endLine": 1,
+        "group": "style",
+        "meta": {
+          "language": "css",
+          "size": 61997,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:app.js",
+        "kind": "logic",
+        "label": "app.js",
+        "filePath": "app.js",
+        "line": 1,
+        "endLine": 1,
+        "group": "logic",
+        "meta": {
+          "language": "javascript",
+          "size": 52900,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:gift-guide/index.html",
+        "kind": "logic",
+        "label": "index.html",
+        "filePath": "gift-guide/index.html",
+        "line": 1,
+        "endLine": 1,
+        "group": "logic",
+        "meta": {
+          "language": "html",
+          "size": 44124,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-01-peaky-blinders.png",
+        "kind": "file",
+        "label": "img-01-peaky-blinders.png",
+        "filePath": "images/img-01-peaky-blinders.png",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "png",
+          "size": 36936,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-02-peaky-blinders-apparel.png",
+        "kind": "file",
+        "label": "img-02-peaky-blinders-apparel.png",
+        "filePath": "images/img-02-peaky-blinders-apparel.png",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "png",
+          "size": 217826,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-03.png",
+        "kind": "file",
+        "label": "img-03.png",
+        "filePath": "images/img-03.png",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "png",
+          "size": 60016,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-04.png",
+        "kind": "file",
+        "label": "img-04.png",
+        "filePath": "images/img-04.png",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "png",
+          "size": 48564,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-05.png",
+        "kind": "file",
+        "label": "img-05.png",
+        "filePath": "images/img-05.png",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "png",
+          "size": 32308,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-06.png",
+        "kind": "file",
+        "label": "img-06.png",
+        "filePath": "images/img-06.png",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "png",
+          "size": 49094,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-07-peaky-blinders-christmas-jumpe.jpg",
+        "kind": "file",
+        "label": "img-07-peaky-blinders-christmas-jumpe.jpg",
+        "filePath": "images/img-07-peaky-blinders-christmas-jumpe.jpg",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "jpg",
+          "size": 45472,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-08-no-f-king-fighting-hoodie.jpg",
+        "kind": "file",
+        "label": "img-08-no-f-king-fighting-hoodie.jpg",
+        "filePath": "images/img-08-no-f-king-fighting-hoodie.jpg",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "jpg",
+          "size": 33736,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-09-peaky-blinders-winter-jumper.jpg",
+        "kind": "file",
+        "label": "img-09-peaky-blinders-winter-jumper.jpg",
+        "filePath": "images/img-09-peaky-blinders-winter-jumper.jpg",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "jpg",
+          "size": 56182,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-10-small-heath-t-shirt.jpg",
+        "kind": "file",
+        "label": "img-10-small-heath-t-shirt.jpg",
+        "filePath": "images/img-10-small-heath-t-shirt.jpg",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "jpg",
+          "size": 35406,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-11-final-notes-hoodie.jpg",
+        "kind": "file",
+        "label": "img-11-final-notes-hoodie.jpg",
+        "filePath": "images/img-11-final-notes-hoodie.jpg",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "jpg",
+          "size": 46224,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-12-king-of-hearts-limted-edition-.jpg",
+        "kind": "file",
+        "label": "img-12-king-of-hearts-limted-edition-.jpg",
+        "filePath": "images/img-12-king-of-hearts-limted-edition-.jpg",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "jpg",
+          "size": 30864,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-13-the-streets-belong-to-us-t-shi.jpg",
+        "kind": "file",
+        "label": "img-13-the-streets-belong-to-us-t-shi.jpg",
+        "filePath": "images/img-13-the-streets-belong-to-us-t-shi.jpg",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "jpg",
+          "size": 50796,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-14-the-garrison-tavern-oversized-.png",
+        "kind": "file",
+        "label": "img-14-the-garrison-tavern-oversized-.png",
+        "filePath": "images/img-14-the-garrison-tavern-oversized-.png",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "png",
+          "size": 52158,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-15-solomons-bakery-oversized-swea.png",
+        "kind": "file",
+        "label": "img-15-solomons-bakery-oversized-swea.png",
+        "filePath": "images/img-15-solomons-bakery-oversized-swea.png",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "png",
+          "size": 29836,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-16-bleak-midwinter-oversized-swea.png",
+        "kind": "file",
+        "label": "img-16-bleak-midwinter-oversized-swea.png",
+        "filePath": "images/img-16-bleak-midwinter-oversized-swea.png",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "png",
+          "size": 26938,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-17-the-streets-belong-to-us-t-shi.png",
+        "kind": "file",
+        "label": "img-17-the-streets-belong-to-us-t-shi.png",
+        "filePath": "images/img-17-the-streets-belong-to-us-t-shi.png",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "png",
+          "size": 12140,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-18-take-over-t-shirt.png",
+        "kind": "file",
+        "label": "img-18-take-over-t-shirt.png",
+        "filePath": "images/img-18-take-over-t-shirt.png",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "png",
+          "size": 15968,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-19-no-f-king-fighting-hoodie.png",
+        "kind": "file",
+        "label": "img-19-no-f-king-fighting-hoodie.png",
+        "filePath": "images/img-19-no-f-king-fighting-hoodie.png",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "png",
+          "size": 22436,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-20-peaky-blinders-bakerboy-hoodie.png",
+        "kind": "file",
+        "label": "img-20-peaky-blinders-bakerboy-hoodie.png",
+        "filePath": "images/img-20-peaky-blinders-bakerboy-hoodie.png",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "png",
+          "size": 35944,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-21-king-of-hearts-t-shirt.png",
+        "kind": "file",
+        "label": "img-21-king-of-hearts-t-shirt.png",
+        "filePath": "images/img-21-king-of-hearts-t-shirt.png",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "png",
+          "size": 10646,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-22-bleak-midwinter-t-shirt.png",
+        "kind": "file",
+        "label": "img-22-bleak-midwinter-t-shirt.png",
+        "filePath": "images/img-22-bleak-midwinter-t-shirt.png",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "png",
+          "size": 13086,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-23-solomons-bakery-t-shirt.png",
+        "kind": "file",
+        "label": "img-23-solomons-bakery-t-shirt.png",
+        "filePath": "images/img-23-solomons-bakery-t-shirt.png",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "png",
+          "size": 17562,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-24-letter-to-tom-shelby-t-shirt.png",
+        "kind": "file",
+        "label": "img-24-letter-to-tom-shelby-t-shirt.png",
+        "filePath": "images/img-24-letter-to-tom-shelby-t-shirt.png",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "png",
+          "size": 7620,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-25.jpg",
+        "kind": "file",
+        "label": "img-25.jpg",
+        "filePath": "images/img-25.jpg",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "jpg",
+          "size": 46976,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-26.jpg",
+        "kind": "file",
+        "label": "img-26.jpg",
+        "filePath": "images/img-26.jpg",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "jpg",
+          "size": 51150,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-27.jpg",
+        "kind": "file",
+        "label": "img-27.jpg",
+        "filePath": "images/img-27.jpg",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "jpg",
+          "size": 60988,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-28.jpg",
+        "kind": "file",
+        "label": "img-28.jpg",
+        "filePath": "images/img-28.jpg",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "jpg",
+          "size": 20464,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-29-banner.jpg",
+        "kind": "file",
+        "label": "img-29-banner.jpg",
+        "filePath": "images/img-29-banner.jpg",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "jpg",
+          "size": 347248,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-30-men-s-bestsellers.jpg",
+        "kind": "file",
+        "label": "img-30-men-s-bestsellers.jpg",
+        "filePath": "images/img-30-men-s-bestsellers.jpg",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "jpg",
+          "size": 43626,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-31-women-s-bestsellers.jpg",
+        "kind": "file",
+        "label": "img-31-women-s-bestsellers.jpg",
+        "filePath": "images/img-31-women-s-bestsellers.jpg",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "jpg",
+          "size": 49788,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-32-oversized-collection.png",
+        "kind": "file",
+        "label": "img-32-oversized-collection.png",
+        "filePath": "images/img-32-oversized-collection.png",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "png",
+          "size": 43012,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-33-shop-gifts.jpg",
+        "kind": "file",
+        "label": "img-33-shop-gifts.jpg",
+        "filePath": "images/img-33-shop-gifts.jpg",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "jpg",
+          "size": 19536,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-34-banner.jpg",
+        "kind": "file",
+        "label": "img-34-banner.jpg",
+        "filePath": "images/img-34-banner.jpg",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "jpg",
+          "size": 152062,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-35-king-of-hearts-backprint.png",
+        "kind": "file",
+        "label": "img-35-king-of-hearts-backprint.png",
+        "filePath": "images/img-35-king-of-hearts-backprint.png",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "png",
+          "size": 41922,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-36-shelby-co-ltd-t-shirt.png",
+        "kind": "file",
+        "label": "img-36-shelby-co-ltd-t-shirt.png",
+        "filePath": "images/img-36-shelby-co-ltd-t-shirt.png",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "png",
+          "size": 54719,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-37-garrison-tavern-flat.png",
+        "kind": "file",
+        "label": "img-37-garrison-tavern-flat.png",
+        "filePath": "images/img-37-garrison-tavern-flat.png",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "png",
+          "size": 45821,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-38-winter-jumper-flat.png",
+        "kind": "file",
+        "label": "img-38-winter-jumper-flat.png",
+        "filePath": "images/img-38-winter-jumper-flat.png",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "png",
+          "size": 107185,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:images/img-39-small-heath-flat.png",
+        "kind": "file",
+        "label": "img-39-small-heath-flat.png",
+        "filePath": "images/img-39-small-heath-flat.png",
+        "line": 1,
+        "endLine": 1,
+        "group": "other",
+        "meta": {
+          "language": "png",
+          "size": 53831,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:index.html",
+        "kind": "logic",
+        "label": "index.html",
+        "filePath": "index.html",
+        "line": 1,
+        "endLine": 1,
+        "group": "logic",
+        "meta": {
+          "language": "html",
+          "size": 51364,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:men/index.html",
+        "kind": "logic",
+        "label": "index.html",
+        "filePath": "men/index.html",
+        "line": 1,
+        "endLine": 1,
+        "group": "logic",
+        "meta": {
+          "language": "html",
+          "size": 44080,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:new_products.json",
+        "kind": "config",
+        "label": "new_products.json",
+        "filePath": "new_products.json",
+        "line": 1,
+        "endLine": 1,
+        "group": "config",
+        "meta": {
+          "language": "json",
+          "size": 307586,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:oversized/index.html",
+        "kind": "logic",
+        "label": "index.html",
+        "filePath": "oversized/index.html",
+        "line": 1,
+        "endLine": 1,
+        "group": "logic",
+        "meta": {
+          "language": "html",
+          "size": 45060,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:product/index.html",
+        "kind": "logic",
+        "label": "index.html",
+        "filePath": "product/index.html",
+        "line": 1,
+        "endLine": 1,
+        "group": "logic",
+        "meta": {
+          "language": "html",
+          "size": 42550,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:products-data.js",
+        "kind": "logic",
+        "label": "products-data.js",
+        "filePath": "products-data.js",
+        "line": 1,
+        "endLine": 1,
+        "group": "logic",
+        "meta": {
+          "language": "javascript",
+          "size": 1047453,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:products.json",
+        "kind": "config",
+        "label": "products.json",
+        "filePath": "products.json",
+        "line": 1,
+        "endLine": 1,
+        "group": "config",
+        "meta": {
+          "language": "json",
+          "size": 1047421,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:scripts/scrape_new_products.py",
+        "kind": "logic",
+        "label": "scrape_new_products.py",
+        "filePath": "scripts/scrape_new_products.py",
+        "line": 1,
+        "endLine": 1,
+        "group": "logic",
+        "meta": {
+          "language": "python",
+          "size": 5200,
+          "symbolCount": 3,
+          "hasComponent": false,
+          "exports": [
+            "fetch_json",
+            "map_category",
+            "main"
+          ],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:search/index.html",
+        "kind": "logic",
+        "label": "index.html",
+        "filePath": "search/index.html",
+        "line": 1,
+        "endLine": 1,
+        "group": "logic",
+        "meta": {
+          "language": "html",
+          "size": 36264,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:server.py",
+        "kind": "logic",
+        "label": "server.py",
+        "filePath": "server.py",
+        "line": 1,
+        "endLine": 1,
+        "group": "logic",
+        "meta": {
+          "language": "python",
+          "size": 4425,
+          "symbolCount": 5,
+          "hasComponent": false,
+          "exports": [
+            "init_db",
+            "StoreRequestHandler",
+            "StoreRequestHandler.send_json",
+            "StoreRequestHandler.do_GET",
+            "StoreRequestHandler.do_POST"
+          ],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:sweatshirts/index.html",
+        "kind": "logic",
+        "label": "index.html",
+        "filePath": "sweatshirts/index.html",
+        "line": 1,
+        "endLine": 1,
+        "group": "logic",
+        "meta": {
+          "language": "html",
+          "size": 44147,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:t-shirts/index.html",
+        "kind": "logic",
+        "label": "index.html",
+        "filePath": "t-shirts/index.html",
+        "line": 1,
+        "endLine": 1,
+        "group": "logic",
+        "meta": {
+          "language": "html",
+          "size": 44770,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:women/index.html",
+        "kind": "logic",
+        "label": "index.html",
+        "filePath": "women/index.html",
+        "line": 1,
+        "endLine": 1,
+        "group": "logic",
+        "meta": {
+          "language": "html",
+          "size": 44115,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "folder:.->folder:.agent:contains",
+        "source": "folder:.",
+        "target": "folder:.agent",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:.agent->folder:.agent/memory:contains",
+        "source": "folder:.agent",
+        "target": "folder:.agent/memory",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:.->folder:.agents:contains",
+        "source": "folder:.",
+        "target": "folder:.agents",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:.->folder:accessories:contains",
+        "source": "folder:.",
+        "target": "folder:accessories",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:.->folder:gift-guide:contains",
+        "source": "folder:.",
+        "target": "folder:gift-guide",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:.->folder:images:contains",
+        "source": "folder:.",
+        "target": "folder:images",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:.->folder:men:contains",
+        "source": "folder:.",
+        "target": "folder:men",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:.->folder:oversized:contains",
+        "source": "folder:.",
+        "target": "folder:oversized",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:.->folder:product:contains",
+        "source": "folder:.",
+        "target": "folder:product",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:.->folder:scripts:contains",
+        "source": "folder:.",
+        "target": "folder:scripts",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:.->folder:search:contains",
+        "source": "folder:.",
+        "target": "folder:search",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:.->folder:sweatshirts:contains",
+        "source": "folder:.",
+        "target": "folder:sweatshirts",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:.->folder:t-shirts:contains",
+        "source": "folder:.",
+        "target": "folder:t-shirts",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:.->folder:women:contains",
+        "source": "folder:.",
+        "target": "folder:women",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:.agent/memory->file:.agent/memory/project-map.md:contains",
+        "source": "folder:.agent/memory",
+        "target": "file:.agent/memory/project-map.md",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:.->file:.gitignore:contains",
+        "source": "folder:.",
+        "target": "file:.gitignore",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:accessories->file:accessories/index.html:contains",
+        "source": "folder:accessories",
+        "target": "file:accessories/index.html",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:.->file:app.css:contains",
+        "source": "folder:.",
+        "target": "file:app.css",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:.->file:app.js:contains",
+        "source": "folder:.",
+        "target": "file:app.js",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:gift-guide->file:gift-guide/index.html:contains",
+        "source": "folder:gift-guide",
+        "target": "file:gift-guide/index.html",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-01-peaky-blinders.png:contains",
+        "source": "folder:images",
+        "target": "file:images/img-01-peaky-blinders.png",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-02-peaky-blinders-apparel.png:contains",
+        "source": "folder:images",
+        "target": "file:images/img-02-peaky-blinders-apparel.png",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-03.png:contains",
+        "source": "folder:images",
+        "target": "file:images/img-03.png",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-04.png:contains",
+        "source": "folder:images",
+        "target": "file:images/img-04.png",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-05.png:contains",
+        "source": "folder:images",
+        "target": "file:images/img-05.png",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-06.png:contains",
+        "source": "folder:images",
+        "target": "file:images/img-06.png",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-07-peaky-blinders-christmas-jumpe.jpg:contains",
+        "source": "folder:images",
+        "target": "file:images/img-07-peaky-blinders-christmas-jumpe.jpg",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-08-no-f-king-fighting-hoodie.jpg:contains",
+        "source": "folder:images",
+        "target": "file:images/img-08-no-f-king-fighting-hoodie.jpg",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-09-peaky-blinders-winter-jumper.jpg:contains",
+        "source": "folder:images",
+        "target": "file:images/img-09-peaky-blinders-winter-jumper.jpg",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-10-small-heath-t-shirt.jpg:contains",
+        "source": "folder:images",
+        "target": "file:images/img-10-small-heath-t-shirt.jpg",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-11-final-notes-hoodie.jpg:contains",
+        "source": "folder:images",
+        "target": "file:images/img-11-final-notes-hoodie.jpg",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-12-king-of-hearts-limted-edition-.jpg:contains",
+        "source": "folder:images",
+        "target": "file:images/img-12-king-of-hearts-limted-edition-.jpg",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-13-the-streets-belong-to-us-t-shi.jpg:contains",
+        "source": "folder:images",
+        "target": "file:images/img-13-the-streets-belong-to-us-t-shi.jpg",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-14-the-garrison-tavern-oversized-.png:contains",
+        "source": "folder:images",
+        "target": "file:images/img-14-the-garrison-tavern-oversized-.png",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-15-solomons-bakery-oversized-swea.png:contains",
+        "source": "folder:images",
+        "target": "file:images/img-15-solomons-bakery-oversized-swea.png",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-16-bleak-midwinter-oversized-swea.png:contains",
+        "source": "folder:images",
+        "target": "file:images/img-16-bleak-midwinter-oversized-swea.png",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-17-the-streets-belong-to-us-t-shi.png:contains",
+        "source": "folder:images",
+        "target": "file:images/img-17-the-streets-belong-to-us-t-shi.png",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-18-take-over-t-shirt.png:contains",
+        "source": "folder:images",
+        "target": "file:images/img-18-take-over-t-shirt.png",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-19-no-f-king-fighting-hoodie.png:contains",
+        "source": "folder:images",
+        "target": "file:images/img-19-no-f-king-fighting-hoodie.png",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-20-peaky-blinders-bakerboy-hoodie.png:contains",
+        "source": "folder:images",
+        "target": "file:images/img-20-peaky-blinders-bakerboy-hoodie.png",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-21-king-of-hearts-t-shirt.png:contains",
+        "source": "folder:images",
+        "target": "file:images/img-21-king-of-hearts-t-shirt.png",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-22-bleak-midwinter-t-shirt.png:contains",
+        "source": "folder:images",
+        "target": "file:images/img-22-bleak-midwinter-t-shirt.png",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-23-solomons-bakery-t-shirt.png:contains",
+        "source": "folder:images",
+        "target": "file:images/img-23-solomons-bakery-t-shirt.png",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-24-letter-to-tom-shelby-t-shirt.png:contains",
+        "source": "folder:images",
+        "target": "file:images/img-24-letter-to-tom-shelby-t-shirt.png",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-25.jpg:contains",
+        "source": "folder:images",
+        "target": "file:images/img-25.jpg",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-26.jpg:contains",
+        "source": "folder:images",
+        "target": "file:images/img-26.jpg",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-27.jpg:contains",
+        "source": "folder:images",
+        "target": "file:images/img-27.jpg",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-28.jpg:contains",
+        "source": "folder:images",
+        "target": "file:images/img-28.jpg",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-29-banner.jpg:contains",
+        "source": "folder:images",
+        "target": "file:images/img-29-banner.jpg",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-30-men-s-bestsellers.jpg:contains",
+        "source": "folder:images",
+        "target": "file:images/img-30-men-s-bestsellers.jpg",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-31-women-s-bestsellers.jpg:contains",
+        "source": "folder:images",
+        "target": "file:images/img-31-women-s-bestsellers.jpg",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-32-oversized-collection.png:contains",
+        "source": "folder:images",
+        "target": "file:images/img-32-oversized-collection.png",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-33-shop-gifts.jpg:contains",
+        "source": "folder:images",
+        "target": "file:images/img-33-shop-gifts.jpg",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-34-banner.jpg:contains",
+        "source": "folder:images",
+        "target": "file:images/img-34-banner.jpg",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-35-king-of-hearts-backprint.png:contains",
+        "source": "folder:images",
+        "target": "file:images/img-35-king-of-hearts-backprint.png",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-36-shelby-co-ltd-t-shirt.png:contains",
+        "source": "folder:images",
+        "target": "file:images/img-36-shelby-co-ltd-t-shirt.png",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-37-garrison-tavern-flat.png:contains",
+        "source": "folder:images",
+        "target": "file:images/img-37-garrison-tavern-flat.png",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-38-winter-jumper-flat.png:contains",
+        "source": "folder:images",
+        "target": "file:images/img-38-winter-jumper-flat.png",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:images->file:images/img-39-small-heath-flat.png:contains",
+        "source": "folder:images",
+        "target": "file:images/img-39-small-heath-flat.png",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:.->file:index.html:contains",
+        "source": "folder:.",
+        "target": "file:index.html",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:men->file:men/index.html:contains",
+        "source": "folder:men",
+        "target": "file:men/index.html",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:.->file:new_products.json:contains",
+        "source": "folder:.",
+        "target": "file:new_products.json",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:oversized->file:oversized/index.html:contains",
+        "source": "folder:oversized",
+        "target": "file:oversized/index.html",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:product->file:product/index.html:contains",
+        "source": "folder:product",
+        "target": "file:product/index.html",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:.->file:products-data.js:contains",
+        "source": "folder:.",
+        "target": "file:products-data.js",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:.->file:products.json:contains",
+        "source": "folder:.",
+        "target": "file:products.json",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:scripts->file:scripts/scrape_new_products.py:contains",
+        "source": "folder:scripts",
+        "target": "file:scripts/scrape_new_products.py",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:search->file:search/index.html:contains",
+        "source": "folder:search",
+        "target": "file:search/index.html",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:.->file:server.py:contains",
+        "source": "folder:.",
+        "target": "file:server.py",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:sweatshirts->file:sweatshirts/index.html:contains",
+        "source": "folder:sweatshirts",
+        "target": "file:sweatshirts/index.html",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:t-shirts->file:t-shirts/index.html:contains",
+        "source": "folder:t-shirts",
+        "target": "file:t-shirts/index.html",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:women->file:women/index.html:contains",
+        "source": "folder:women",
+        "target": "file:women/index.html",
+        "kind": "contains",
+        "label": ""
+      }
+    ]
+  },
+  "dependencyIndex": {
+    "outgoing": {
+      ".agent/memory/project-map.md": [],
+      ".gitignore": [],
+      "app.css": [],
+      "app.js": [],
+      "images/img-01-peaky-blinders.png": [],
+      "images/img-02-peaky-blinders-apparel.png": [],
+      "images/img-03.png": [],
+      "images/img-04.png": [],
+      "images/img-05.png": [],
+      "images/img-06.png": [],
+      "images/img-07-peaky-blinders-christmas-jumpe.jpg": [],
+      "images/img-08-no-f-king-fighting-hoodie.jpg": [],
+      "images/img-09-peaky-blinders-winter-jumper.jpg": [],
+      "images/img-10-small-heath-t-shirt.jpg": [],
+      "images/img-11-final-notes-hoodie.jpg": [],
+      "images/img-12-king-of-hearts-limted-edition-.jpg": [],
+      "images/img-13-the-streets-belong-to-us-t-shi.jpg": [],
+      "images/img-14-the-garrison-tavern-oversized-.png": [],
+      "images/img-15-solomons-bakery-oversized-swea.png": [],
+      "images/img-16-bleak-midwinter-oversized-swea.png": [],
+      "images/img-17-the-streets-belong-to-us-t-shi.png": [],
+      "images/img-18-take-over-t-shirt.png": [],
+      "images/img-19-no-f-king-fighting-hoodie.png": [],
+      "images/img-20-peaky-blinders-bakerboy-hoodie.png": [],
+      "images/img-21-king-of-hearts-t-shirt.png": [],
+      "images/img-22-bleak-midwinter-t-shirt.png": [],
+      "images/img-23-solomons-bakery-t-shirt.png": [],
+      "images/img-24-letter-to-tom-shelby-t-shirt.png": [],
+      "images/img-25.jpg": [],
+      "images/img-26.jpg": [],
+      "images/img-27.jpg": [],
+      "images/img-28.jpg": [],
+      "images/img-29-banner.jpg": [],
+      "images/img-30-men-s-bestsellers.jpg": [],
+      "images/img-31-women-s-bestsellers.jpg": [],
+      "images/img-32-oversized-collection.png": [],
+      "images/img-33-shop-gifts.jpg": [],
+      "images/img-34-banner.jpg": [],
+      "images/img-35-king-of-hearts-backprint.png": [],
+      "images/img-36-shelby-co-ltd-t-shirt.png": [],
+      "images/img-37-garrison-tavern-flat.png": [],
+      "images/img-38-winter-jumper-flat.png": [],
+      "images/img-39-small-heath-flat.png": [],
+      "new_products.json": [],
+      "product/index.html": [],
+      "products-data.js": [],
+      "products.json": [],
+      "scripts/scrape_new_products.py": [],
+      "server.py": [],
+      "accessories/index.html": [],
+      "gift-guide/index.html": [],
+      "index.html": [],
+      "men/index.html": [],
+      "oversized/index.html": [],
+      "search/index.html": [],
+      "sweatshirts/index.html": [],
+      "t-shirts/index.html": [],
+      "women/index.html": []
+    },
+    "incoming": {
+      ".agent/memory/project-map.md": [],
+      ".gitignore": [],
+      "app.css": [],
+      "app.js": [],
+      "images/img-01-peaky-blinders.png": [],
+      "images/img-02-peaky-blinders-apparel.png": [],
+      "images/img-03.png": [],
+      "images/img-04.png": [],
+      "images/img-05.png": [],
+      "images/img-06.png": [],
+      "images/img-07-peaky-blinders-christmas-jumpe.jpg": [],
+      "images/img-08-no-f-king-fighting-hoodie.jpg": [],
+      "images/img-09-peaky-blinders-winter-jumper.jpg": [],
+      "images/img-10-small-heath-t-shirt.jpg": [],
+      "images/img-11-final-notes-hoodie.jpg": [],
+      "images/img-12-king-of-hearts-limted-edition-.jpg": [],
+      "images/img-13-the-streets-belong-to-us-t-shi.jpg": [],
+      "images/img-14-the-garrison-tavern-oversized-.png": [],
+      "images/img-15-solomons-bakery-oversized-swea.png": [],
+      "images/img-16-bleak-midwinter-oversized-swea.png": [],
+      "images/img-17-the-streets-belong-to-us-t-shi.png": [],
+      "images/img-18-take-over-t-shirt.png": [],
+      "images/img-19-no-f-king-fighting-hoodie.png": [],
+      "images/img-20-peaky-blinders-bakerboy-hoodie.png": [],
+      "images/img-21-king-of-hearts-t-shirt.png": [],
+      "images/img-22-bleak-midwinter-t-shirt.png": [],
+      "images/img-23-solomons-bakery-t-shirt.png": [],
+      "images/img-24-letter-to-tom-shelby-t-shirt.png": [],
+      "images/img-25.jpg": [],
+      "images/img-26.jpg": [],
+      "images/img-27.jpg": [],
+      "images/img-28.jpg": [],
+      "images/img-29-banner.jpg": [],
+      "images/img-30-men-s-bestsellers.jpg": [],
+      "images/img-31-women-s-bestsellers.jpg": [],
+      "images/img-32-oversized-collection.png": [],
+      "images/img-33-shop-gifts.jpg": [],
+      "images/img-34-banner.jpg": [],
+      "images/img-35-king-of-hearts-backprint.png": [],
+      "images/img-36-shelby-co-ltd-t-shirt.png": [],
+      "images/img-37-garrison-tavern-flat.png": [],
+      "images/img-38-winter-jumper-flat.png": [],
+      "images/img-39-small-heath-flat.png": [],
+      "new_products.json": [],
+      "product/index.html": [],
+      "products-data.js": [],
+      "products.json": [],
+      "scripts/scrape_new_products.py": [],
+      "server.py": [],
+      "accessories/index.html": [],
+      "gift-guide/index.html": [],
+      "index.html": [],
+      "men/index.html": [],
+      "oversized/index.html": [],
+      "search/index.html": [],
+      "sweatshirts/index.html": [],
+      "t-shirts/index.html": [],
+      "women/index.html": []
+    }
+  },
+  "symbolIndex": {
+    "fetch_json": [
+      {
+        "filePath": "scripts/scrape_new_products.py",
+        "kind": "function",
+        "line": 10,
+        "endLine": 13
+      }
+    ],
+    "map_category": [
+      {
+        "filePath": "scripts/scrape_new_products.py",
+        "kind": "function",
+        "line": 15,
+        "endLine": 22
+      }
+    ],
+    "main": [
+      {
+        "filePath": "scripts/scrape_new_products.py",
+        "kind": "function",
+        "line": 24,
+        "endLine": 141
+      }
+    ],
+    "init_db": [
+      {
+        "filePath": "server.py",
+        "kind": "function",
+        "line": 10,
+        "endLine": 25
+      }
+    ],
+    "StoreRequestHandler": [
+      {
+        "filePath": "server.py",
+        "kind": "class",
+        "line": 28,
+        "endLine": 104
+      }
+    ],
+    "StoreRequestHandler.send_json": [
+      {
+        "filePath": "server.py",
+        "kind": "method",
+        "line": 29,
+        "endLine": 36
+      }
+    ],
+    "StoreRequestHandler.do_GET": [
+      {
+        "filePath": "server.py",
+        "kind": "method",
+        "line": 38,
+        "endLine": 66
+      }
+    ],
+    "StoreRequestHandler.do_POST": [
+      {
+        "filePath": "server.py",
+        "kind": "method",
+        "line": 68,
+        "endLine": 104
+      }
+    ]
+  },
+  "stats": {
+    "folders": 15,
+    "files": 58,
+    "components": 0,
+    "routes": 0,
+    "apiEndpoints": 0,
+    "models": 0,
+    "functions": 7,
+    "configs": 3,
+    "edges": 72
+  }
+}
