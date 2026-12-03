@@ -7,7 +7,7 @@ from urllib.parse import parse_qs, urlparse
 
 DB_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'store_data.db')
 GZIP_EXTS = {'.html', '.css', '.js', '.json', '.svg'}
-STATIC_CACHE_EXTS = {'.png', '.jpg', '.jpeg', '.webp', '.svg', '.css', '.js', '.json', '.ico'}
+STATIC_CACHE_EXTS = {'.png', '.jpg', '.jpeg', '.webp', '.svg', '.ico'}
 _GZIP_CACHE = {}
 
 
@@ -36,8 +36,8 @@ class MagazaHandler(SimpleHTTPRequestHandler):
             ext = os.path.splitext(path_only)[1]
             if ext in STATIC_CACHE_EXTS:
                 self.send_header('Cache-Control', 'public, max-age=86400')
-            elif path_only.endswith('/') or ext == '.html':
-                self.send_header('Cache-Control', 'public, max-age=300')
+            elif ext in {'.css', '.js', '.json', '.html'} or path_only.endswith('/'):
+                self.send_header('Cache-Control', 'public, max-age=0, must-revalidate')
         super().end_headers()
 
     def _headers_buffer_str(self):

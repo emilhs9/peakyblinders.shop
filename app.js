@@ -13,16 +13,53 @@ document.addEventListener('DOMContentLoaded', () => {
     JPY: { simvol: '¥', kurs: 208.8597, htmlSimvol: yenSvg, ad: 'Japanese Yen' }
   };
 
-  let cariValyuta = localStorage.getItem('peaky_valyuta') || 'GBP';
+  function yaddasAl(acar, varsayilan = '') {
+    try {
+      const d = localStorage.getItem(acar);
+      return d !== null ? d : varsayilan;
+    } catch (e) {
+      return varsayilan;
+    }
+  }
+
+  function yaddasYaz(acar, deyer) {
+    try {
+      localStorage.setItem(acar, String(deyer));
+    } catch (e) { }
+  }
+
+  function yaddasSil(acar) {
+    try {
+      localStorage.removeItem(acar);
+    } catch (e) { }
+  }
+
+  function yaddasJsonAl(acar, varsayilan) {
+    try {
+      const xam = localStorage.getItem(acar);
+      if (!xam) return varsayilan;
+      const p = JSON.parse(xam);
+      if (Array.isArray(varsayilan)) return Array.isArray(p) ? p : varsayilan;
+      if (varsayilan && typeof varsayilan === 'object') return (p && typeof p === 'object' && !Array.isArray(p)) ? p : varsayilan;
+      return p;
+    } catch (e) {
+      return varsayilan;
+    }
+  }
+
+  function yaddasJsonYaz(acar, deyer) {
+    try {
+      localStorage.setItem(acar, JSON.stringify(deyer));
+    } catch (e) { }
+  }
+
+  let cariValyuta = yaddasAl('peaky_valyuta', 'GBP');
   if (!mezenne[cariValyuta]) cariValyuta = 'GBP';
 
-  let kuponKodu = localStorage.getItem('peaky_kupon') || '';
+  let kuponKodu = yaddasAl('peaky_kupon', '');
 
   function cihazIdAl() {
-    let id = '';
-    try {
-      id = localStorage.getItem('peaky_device_id') || '';
-    } catch (e) { }
+    let id = yaddasAl('peaky_device_id', '');
     if (!id) {
       const m = document.cookie.match(/(?:^|;\s*)peaky_device_id=([^;]+)/);
       if (m) id = decodeURIComponent(m[1]);
@@ -32,9 +69,7 @@ document.addEventListener('DOMContentLoaded', () => {
         ? crypto.randomUUID()
         : 'dev-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10);
     }
-    try {
-      localStorage.setItem('peaky_device_id', id);
-    } catch (e) { }
+    yaddasYaz('peaky_device_id', id);
     document.cookie = 'peaky_device_id=' + encodeURIComponent(id) + '; path=/; max-age=315360000; SameSite=Lax';
     return id;
   }
@@ -99,21 +134,9 @@ document.addEventListener('DOMContentLoaded', () => {
     }).catch(() => { });
   }
 
-  let sebet = [];
-  try {
-    const yaddas = localStorage.getItem('peaky_sebet');
-    if (yaddas) sebet = JSON.parse(yaddas) || [];
-  } catch (e) {
-    sebet = [];
-  }
-
-  let favoriler = [];
-  try {
-    const favYaddas = localStorage.getItem('peaky_favoriler');
-    if (favYaddas) favoriler = JSON.parse(favYaddas) || [];
-  } catch (e) {
-    favoriler = [];
-  }
+  let sebet = yaddasJsonAl('peaky_sebet', []);
+  let favoriler = yaddasJsonAl('peaky_favoriler', []);
+  let aktivSiyahiYenile = () => {};
 
   let mehsullar = [];
   if (window.PEAKY_PRODUCTS_DATA && Array.isArray(window.PEAKY_PRODUCTS_DATA.products)) {
@@ -216,16 +239,15 @@ document.addEventListener('DOMContentLoaded', () => {
   function valyutaDeyis(yeniKod) {
     if (!mezenne[yeniKod]) return;
     cariValyuta = yeniKod;
-    localStorage.setItem('peaky_valyuta', cariValyuta);
+    yaddasYaz('peaky_valyuta', cariValyuta);
     hesabiBackendSaxla();
     qiymetleriYenile();
+    aktivSiyahiYenile();
     bildirisGoster(`${cariValyuta} (${mezenne[cariValyuta].simvol})`);
   }
 
   function sebetiYaddaSaxla() {
-    try {
-      localStorage.setItem('peaky_sebet', JSON.stringify(sebet));
-    } catch (e) { }
+    yaddasJsonYaz('peaky_sebet', sebet);
     hesabiBackendSaxla();
   }
 
@@ -318,7 +340,9 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function sebeteAt(mal) {
-    const varOlan = sebet.find(x => x.id === mal.id && x.size === mal.size);
+    const reng = mal.color || 'Black';
+    const olcu = mal.size || 'M';
+    const varOlan = sebet.find(x => x.id === mal.id && x.size === olcu && (x.color || 'Black') === reng);
     if (varOlan) {
       varOlan.quantity += 1;
     } else {
@@ -326,7 +350,8 @@ document.addEventListener('DOMContentLoaded', () => {
         id: mal.id,
         title: mal.title,
         basePrice: mal.basePrice,
-        size: mal.size || 'M',
+        size: olcu,
+        color: reng,
         image: mal.image,
         quantity: 1
       });
@@ -366,9 +391,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function favorileriYaddaSaxla() {
-    try {
-      localStorage.setItem('peaky_favoriler', JSON.stringify(favoriler));
-    } catch (e) { }
+    yaddasJsonYaz('peaky_favoriler', favoriler);
     hesabiBackendSaxla();
   }
 
@@ -482,7 +505,8 @@ document.addEventListener('DOMContentLoaded', () => {
             title: p.name,
             basePrice: p.price,
             image: p.featuredImage || p.image,
-            size: 'M'
+            size: varsayilanOlcuAl(p),
+            color: (p.variants && p.variants[0] && p.variants[0].color) || 'Black'
           });
         }
         return;
@@ -556,13 +580,13 @@ document.addEventListener('DOMContentLoaded', () => {
       const kod = kuponGirisEl.value.trim().toUpperCase();
       if (kod === 'TAKE10') {
         kuponKodu = 'TAKE10';
-        localStorage.setItem('peaky_kupon', kuponKodu);
+        yaddasYaz('peaky_kupon', kuponKodu);
         hesabiBackendSaxla();
         sebetiYenile();
         bildirisGoster('Coupon TAKE10 applied');
       } else if (!kod) {
         kuponKodu = '';
-        localStorage.removeItem('peaky_kupon');
+        yaddasSil('peaky_kupon');
         hesabiBackendSaxla();
         sebetiYenile();
       } else {
@@ -585,22 +609,21 @@ document.addEventListener('DOMContentLoaded', () => {
     } catch (e) { }
 
     if (serverCavab && serverCavab.exists) {
-      const yerliBos = sebet.length === 0 && favoriler.length === 0;
+      const yerliVaxt = Number(yaddasAl('peaky_updated_at', '0')) || 0;
+      const yerliBos = sebet.length === 0 && favoriler.length === 0 && yerliVaxt === 0;
       if (yerliBos) {
         sebet = Array.isArray(serverCavab.cart) ? serverCavab.cart : sebet;
         favoriler = Array.isArray(serverCavab.favorites) ? serverCavab.favorites : favoriler;
-        if (serverCavab.currency && mezenne[serverCavab.currency]) {
+        if (!yaddasAl('peaky_valyuta', '') && serverCavab.currency && mezenne[serverCavab.currency]) {
           cariValyuta = serverCavab.currency;
         }
-        if (typeof serverCavab.coupon === 'string') {
+        if (!yaddasAl('peaky_kupon', '') && typeof serverCavab.coupon === 'string') {
           kuponKodu = serverCavab.coupon;
         }
-        try {
-          localStorage.setItem('peaky_sebet', JSON.stringify(sebet));
-          localStorage.setItem('peaky_favoriler', JSON.stringify(favoriler));
-          localStorage.setItem('peaky_valyuta', cariValyuta);
-          localStorage.setItem('peaky_kupon', kuponKodu);
-        } catch (e) { }
+        yaddasJsonYaz('peaky_sebet', sebet);
+        yaddasJsonYaz('peaky_favoriler', favoriler);
+        yaddasYaz('peaky_valyuta', cariValyuta);
+        if (kuponKodu) yaddasYaz('peaky_kupon', kuponKodu);
         idbYaz({ deviceId: cihazId, cart: sebet, favorites: favoriler, currency: cariValyuta, coupon: kuponKodu });
       } else {
         hesabiBackendSaxla();
@@ -610,11 +633,11 @@ document.addEventListener('DOMContentLoaded', () => {
       if (idbMelumat) {
         if ((!sebet || sebet.length === 0) && Array.isArray(idbMelumat.cart) && idbMelumat.cart.length > 0) {
           sebet = idbMelumat.cart;
-          try { localStorage.setItem('peaky_sebet', JSON.stringify(sebet)); } catch (e) { }
+          yaddasJsonYaz('peaky_sebet', sebet);
         }
         if ((!favoriler || favoriler.length === 0) && Array.isArray(idbMelumat.favorites) && idbMelumat.favorites.length > 0) {
           favoriler = idbMelumat.favorites;
-          try { localStorage.setItem('peaky_favoriler', JSON.stringify(favoriler)); } catch (e) { }
+          yaddasJsonYaz('peaky_favoriler', favoriler);
         }
       }
       if (sebet.length > 0 || favoriler.length > 0) {
@@ -622,13 +645,40 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     }
     qiymetleriYenile();
+    aktivSiyahiYenile();
   }
 
   hesabiYukle();
 
+  function sonBaxilanElaveEt(pId) {
+    if (!pId) return;
+    const siyahi = yaddasJsonAl('peaky_son_baxilan', []).filter(x => x !== pId);
+    siyahi.unshift(pId);
+    yaddasJsonYaz('peaky_son_baxilan', siyahi.slice(0, 8));
+  }
+
+  function mehsulOlculeriAl(mal, rengAdi) {
+    const vars = Array.isArray(mal && mal.variants) ? mal.variants : [];
+    const varSec = rengAdi ? vars.find(v => v.color === rengAdi) : vars[0];
+    const hedef = varSec || vars[0];
+    if (hedef && Array.isArray(hedef.sizes) && hedef.sizes.length > 0) {
+      return hedef.sizes.map(s => s.size);
+    }
+    return ['S', 'M', 'L', 'XL', 'XXL'];
+  }
+
+  function varsayilanOlcuAl(mal, rengAdi) {
+    const olculer = mehsulOlculeriAl(mal, rengAdi);
+    if (olculer.includes('M')) return 'M';
+    if (olculer.includes('12')) return '12';
+    return olculer[0] || 'M';
+  }
+
   function baxisAc(mal) {
     aktivModalMehsul = mal;
-    secilenOlcu = 'M';
+    const olculer = mehsulOlculeriAl(mal);
+    secilenOlcu = varsayilanOlcuAl(mal);
+    sonBaxilanElaveEt(mal.id);
     if (baxisSekil) {
       baxisSekil.src = mal.featuredImage || mal.image;
       baxisSekil.alt = mal.name || mal.title;
@@ -641,9 +691,19 @@ document.addEventListener('DOMContentLoaded', () => {
       baxisQiymet.textContent = qiymetFormat(q, mal.id);
     }
 
-    baxisOlculer.forEach(pill => {
-      pill.classList.toggle('aktiv', pill.getAttribute('data-olcu') === 'M');
-    });
+    const baxisOlcuQutu = baxisModal ? baxisModal.querySelector('.olcu-secimler') : null;
+    if (baxisOlcuQutu) {
+      baxisOlcuQutu.innerHTML = olculer.map(sz =>
+        `<button type="button" class="olcu-btn ${sz === secilenOlcu ? 'aktiv' : ''}" data-olcu="${sz}">${sz}</button>`
+      ).join('');
+      baxisOlcuQutu.querySelectorAll('.olcu-btn').forEach(pill => {
+        pill.addEventListener('click', () => {
+          baxisOlcuQutu.querySelectorAll('.olcu-btn').forEach(p => p.classList.remove('aktiv'));
+          pill.classList.add('aktiv');
+          secilenOlcu = pill.getAttribute('data-olcu') || secilenOlcu;
+        });
+      });
+    }
 
     if (baxisModal) {
       baxisModal.classList.add('aktiv');
@@ -678,12 +738,14 @@ document.addEventListener('DOMContentLoaded', () => {
       if (aktivModalMehsul) {
         const ad = aktivModalMehsul.name || aktivModalMehsul.title;
         const q = aktivModalMehsul.price !== undefined ? aktivModalMehsul.price : aktivModalMehsul.basePrice;
+        const reng = (aktivModalMehsul.variants && aktivModalMehsul.variants[0] && aktivModalMehsul.variants[0].color) || 'Black';
         sebeteAt({
           id: aktivModalMehsul.id,
           title: ad,
           basePrice: q,
           image: aktivModalMehsul.featuredImage || aktivModalMehsul.image,
-          size: secilenOlcu
+          size: secilenOlcu,
+          color: reng
         });
         baxisBaglaFunksiya();
       }
@@ -829,8 +891,34 @@ document.addEventListener('DOMContentLoaded', () => {
     return null;
   }
 
+  function mehsulMetni(p) {
+    return `${p.id || ''} ${p.name || ''} ${p.productUrl || ''}`.toLowerCase();
+  }
+
+  function qadinXususiMi(p) {
+    const m = mehsulMetni(p);
+    if (/\b(women|womens|woman)\b/.test(m) || m.includes('-women')) return true;
+    const olculer = mehsulOlculerSiyahi(p);
+    return ['8', '10', '12', '14', '16', '18'].some(sz => olculer.includes(sz));
+  }
+
+  function qadinMehsuludurmu(p) {
+    if (qadinXususiMi(p)) return true;
+    const m = mehsulMetni(p);
+    return m.includes('polly') || m.includes('grace');
+  }
+
+  function oversizeMehsuludurmu(p) {
+    return mehsulMetni(p).includes('oversiz');
+  }
+
+  function hediyyeMehsuludurmu(p) {
+    if (p.category === 'Accessories') return true;
+    return /(christmas|festive|winter|gift|bleak)/.test(mehsulMetni(p));
+  }
+
   function mehsulFiltrle(siyahi, bolme) {
-    if (!bolme) return siyahi;
+    if (!bolme) return siyahi.slice();
     switch (bolme) {
       case 't-shirts':
         return siyahi.filter(p => p.category === 'T-shirts');
@@ -839,24 +927,115 @@ document.addEventListener('DOMContentLoaded', () => {
       case 'accessories':
         return siyahi.filter(p => p.category === 'Accessories');
       case 'oversized':
-        return siyahi.filter(p => p.name.toLowerCase().includes('oversized'));
+        return siyahi.filter(oversizeMehsuludurmu);
       case 'men':
-        return siyahi.filter(p => p.category === 'T-shirts' || p.category === 'Hoodies & Sweatshirts');
+        return siyahi.filter(p => (p.category === 'T-shirts' || p.category === 'Hoodies & Sweatshirts') && !qadinXususiMi(p));
       case 'women':
-        return siyahi.slice();
+        return siyahi.filter(qadinMehsuludurmu);
       case 'gift-guide':
-        return siyahi.filter(p => p.category === 'Accessories' || p.price <= 25);
+        return siyahi.filter(hediyyeMehsuludurmu);
       default:
-        return siyahi;
+        return siyahi.slice();
     }
   }
 
-  function kataloqQefesiQur(siyahi) {
-    const qefes = document.getElementById('mehsulQefes') || document.querySelector('.kataloq-qefes');
+  function mehsulOlculerSiyahi(p) {
+    const netice = new Set();
+    if (p && Array.isArray(p.variants)) {
+      p.variants.forEach(v => {
+        if (Array.isArray(v.sizes)) {
+          v.sizes.forEach(s => {
+            if (s && s.size) netice.add(String(s.size));
+          });
+        }
+      });
+    }
+    return [...netice];
+  }
+
+  function mehsulRenglerSiyahi(p) {
+    const netice = new Set();
+    if (p && Array.isArray(p.variants)) {
+      p.variants.forEach(v => {
+        if (v && v.color) netice.add(String(v.color));
+      });
+    }
+    return [...netice];
+  }
+
+  function aktivQiymetDeyeri(p) {
+    if (p && p.prices && p.prices[cariValyuta] !== undefined) {
+      const n = Number(p.prices[cariValyuta]);
+      if (!isNaN(n)) return n;
+    }
+    const v = mezenne[cariValyuta] || mezenne.GBP;
+    const gbp = Number(p && p.price) || 0;
+    return cariValyuta === 'GBP' ? gbp : Math.round(gbp * v.kurs);
+  }
+
+  function qiymetHeddiFormat(gbpDeyer) {
+    const v = mezenne[cariValyuta] || mezenne.GBP;
+    const val = cariValyuta === 'GBP' ? gbpDeyer : Math.round(gbpDeyer * v.kurs);
+    return `${v.simvol}${val}`;
+  }
+
+  function filtrHalAl(bolme) {
+    const butun = yaddasJsonAl('peaky_filtrler', {});
+    const def = { sirala: 'featured', nov: '', olcu: '', reng: '', qiymet: '', aciq: false };
+    const xam = butun && typeof butun[bolme] === 'object' ? butun[bolme] : {};
+    const sirala = ['featured', 'price-asc', 'price-desc'].includes(xam.sirala) ? xam.sirala : 'featured';
+    return {
+      sirala,
+      nov: typeof xam.nov === 'string' ? xam.nov : '',
+      olcu: typeof xam.olcu === 'string' ? xam.olcu : '',
+      reng: typeof xam.reng === 'string' ? xam.reng : '',
+      qiymet: ['alt25', '25-35', 'ust35'].includes(xam.qiymet) ? xam.qiymet : '',
+      aciq: Boolean(xam.aciq)
+    };
+  }
+
+  function filtrHalYaz(bolme, hal) {
+    const butun = yaddasJsonAl('peaky_filtrler', {});
+    butun[bolme] = hal;
+    yaddasJsonYaz('peaky_filtrler', butun);
+  }
+
+  function atributFiltrle(siyahi, hal) {
+    const v = mezenne[cariValyuta] || mezenne.GBP;
+    const hed25 = cariValyuta === 'GBP' ? 25 : Math.round(25 * v.kurs);
+    const hed35 = cariValyuta === 'GBP' ? 35 : Math.round(35 * v.kurs);
+    return siyahi.filter(p => {
+      if (hal.nov && p.category !== hal.nov) return false;
+      if (hal.olcu && !mehsulOlculeriAl(p).includes(hal.olcu) && !mehsulOlculeriSiyahi(p).includes(hal.olcu)) return false;
+      if (hal.reng && !mehsulRenglerSiyahi(p).includes(hal.reng)) return false;
+      if (hal.qiymet) {
+        const q = aktivQiymetDeyeri(p);
+        if (hal.qiymet === 'alt25' && !(q < hed25)) return false;
+        if (hal.qiymet === '25-35' && !(q >= hed25 && q <= hed35)) return false;
+        if (hal.qiymet === 'ust35' && !(q > hed35)) return false;
+      }
+      return true;
+    });
+  }
+
+  function siralaMehsullar(siyahi, sirala) {
+    const indeksli = siyahi.map((p, idx) => ({ p, idx }));
+    if (sirala === 'price-asc') {
+      indeksli.sort((a, b) => (aktivQiymetDeyeri(a.p) - aktivQiymetDeyeri(b.p)) || (a.idx - b.idx));
+    } else if (sirala === 'price-desc') {
+      indeksli.sort((a, b) => (aktivQiymetDeyeri(b.p) - aktivQiymetDeyeri(a.p)) || (a.idx - b.idx));
+    } else if (sirala === 'name-asc') {
+      indeksli.sort((a, b) => (a.p.name || '').localeCompare(b.p.name || '') || (a.idx - b.idx));
+    }
+    return indeksli.map(x => x.p);
+  }
+
+  function kataloqQefesiQur(siyahi, hedefQefes) {
+    const qefes = hedefQefes || document.getElementById('mehsulQefes') || document.querySelector('.kataloq-qefes');
     if (!qefes) return;
 
     if (!siyahi || siyahi.length === 0) {
-      qefes.innerHTML = '<p style="text-align:center; grid-column:1 / -1; padding:3rem 0; color:#888;">No products found.</p>';
+      qefes.innerHTML = '<div class="filtr-bos"><p>No products match the selected filters.</p><button type="button" class="filtr-sifirla" data-sifirla="1">Reset Filters</button></div>';
       return;
     }
 
@@ -899,49 +1078,205 @@ document.addEventListener('DOMContentLoaded', () => {
             title: tap.name,
             basePrice: tap.price,
             image: tap.featuredImage || tap.image,
-            size: 'M'
+            size: varsayilanOlcuAl(tap),
+            color: (tap.variants && tap.variants[0] && tap.variants[0].color) || 'Black'
           });
         }
       });
     });
   }
 
+  function olcuSiraIndeksi(sz) {
+    const sira = ['XS', 'S', 'M', 'L', 'XL', 'XXL', 'XXXL', '3XL', 'XXXXL', '4XL', 'XXXXXL', '5XL', '8', '10', '12', '14', '16', '18', '10oz', 'One Size'];
+    const i = sira.indexOf(sz);
+    return i === -1 ? 999 : i;
+  }
+
+  function filtrPanelIdareQur(esasAlCb, qefesAlCb, bolme) {
+    const panelEl = document.querySelector('.bolme-panel');
+    if (!panelEl) return () => {};
+
+    const siralaQutu = panelEl.querySelector('.bolme-sirala');
+    const secimSirala = document.getElementById('siralaSecim');
+    const sayEl = document.getElementById('bolmeSay') || panelEl.querySelector('.bolme-say');
+
+    let idareQutu = panelEl.querySelector('.bolme-idare');
+    if (!idareQutu && siralaQutu) {
+      idareQutu = document.createElement('div');
+      idareQutu.className = 'bolme-idare';
+      const filtrAcBtn = document.createElement('button');
+      filtrAcBtn.type = 'button';
+      filtrAcBtn.id = 'filtrAcBtn';
+      filtrAcBtn.className = 'filtr-dugme';
+      filtrAcBtn.textContent = 'Filters';
+      idareQutu.appendChild(filtrAcBtn);
+      panelEl.insertBefore(idareQutu, siralaQutu);
+      idareQutu.appendChild(siralaQutu);
+    }
+
+    const filtrAcBtn = document.getElementById('filtrAcBtn');
+    let filtrPanel = document.getElementById('filtrPanel');
+    if (!filtrPanel) {
+      filtrPanel = document.createElement('div');
+      filtrPanel.id = 'filtrPanel';
+      filtrPanel.className = 'filtr-panel';
+      panelEl.insertAdjacentElement('afterend', filtrPanel);
+    }
+
+    const aktivSay = (hal) => [hal.nov, hal.olcu, hal.reng, hal.qiymet].filter(Boolean).length;
+
+    const variantlariYenile = (esaslar, hal) => {
+      const novler = [...new Set(esaslar.map(p => p.category).filter(Boolean))];
+      const olculer = [...new Set(esaslar.flatMap(mehsulOlculerSiyahi))].sort((a, b) => olcuSiraIndeksi(a) - olcuSiraIndeksi(b));
+      const rengler = [...new Set(esaslar.flatMap(mehsulRenglerSiyahi))].sort();
+
+      if (hal.nov && !novler.includes(hal.nov)) hal.nov = '';
+      if (hal.olcu && !olculer.includes(hal.olcu)) hal.olcu = '';
+      if (hal.reng && !rengler.includes(hal.reng)) hal.reng = '';
+
+      const qruplar = [];
+      if (novler.length > 1) {
+        qruplar.push(`
+          <div class="filtr-qrup">
+            <label for="filtrNov">Category:</label>
+            <select id="filtrNov" class="filtr-secim" data-filtr="nov">
+              <option value="">All Categories</option>
+              ${novler.map(n => `<option value="${n}"${hal.nov === n ? ' selected' : ''}>${n}</option>`).join('')}
+            </select>
+          </div>
+        `);
+      }
+      if (olculer.length > 1) {
+        qruplar.push(`
+          <div class="filtr-qrup">
+            <label for="filtrOlcu">Size:</label>
+            <select id="filtrOlcu" class="filtr-secim" data-filtr="olcu">
+              <option value="">All Sizes</option>
+              ${olculer.map(o => `<option value="${o}"${hal.olcu === o ? ' selected' : ''}>${o}</option>`).join('')}
+            </select>
+          </div>
+        `);
+      }
+      if (rengler.length > 1) {
+        qruplar.push(`
+          <div class="filtr-qrup">
+            <label for="filtrReng">Colour:</label>
+            <select id="filtrReng" class="filtr-secim" data-filtr="reng">
+              <option value="">All Colours</option>
+              ${rengler.map(r => `<option value="${r}"${hal.reng === r ? ' selected' : ''}>${r}</option>`).join('')}
+            </select>
+          </div>
+        `);
+      }
+      qruplar.push(`
+        <div class="filtr-qrup">
+          <label for="filtrQiymet">Price:</label>
+          <select id="filtrQiymet" class="filtr-secim" data-filtr="qiymet">
+            <option value="">All Prices</option>
+            <option value="alt25"${hal.qiymet === 'alt25' ? ' selected' : ''}>Under ${qiymetHeddiFormat(25)}</option>
+            <option value="25-35"${hal.qiymet === '25-35' ? ' selected' : ''}>${qiymetHeddiFormat(25)} - ${qiymetHeddiFormat(35)}</option>
+            <option value="ust35"${hal.qiymet === 'ust35' ? ' selected' : ''}>Over ${qiymetHeddiFormat(35)}</option>
+          </select>
+        </div>
+      `);
+
+      const say = aktivSay(hal);
+      if (say > 0 || hal.sirala !== 'featured') {
+        qruplar.push('<button type="button" class="filtr-sifirla" id="filtrSifirla">Clear All</button>');
+      }
+      filtrPanel.innerHTML = qruplar.join('');
+
+      filtrPanel.querySelectorAll('.filtr-secim').forEach(sel => {
+        sel.addEventListener('change', (e) => {
+          const acar = sel.getAttribute('data-filtr');
+          const cari = filtrHalAl(bolme);
+          cari[acar] = e.target.value;
+          filtrHalYaz(bolme, cari);
+          tetbiqEt();
+        });
+      });
+
+      const sifBtn = document.getElementById('filtrSifirla');
+      if (sifBtn) {
+        sifBtn.addEventListener('click', () => sifirla());
+      }
+    };
+
+    const sifirla = () => {
+      const cari = filtrHalAl(bolme);
+      filtrHalYaz(bolme, { sirala: 'featured', nov: '', olcu: '', reng: '', qiymet: '', aciq: cari.aciq });
+      tetbiqEt();
+    };
+
+    const tetbiqEt = () => {
+      const esaslar = esasAlCb();
+      const hal = filtrHalAl(bolme);
+      const qefes = qefesAlCb();
+
+      if (secimSirala && secimSirala.value !== hal.sirala) {
+        secimSirala.value = hal.sirala;
+      }
+
+      variantlariYenile(esaslar, hal);
+
+      const say = aktivSay(hal);
+      if (filtrAcBtn) {
+        filtrAcBtn.textContent = say > 0 ? `Filters (${say})` : 'Filters';
+        filtrAcBtn.classList.toggle('aktiv', hal.aciq || say > 0);
+        filtrAcBtn.setAttribute('aria-expanded', (hal.aciq || say > 0) ? 'true' : 'false');
+      }
+      filtrPanel.classList.toggle('aciq', hal.aciq || say > 0);
+
+      const suzulmus = atributFiltrle(esaslar, hal);
+      const siralanmis = siralaMehsullar(suzulmus, hal.sirala);
+
+      if (sayEl) {
+        sayEl.textContent = `Showing ${siralanmis.length} Product${siralanmis.length === 1 ? '' : 's'}`;
+      }
+
+      kataloqQefesiQur(siralanmis, qefes);
+      if (qefes) {
+        const bosBtn = qefes.querySelector('[data-sifirla]');
+        if (bosBtn) bosBtn.addEventListener('click', sifirla);
+      }
+    };
+
+    if (secimSirala && !secimSirala.dataset.bagli) {
+      secimSirala.dataset.bagli = '1';
+      secimSirala.addEventListener('change', (e) => {
+        const hal = filtrHalAl(bolme);
+        hal.sirala = e.target.value;
+        filtrHalYaz(bolme, hal);
+        tetbiqEt();
+      });
+    }
+
+    if (filtrAcBtn && !filtrAcBtn.dataset.bagli) {
+      filtrAcBtn.dataset.bagli = '1';
+      filtrAcBtn.addEventListener('click', () => {
+        const hal = filtrHalAl(bolme);
+        hal.aciq = !filtrPanel.classList.contains('aciq');
+        filtrHalYaz(bolme, hal);
+        filtrPanel.classList.toggle('aciq', hal.aciq);
+        filtrAcBtn.classList.toggle('aktiv', hal.aciq || aktivSay(hal) > 0);
+        filtrAcBtn.setAttribute('aria-expanded', hal.aciq ? 'true' : 'false');
+      });
+    }
+
+    return tetbiqEt;
+  }
+
   function bolmeSehifesiQur() {
     const bolme = sehifeBolmesiTap();
     if (!bolme) return;
 
-    let bolmeMehsullari = mehsulFiltrle(mehsullar, bolme);
-
-    const sayEl = document.getElementById('bolmeSay') || document.querySelector('.bolme-say');
-    if (sayEl) {
-      sayEl.textContent = `Showing ${bolmeMehsullari.length} Products`;
-    }
-
-    kataloqQefesiQur(bolmeMehsullari);
-
-    const secimSirala = document.getElementById('siralaSecim');
-    if (secimSirala) {
-      secimSirala.addEventListener('change', (e) => {
-        const val = e.target.value;
-        let siralanmis = [...bolmeMehsullari];
-        if (val === 'price-asc') {
-          siralanmis.sort((a, b) => {
-            const pa = (a.prices && a.prices[cariValyuta] !== undefined) ? a.prices[cariValyuta] : a.price;
-            const pb = (b.prices && b.prices[cariValyuta] !== undefined) ? b.prices[cariValyuta] : b.price;
-            return pa - pb;
-          });
-        } else if (val === 'price-desc') {
-          siralanmis.sort((a, b) => {
-            const pa = (a.prices && a.prices[cariValyuta] !== undefined) ? a.prices[cariValyuta] : a.price;
-            const pb = (b.prices && b.prices[cariValyuta] !== undefined) ? b.prices[cariValyuta] : b.price;
-            return pb - pa;
-          });
-        } else if (val === 'name-asc') {
-          siralanmis.sort((a, b) => a.name.localeCompare(b.name));
-        }
-        kataloqQefesiQur(siralanmis);
-      });
-    }
+    const tetbiqEt = filtrPanelIdareQur(
+      () => mehsulFiltrle(mehsullar, bolme),
+      () => document.getElementById('mehsulQefes') || document.querySelector('.kataloq-qefes'),
+      bolme
+    );
+    aktivSiyahiYenile = tetbiqEt;
+    tetbiqEt();
   }
 
   function mehsulDetaliQur() {
@@ -953,6 +1288,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     let mal = mehsullar.find(p => p.id === id) || mehsullar[0];
     if (!mal) return;
+
+    sonBaxilanElaveEt(mal.id);
 
     document.title = `${mal.name} | Peaky Blinders Official Store`;
     basliqEl.textContent = mal.name;
@@ -988,54 +1325,123 @@ document.addEventListener('DOMContentLoaded', () => {
       else bolmeKecid.href = '/t-shirts/';
     }
 
-    let detalOlcu = 'M';
+    const variantlar = Array.isArray(mal.variants) ? mal.variants.filter(v => v && v.color) : [];
+    let detalReng = (variantlar[0] && variantlar[0].color) || 'Black';
+    let detalOlcu = varsayilanOlcuAl(mal, detalReng);
+
+    const olcuQutuWrap = document.querySelector('.detal-olcu-qutu');
     const olcuQutu = document.querySelector('.olcu-secimler');
-    if (olcuQutu && mal.variants && mal.variants[0] && Array.isArray(mal.variants[0].sizes)) {
-      const olcuSiyahisi = mal.variants[0].sizes.map(s => s.size);
-      if (olcuSiyahisi.length > 0) {
-        detalOlcu = olcuSiyahisi.includes('M') ? 'M' : olcuSiyahisi[0];
-        olcuQutu.innerHTML = olcuSiyahisi.map(sz => `
-          <button class="olcu-btn ${sz === detalOlcu ? 'aktiv' : ''}" data-olcu="${sz}">${sz}</button>
-        `).join('');
+
+    const olculeriCek = (reng) => {
+      if (!olcuQutu) return;
+      const olcuSiyahisi = mehsulOlculeriAl(mal, reng);
+      if (!olcuSiyahisi.includes(detalOlcu)) {
+        detalOlcu = varsayilanOlcuAl(mal, reng);
       }
+      olcuQutu.innerHTML = olcuSiyahisi.map(sz =>
+        `<button type="button" class="olcu-btn ${sz === detalOlcu ? 'aktiv' : ''}" data-olcu="${sz}">${sz}</button>`
+      ).join('');
+      olcuQutu.querySelectorAll('.olcu-btn').forEach(pill => {
+        pill.addEventListener('click', () => {
+          olcuQutu.querySelectorAll('.olcu-btn').forEach(p => p.classList.remove('aktiv'));
+          pill.classList.add('aktiv');
+          detalOlcu = pill.getAttribute('data-olcu') || detalOlcu;
+        });
+      });
+    };
+
+    if (olcuQutuWrap && variantlar.length > 0) {
+      let rengQutu = document.querySelector('.detal-reng-qutu');
+      if (!rengQutu) {
+        rengQutu = document.createElement('div');
+        rengQutu.className = 'detal-reng-qutu';
+        olcuQutuWrap.parentNode.insertBefore(rengQutu, olcuQutuWrap);
+      }
+      rengQutu.innerHTML = `
+        <div class="detal-olcu-etiket">Colour: <span id="detalRengAd">${detalReng}</span></div>
+        <div class="reng-secimler">
+          ${variantlar.map(v => `
+            <button type="button" class="reng-btn ${v.color === detalReng ? 'aktiv' : ''}" data-reng="${v.color}" title="${v.color}" aria-label="${v.color}">
+              <span class="reng-daire" style="background-color:${v.colorHex || '#111111'};"></span>
+              <span class="reng-metn">${v.color}</span>
+            </button>
+          `).join('')}
+        </div>
+      `;
+      rengQutu.querySelectorAll('.reng-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          detalReng = btn.getAttribute('data-reng') || detalReng;
+          rengQutu.querySelectorAll('.reng-btn').forEach(b => b.classList.remove('aktiv'));
+          btn.classList.add('aktiv');
+          const rengAdEl = document.getElementById('detalRengAd');
+          if (rengAdEl) rengAdEl.textContent = detalReng;
+          olculeriCek(detalReng);
+        });
+      });
     }
 
-    document.querySelectorAll('.detal-olcu-qutu .olcu-btn').forEach(pill => {
-      pill.addEventListener('click', () => {
-        document.querySelectorAll('.detal-olcu-qutu .olcu-btn').forEach(p => p.classList.remove('aktiv'));
-        pill.classList.add('aktiv');
-        detalOlcu = pill.getAttribute('data-olcu') || 'M';
-      });
-    });
+    olculeriCek(detalReng);
 
     const atDugme = document.getElementById('detalAt');
-    if (atDugme) {
+    if (atDugme && !atDugme.dataset.bagli) {
+      atDugme.dataset.bagli = '1';
       atDugme.addEventListener('click', () => {
         sebeteAt({
           id: mal.id,
           title: mal.name,
           basePrice: mal.price,
           image: mal.featuredImage || mal.image,
-          size: detalOlcu
+          size: detalOlcu,
+          color: detalReng
         });
       });
     }
   }
 
+  function mehsulAxtarisUygunmu(p, qLower) {
+    if (!qLower) return true;
+    const hisse = qLower.split(/\s+/).filter(Boolean);
+    const tamMetn = [
+      p.name || '',
+      p.category || '',
+      p.id || '',
+      ...mehsulRenglerSiyahi(p),
+      ...mehsulOlculerSiyahi(p)
+    ].join(' ').toLowerCase();
+    return hisse.every(h => tamMetn.includes(h));
+  }
+
+  function axtarSonAl() {
+    return yaddasJsonAl('peaky_axtar_son', []);
+  }
+
+  function axtarSonElaveEt(sorgu) {
+    const q = (sorgu || '').trim();
+    if (!q) return;
+    const evvelki = axtarSonAl().filter(x => x.toLowerCase() !== q.toLowerCase());
+    evvelki.unshift(q);
+    yaddasJsonYaz('peaky_axtar_son', evvelki.slice(0, 6));
+  }
+
   function axtarisGoster(sorgu) {
     if (!axtarisNetice) return;
-    const q = sorgu.trim().toLowerCase();
+    const q = (sorgu || '').trim().toLowerCase();
 
     const uygunlar = q
-      ? mehsullar.filter(p => p.name.toLowerCase().includes(q) || (p.category && p.category.toLowerCase().includes(q)))
+      ? mehsullar.filter(p => mehsulAxtarisUygunmu(p, q))
       : mehsullar.slice(0, 8);
 
+    const sonAxtar = axtarSonAl();
+    const sonHtml = (!q && sonAxtar.length > 0)
+      ? `<div class="axtar-son-qutu"><div class="axtar-son-basliq"><span>Recent Searches</span><button type="button" class="axtar-son-sil" id="axtarSonSil">Clear</button></div><div class="axtar-son-cikler">${sonAxtar.map(s => `<button type="button" class="axtar-son-cik" data-sorgu="${s}">${s}</button>`).join('')}</div></div>`
+      : '';
+
     if (uygunlar.length === 0) {
-      axtarisNetice.innerHTML = '<p style="text-align:center; padding:2rem; color:#888;">No products found.</p>';
+      axtarisNetice.innerHTML = sonHtml + '<p style="text-align:center; padding:2rem; color:#888;">No products found.</p>';
       return;
     }
 
-    axtarisNetice.innerHTML = uygunlar.map(p => `
+    axtarisNetice.innerHTML = sonHtml + uygunlar.map(p => `
       <div class="axtar-setir" data-id="${p.id}" style="display:flex; gap:12px; align-items:center; padding:10px 0; border-bottom:1px solid #333; cursor:pointer;">
         <img src="${p.featuredImage || p.image}" alt="${p.name}" style="width:48px; height:58px; object-fit:cover;">
         <div>
@@ -1045,9 +1451,26 @@ document.addEventListener('DOMContentLoaded', () => {
       </div>
     `).join('');
 
+    const sonSilBtn = document.getElementById('axtarSonSil');
+    if (sonSilBtn) {
+      sonSilBtn.addEventListener('click', () => {
+        yaddasSil('peaky_axtar_son');
+        axtarisGoster('');
+      });
+    }
+
+    axtarisNetice.querySelectorAll('.axtar-son-cik').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const s = btn.getAttribute('data-sorgu') || '';
+        if (axtarisGiris) axtarisGiris.value = s;
+        axtarisGoster(s);
+      });
+    });
+
     axtarisNetice.querySelectorAll('.axtar-setir').forEach(setir => {
       setir.addEventListener('click', () => {
         const id = setir.getAttribute('data-id');
+        if (q) axtarSonElaveEt(sorgu);
         window.location.href = `/product/?id=${id}`;
       });
     });
@@ -1072,48 +1495,99 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  function sehifeAxtarisiIcraEt(sorgu, urlYenile = true) {
+  function axtarisToolbarTeminEt(goster) {
+    const netice = document.getElementById('axtarQefes');
+    if (!netice) return null;
+    let panel = document.getElementById('axtarPanel');
+    if (!panel) {
+      panel = document.createElement('div');
+      panel.id = 'axtarPanel';
+      panel.className = 'bolme-panel';
+      panel.innerHTML = `
+        <div class="bolme-say" id="bolmeSay">Showing 0 Products</div>
+        <div class="bolme-sirala">
+          <label for="siralaSecim">Sort:</label>
+          <select id="siralaSecim" class="sirala-secim">
+            <option value="featured">Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+          </select>
+        </div>
+      `;
+      netice.parentNode.insertBefore(panel, netice);
+    }
+    panel.style.display = goster ? 'flex' : 'none';
+    const filtrPanel = document.getElementById('filtrPanel');
+    if (filtrPanel && !goster) filtrPanel.classList.remove('aciq');
+    return panel;
+  }
+
+  function sehifeAxtarisiIcraEt(sorgu, urlYenile = true, hamisi = false) {
     const netice = document.getElementById('axtarQefes');
     if (!netice) return;
 
     const q = (sorgu || '').trim();
-    if (!q) {
-      netice.innerHTML = '';
+    if (!q && !hamisi) {
+      axtarisToolbarTeminEt(false);
+      const sonlar = axtarSonAl();
+      if (sonlar.length > 0) {
+        netice.innerHTML = `
+          <div class="axtar-bos">
+            <div class="axtar-son-cikler axtar-son-aciq">
+              <span class="axtar-son-etiket">Recent searches:</span>
+              ${sonlar.map(s => `<button type="button" class="axtar-son-cik" data-sorgu="${s}">${s}</button>`).join('')}
+              <button type="button" class="axtar-son-sil" id="axtarSehifeSonSil">Clear</button>
+            </div>
+          </div>
+        `;
+        netice.querySelectorAll('.axtar-son-cik').forEach(b => {
+          b.addEventListener('click', () => {
+            const giris = document.getElementById('axtarSehifeGiris');
+            if (giris) giris.value = b.getAttribute('data-sorgu') || '';
+            sehifeAxtarisiIcraEt(b.getAttribute('data-sorgu') || '', true, false);
+          });
+        });
+        const silBtn = document.getElementById('axtarSehifeSonSil');
+        if (silBtn) silBtn.addEventListener('click', () => {
+          yaddasSil('peaky_axtar_son');
+          sehifeAxtarisiIcraEt('', false, false);
+        });
+      } else {
+        netice.innerHTML = '';
+      }
       if (urlYenile) {
         history.pushState(null, '', window.location.pathname);
       }
+      aktivSiyahiYenile = () => {};
       return;
     }
 
+    if (q) axtarSonElaveEt(q);
+
     if (urlYenile) {
-      history.pushState(null, '', `?search=${encodeURIComponent(q)}`);
+      history.pushState(null, '', q ? `?search=${encodeURIComponent(q)}` : '?all=1');
     }
 
     const qLower = q.toLowerCase();
-    const tapilanlar = mehsullar.filter(p => {
-      const ad = (p.name || '').toLowerCase();
-      const kat = (p.category || '').toLowerCase();
-      const id = (p.id || '').toLowerCase();
-      return ad.includes(qLower) || kat.includes(qLower) || id.includes(qLower);
-    });
+    const esasUygun = hamisi && !q
+      ? mehsullar.slice()
+      : mehsullar.filter(p => mehsulAxtarisUygunmu(p, qLower));
 
-    if (tapilanlar.length === 0) {
+    if (esasUygun.length === 0) {
+      axtarisToolbarTeminEt(false);
       netice.innerHTML = `<div class="axtar-bos"><p>No products found matching "${q}".</p></div>`;
+      aktivSiyahiYenile = () => {};
       return;
     }
 
-    netice.innerHTML = tapilanlar.map((p, i) => `
-      <a href="/product/?id=${p.id}" class="axtar-kart" data-mehsul="${p.id}">
-        <div class="axtar-sekil-qutu">
-          <img src="${p.featuredImage || p.image}" alt="${p.name}" class="axtar-sekil" decoding="async"${i >= 8 ? ' loading="lazy"' : ''}>
-          ${favoriDugmeHtml(p.id)}
-        </div>
-        <div class="axtar-melumat">
-          <h3 class="axtar-ad">${p.name}</h3>
-          <div class="axtar-qiymet reqem-eyni" data-qiymet="${p.price}" data-mehsul="${p.id}">${qiymetFormat(p.price, p.id)}</div>
-        </div>
-      </a>
-    `).join('');
+    axtarisToolbarTeminEt(true);
+    const tetbiqEt = filtrPanelIdareQur(
+      () => esasUygun,
+      () => document.getElementById('axtarQefes'),
+      'axtar'
+    );
+    aktivSiyahiYenile = tetbiqEt;
+    tetbiqEt();
   }
 
   function axtarisSehifesiniQur() {
@@ -1137,30 +1611,38 @@ document.addEventListener('DOMContentLoaded', () => {
 
     form.addEventListener('submit', (e) => {
       e.preventDefault();
-      sehifeAxtarisiIcraEt(giris.value, true);
+      sehifeAxtarisiIcraEt(giris.value, true, false);
     });
 
     const parametrler = new URLSearchParams(window.location.search);
     const ilkinSorgu = parametrler.get('search') || parametrler.get('q') || '';
+    const hamisi = parametrler.get('all') === '1';
     if (ilkinSorgu.trim()) {
       giris.value = ilkinSorgu.trim();
       if (gonderBtn) {
         gonderBtn.style.opacity = '1';
         gonderBtn.style.pointerEvents = 'auto';
       }
-      sehifeAxtarisiIcraEt(ilkinSorgu.trim(), false);
+      sehifeAxtarisiIcraEt(ilkinSorgu.trim(), false, false);
+    } else if (hamisi) {
+      if (gonderBtn) {
+        gonderBtn.style.opacity = '0';
+        gonderBtn.style.pointerEvents = 'none';
+      }
+      sehifeAxtarisiIcraEt('', false, true);
     } else {
       if (gonderBtn) {
         gonderBtn.style.opacity = '0';
         gonderBtn.style.pointerEvents = 'none';
       }
-      netice.innerHTML = '';
+      sehifeAxtarisiIcraEt('', false, false);
       giris.focus();
     }
 
     window.addEventListener('popstate', () => {
       const p = new URLSearchParams(window.location.search);
       const s = p.get('search') || p.get('q') || '';
+      const h = p.get('all') === '1';
       giris.value = s;
       if (gonderBtn) {
         if (s.trim().length > 0) {
@@ -1171,7 +1653,7 @@ document.addEventListener('DOMContentLoaded', () => {
           gonderBtn.style.pointerEvents = 'none';
         }
       }
-      sehifeAxtarisiIcraEt(s, false);
+      sehifeAxtarisiIcraEt(s, false, h);
     });
   }
 
@@ -1271,7 +1753,63 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  function hamisiKecidiYoxla() {
+    const yol = window.location.pathname;
+    if ((yol === '/' || yol === '/index.html') && window.location.hash === '#all') {
+      window.location.replace('/search/?all=1');
+      return true;
+    }
+    return false;
+  }
+
+  document.querySelectorAll('a[href="/#all"]').forEach(link => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.location.href = '/search/?all=1';
+    });
+  });
+
+  window.addEventListener('hashchange', hamisiKecidiYoxla);
+
+  window.addEventListener('storage', (e) => {
+    if (!e.key) return;
+    if (e.key === 'peaky_sebet') {
+      sebet = yaddasJsonAl('peaky_sebet', []);
+      sebetiYenile();
+    } else if (e.key === 'peaky_favoriler') {
+      favoriler = yaddasJsonAl('peaky_favoriler', []);
+      favorileriYenile();
+    } else if (e.key === 'peaky_valyuta') {
+      const yeni = yaddasAl('peaky_valyuta', 'GBP');
+      if (mezenne[yeni]) {
+        cariValyuta = yeni;
+        qiymetleriYenile();
+        aktivSiyahiYenile();
+      }
+    } else if (e.key === 'peaky_kupon') {
+      kuponKodu = yaddasAl('peaky_kupon', '');
+      sebetiYenile();
+    } else if (e.key === 'peaky_filtrler') {
+      aktivSiyahiYenile();
+    }
+  });
+
+  window.addEventListener('pageshow', () => {
+    const yeniVal = yaddasAl('peaky_valyuta', '');
+    if (yeniVal && mezenne[yeniVal] && yeniVal !== cariValyuta) {
+      cariValyuta = yeniVal;
+      qiymetleriYenile();
+    }
+    sebet = yaddasJsonAl('peaky_sebet', sebet);
+    favoriler = yaddasJsonAl('peaky_favoriler', favoriler);
+    kuponKodu = yaddasAl('peaky_kupon', kuponKodu);
+    sebetiYenile();
+    favorileriYenile();
+    aktivSiyahiYenile();
+  });
+
   function proqramiBaslat() {
+    if (hamisiKecidiYoxla()) return;
     basSehifeVitrin(mehsullar);
     basSehifeSlayder(mehsullar);
     bolmeSehifesiQur();
