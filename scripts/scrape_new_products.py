@@ -27,15 +27,12 @@ def main():
     raw_products = fetch_json(products_list_url)
     print(f"Total products fetched: {len(raw_products)}")
 
-    # Load existing products.json to preserve desired curated ordering
     with open("products.json", "r", encoding="utf-8") as f:
         existing_pj = json.load(f)
         order_map = {p["id"]: i for i, p in enumerate(existing_pj["products"])}
 
-    # Map products by slug (urlName)
     product_map = {p["urlName"]: p for p in raw_products}
 
-    # Order slugs: known order first, then any extra
     all_slugs = list(product_map.keys())
     all_slugs.sort(key=lambda slug: order_map.get(slug, 999999))
 
@@ -66,22 +63,17 @@ def main():
         p = product_map[slug]
         detail = details_map.get(slug) or {}
 
-        # Category mapping
         category = map_category(p.get("types"))
 
-        # Color thumbnails map: colorName -> hex
         color_thumbs = p.get("colorThumbnails") or {}
 
-        # Build variants
         variants = []
         options = detail.get("options") or {}
 
         if isinstance(options, dict):
-            # Iterate through colors
             for color_name, opt_data in options.items():
                 hex_val = color_thumbs.get(color_name, {}).get("value", "")
                 if not hex_val:
-                    # fallback to groupColour or default
                     hex_val = opt_data.get("colour", "")
 
                 sizes_dict = opt_data.get("sizes") or {}
@@ -100,7 +92,6 @@ def main():
                     "sizes": sizes_list
                 })
 
-        # Image URL
         image_url = p.get("image") or ""
         product_url = f"https://peakyblinders.shop/product/{slug}/"
 
@@ -142,3 +133,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+# emilhs9

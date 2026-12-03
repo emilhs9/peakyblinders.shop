@@ -1,29 +1,21 @@
-/* ==========================================================
-   PEAKY BLINDERS OFFICIAL STORE - MASTER STYLESHEET (app.css)
-   Pixel-perfect 1:1 replica of https://peakyblinders.shop/
-   Teemill Engine Architecture: Courier Prime & Roboto Condensed
-   ========================================================== */
-
-@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Roboto+Condensed:ital,wght@0,400;0,700;1,400;1,700&display=swap');
-
 :root {
-  --primary-color: #253646;
-  --primary-hover: #1a2733;
-  --color-wine: #702E3F;
-  --color-navy: #253646;
-  --bg-black: #000000;
-  --bg-dark: #0b0b0b;
-  --bg-white: #ffffff;
-  --text-dark: #000000;
-  --text-muted: #555555;
-  --border-color: #e5e5e5;
+  --esas: #253646;
+  --esas-tund: #1a2733;
+  --qirmizi: #702E3F;
+  --goy: #253646;
+  --qara: #000000;
+  --tund-fon: #0b0b0b;
+  --ag: #ffffff;
+  --yazi: #000000;
+  --boz: #555555;
+  --serhed: #e5e5e5;
 
-  --font-serif: 'Courier Prime', Courier, monospace;
-  --font-sans: 'Roboto Condensed', 'Roboto Condensed Fallback', -apple-system, BlinkMacSystemFont, sans-serif;
+  --serif: 'Courier Prime', Courier, monospace;
+  --sans: 'Roboto Condensed', 'Roboto Condensed Fallback', -apple-system, BlinkMacSystemFont, sans-serif;
 
-  --header-height: 56px;
-  --transition-fast: 0.15s ease;
-  --transition-smooth: 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  --basliq-h: 56px;
+  --kecid: 0.15s ease;
+  --kecid-yumsaq: 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
 }
 
 *,
@@ -43,9 +35,9 @@ html {
 }
 
 body {
-  font-family: var(--font-serif);
-  background-color: var(--bg-white);
-  color: var(--text-dark);
+  font-family: var(--serif);
+  background-color: var(--ag);
+  color: var(--yazi);
   line-height: 1.5;
   overflow-x: clip;
   scrollbar-width: none !important;
@@ -85,14 +77,11 @@ button {
   cursor: pointer;
 }
 
-.tabular-nums {
+.reqem-eyni {
   font-variant-numeric: tabular-nums;
 }
 
-/* ==========================================================
-   CONTAINER SYSTEM (1:1 TEEMILL BREAKPOINTS)
-   ========================================================== */
-.container {
+.qutu {
   width: 100%;
   margin-right: auto;
   margin-left: auto;
@@ -101,39 +90,36 @@ button {
 }
 
 @media (min-width: 768px) {
-  .container {
+  .qutu {
     max-width: 720px;
   }
 }
 
 @media (min-width: 992px) {
-  .container {
+  .qutu {
     max-width: 960px;
   }
 }
 
 @media (min-width: 1200px) {
-  .container {
+  .qutu {
     max-width: 1140px;
   }
 }
 
-/* ==========================================================
-   1. STICKY HEADER & NAVBAR
-   ========================================================== */
-.site-header {
+.basliq {
   position: sticky;
   top: 0;
   left: 0;
   width: 100%;
-  height: var(--header-height);
+  height: var(--basliq-h);
   background-color: #000000;
   color: #ffffff;
   z-index: 1000;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
-.header-container {
+.basliq-qutu {
   height: 100%;
   display: flex;
   align-items: center;
@@ -141,39 +127,39 @@ button {
   gap: clamp(2.5rem, 4.5vw, 4rem);
 }
 
-.header-left-group {
+.basliq-sol {
   display: flex;
   align-items: center;
   gap: 2.5rem;
 }
 
-.logo-wrapper {
+.loqo-qutu {
   display: flex;
   align-items: center;
   height: 100%;
   flex-shrink: 0;
 }
 
-.site-logo {
+.loqo {
   height: 40px;
   width: auto;
   object-fit: contain;
   display: block;
-  transition: opacity var(--transition-fast);
+  transition: opacity var(--kecid);
 }
 
-.site-logo:hover {
+.loqo:hover {
   opacity: 0.9;
 }
 
-.main-navigation {
+.esas-nav {
   display: flex;
   align-items: center;
   gap: 1.15rem;
 }
 
-.nav-link {
-  font-family: var(--font-sans);
+.nav-kecid {
+  font-family: var(--sans);
   font-size: 16px;
   line-height: 24px;
   font-weight: 700;
@@ -182,14 +168,14 @@ button {
   color: #ffffff;
   white-space: nowrap;
   display: block;
-  transition: opacity var(--transition-fast);
+  transition: opacity var(--kecid);
 }
 
-.nav-link:hover {
+.nav-kecid:hover {
   opacity: 0.75;
 }
 
-.header-actions {
+.basliq-sag {
   display: flex;
   align-items: center;
   gap: 1.25rem;
@@ -197,7 +183,7 @@ button {
   flex-shrink: 0;
 }
 
-.action-btn {
+.ikon-btn {
   color: #ffffff;
   cursor: pointer;
   display: inline-flex;
@@ -210,14 +196,14 @@ button {
   border: none;
   position: relative;
   text-decoration: none;
-  transition: opacity var(--transition-fast);
+  transition: opacity var(--kecid);
 }
 
-.action-btn:hover {
+.ikon-btn:hover {
   opacity: 0.7;
 }
 
-.action-btn svg {
+.ikon-btn svg {
   width: auto;
   height: 18px;
   max-height: 18px;
@@ -225,13 +211,13 @@ button {
   display: block;
 }
 
-.currency-dropdown-wrap {
+.val-qutu {
   position: relative;
   display: inline-flex;
   align-items: center;
 }
 
-.currency-btn {
+.val-dugme {
   color: #ffffff;
   cursor: pointer;
   display: inline-flex;
@@ -243,19 +229,19 @@ button {
   padding: 0 4px;
   background: transparent;
   border: none;
-  font-family: var(--font-serif);
+  font-family: var(--serif);
   font-size: 1.35rem;
   line-height: 1;
   position: relative;
-  transition: opacity var(--transition-fast);
+  transition: opacity var(--kecid);
 }
 
-.currency-btn:hover {
+.val-dugme:hover {
   opacity: 0.7;
 }
 
-.currency-btn #headerCurrencySymbol {
-  font-family: var(--font-serif);
+.val-dugme #valSimvol {
+  font-family: var(--serif);
   font-weight: 700;
   color: #ffffff;
   display: inline-flex;
@@ -264,14 +250,14 @@ button {
   line-height: 1;
 }
 
-.currency-btn #headerCurrencySymbol svg {
+.val-dugme #valSimvol svg {
   height: 24px;
   width: auto;
   fill: currentColor;
   display: block;
 }
 
-.currency-btn #headerCurrencySymbol sub {
+.val-dugme #valSimvol sub {
   font-size: 0.55em;
   font-weight: 700;
   line-height: 1;
@@ -279,7 +265,7 @@ button {
   margin-bottom: 2px;
 }
 
-.currency-menu {
+.val-menyu {
   position: absolute;
   top: calc(100% + 14px);
   right: -8px;
@@ -291,18 +277,18 @@ button {
   display: none;
 }
 
-.currency-menu.active {
+.val-menyu.aktiv {
   display: block;
 }
 
-.currency-menu-item {
+.val-secim {
   display: flex;
   align-items: center;
   padding: 18px 12px;
   min-height: 58px;
   cursor: pointer;
   color: #ffffff;
-  font-family: var(--font-serif);
+  font-family: var(--serif);
   font-size: 1.05rem;
   font-weight: 700;
   letter-spacing: 0.03em;
@@ -310,26 +296,26 @@ button {
   user-select: none;
 }
 
-.currency-menu-item:hover {
+.val-secim:hover {
   background-color: rgba(255, 255, 255, 0.1);
 }
 
-.currency-menu-item.active {
+.val-secim.aktiv {
   font-weight: 700;
 }
 
-.currency-menu-symbol {
+.val-simvol {
   width: 38px;
   flex-shrink: 0;
   font-size: 1.25rem;
-  font-family: var(--font-serif);
+  font-family: var(--serif);
   display: inline-flex;
   align-items: flex-end;
   font-weight: 700;
   line-height: 1;
 }
 
-.currency-menu-symbol sub {
+.val-simvol sub {
   font-size: 0.55em;
   font-weight: 700;
   line-height: 1;
@@ -337,20 +323,20 @@ button {
   margin-bottom: 2px;
 }
 
-.currency-menu-symbol svg {
+.val-simvol svg {
   height: 20px;
   width: auto;
   fill: currentColor;
   display: block;
 }
 
-.currency-menu-title {
+.val-ad {
   flex-grow: 1;
-  font-family: var(--font-serif);
+  font-family: var(--serif);
   font-weight: 700;
 }
 
-.mobile-menu-toggle {
+.menyu-dugme {
   display: none;
   color: #ffffff;
   width: 2.5rem;
@@ -362,17 +348,14 @@ button {
   gap: 5px;
 }
 
-.mobile-menu-toggle span {
+.menyu-dugme span {
   display: block;
   width: 22px;
   height: 2px;
   background-color: #ffffff;
 }
 
-/* ==========================================================
-   2. HERO BANNER
-   ========================================================== */
-.hero-section {
+.hero {
   position: relative;
   width: 100%;
   aspect-ratio: 1920 / 768;
@@ -383,7 +366,7 @@ button {
   justify-content: center;
 }
 
-.hero-banner-image {
+.hero-sekil {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -392,11 +375,7 @@ button {
   object-position: center;
 }
 
-.hero-bottom-gradient {
-  display: none;
-}
-
-.hero-content {
+.hero-mezmun {
   position: absolute;
   bottom: 18.5%;
   left: 50%;
@@ -409,8 +388,8 @@ button {
   z-index: 2;
 }
 
-.hero-title {
-  font-family: var(--font-serif);
+.hero-basliq {
+  font-family: var(--serif);
   font-size: clamp(1.6rem, 2.7vw, 2.35rem);
   font-weight: 700;
   line-height: 1.15;
@@ -420,8 +399,8 @@ button {
   white-space: nowrap;
 }
 
-.hero-subtitle {
-  font-family: var(--font-serif);
+.hero-altbasliq {
+  font-family: var(--serif);
   font-size: clamp(0.72rem, 1.05vw, 0.8125rem);
   font-weight: 400;
   line-height: 1.4;
@@ -431,7 +410,7 @@ button {
   white-space: nowrap;
 }
 
-.hero-buttons {
+.hero-btnler {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -444,7 +423,7 @@ button {
   justify-content: center;
   background-color: #ffffff;
   color: #000000;
-  font-family: var(--font-serif);
+  font-family: var(--serif);
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.02em;
@@ -454,24 +433,21 @@ button {
   border-radius: 0;
   cursor: pointer;
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
-  transition: background-color var(--transition-fast);
+  transition: background-color var(--kecid);
 }
 
 .hero-btn:hover {
   background-color: #f0f0f0;
 }
 
-/* ==========================================================
-   3. ANNOUNCEMENT STRIP (1:1 TEEMILL REPLICA)
-   ========================================================== */
-.announcement-strip {
+.elan {
   background-color: #1a1a1a;
   color: #ffffff;
   width: 100%;
   padding: 0.65rem 1rem;
   margin: 15px 0;
   text-align: center;
-  font-family: var(--font-serif);
+  font-family: var(--serif);
   font-size: 0.8125rem;
   font-weight: 700;
   letter-spacing: 0.02em;
@@ -481,36 +457,33 @@ button {
   justify-content: center;
 }
 
-.announcement-inner {
+.elan-ic {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 0.65rem;
 }
 
-.announcement-icon {
+.elan-ikon {
   display: inline-flex;
   align-items: center;
   justify-content: center;
 }
 
-.announcement-icon svg {
+.elan-ikon svg {
   width: 1.1rem;
   height: 1.1rem;
   fill: currentColor;
   display: block;
 }
 
-/* ==========================================================
-   4. 4 CATEGORY CARDS GRID (EDGE-TO-EDGE)
-   ========================================================== */
-.category-cards-section {
+.kat-bolme {
   width: 100%;
   padding: 0;
   margin: 0;
 }
 
-.category-grid {
+.kat-qefes {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 8px;
@@ -519,7 +492,7 @@ button {
   margin: 0;
 }
 
-.category-card {
+.kat-kart {
   position: relative;
   overflow: hidden;
   aspect-ratio: 1 / 1;
@@ -527,7 +500,7 @@ button {
   background-color: #000000;
 }
 
-.category-card img {
+.kat-kart img {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -535,11 +508,11 @@ button {
   transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.category-card:hover img {
+.kat-kart:hover img {
   transform: scale(1.05);
 }
 
-.category-card-overlay {
+.kat-ust {
   position: absolute;
   inset: 0;
   display: flex;
@@ -547,17 +520,17 @@ button {
   justify-content: center;
   padding-bottom: 9%;
   background: rgba(0, 0, 0, 0.12);
-  transition: background-color var(--transition-fast);
+  transition: background-color var(--kecid);
 }
 
-.category-card:hover .category-card-overlay {
+.kat-kart:hover .kat-ust {
   background: rgba(0, 0, 0, 0.25);
 }
 
-.category-card-btn {
+.kat-btn {
   background-color: #702E3F;
   color: #ffffff;
-  font-family: var(--font-serif);
+  font-family: var(--serif);
   font-size: 0.875rem;
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -567,61 +540,54 @@ button {
   align-items: center;
   justify-content: center;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
-  transition: transform var(--transition-fast), background-color var(--transition-fast);
+  transition: transform var(--kecid), background-color var(--kecid);
 }
 
-.category-card:hover .category-card-btn {
+.kat-kart:hover .kat-btn {
   transform: scale(1.05);
   background-color: #5c2432;
 }
 
-.category-card-title {
-  display: none;
-}
-
-.section-cta-wrap {
+.bolme-btn-qutu {
   text-align: center;
   padding: 2.25rem 0 1.5rem 0;
 }
 
-.btn-primary {
+.esas-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background-color: var(--primary-color);
+  background-color: var(--esas);
   color: #ffffff;
-  font-family: var(--font-serif);
+  font-family: var(--serif);
   font-size: 0.875rem;
   font-weight: 700;
   letter-spacing: 0.04em;
   padding: 0.75rem 2.5rem;
-  border: 1px solid var(--primary-color);
+  border: 1px solid var(--esas);
   border-radius: 0px;
   cursor: pointer;
-  transition: all var(--transition-fast);
+  transition: all var(--kecid);
 }
 
-.btn-primary:hover {
-  background-color: var(--primary-hover);
-  border-color: var(--primary-hover);
+.esas-btn:hover {
+  background-color: var(--esas-tund);
+  border-color: var(--esas-tund);
   transform: translateY(-2px);
 }
 
-/* ==========================================================
-   5. 8-ITEM PRODUCT GRID (2 ROWS OF 4 - 1:1 REPLICA)
-   ========================================================== */
-.products-grid-section {
+.vitrin-bolme {
   padding: 1rem 0 2.5rem 0;
 }
 
-.products-grid-8 {
+.vitrin-qefes {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 1.375rem 0.95rem;
   width: 100%;
 }
 
-.products-grid-8 .product-card {
+.vitrin-qefes .m-kart {
   display: flex;
   flex-direction: column;
   text-decoration: none;
@@ -631,11 +597,11 @@ button {
   transition: none;
 }
 
-.products-grid-8 .product-card:hover {
+.vitrin-qefes .m-kart:hover {
   transform: none;
 }
 
-.products-grid-8 .product-card-image-wrap {
+.vitrin-qefes .m-sekil-qutu {
   aspect-ratio: 3 / 4;
   overflow: hidden;
   background-color: #f2f2f2;
@@ -643,7 +609,7 @@ button {
   margin-bottom: 0;
 }
 
-.products-grid-8 .product-card-image {
+.vitrin-qefes .m-sekil {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -652,15 +618,15 @@ button {
   transition: none;
 }
 
-.products-grid-8 .product-card:hover .product-card-image {
+.vitrin-qefes .m-kart:hover .m-sekil {
   transform: none;
 }
 
-.products-grid-8 .quick-view-btn {
+.vitrin-qefes .baxis-btn {
   display: none !important;
 }
 
-.products-grid-8 .product-card-info {
+.vitrin-qefes .m-melumat {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -669,8 +635,8 @@ button {
   padding-top: 7px;
 }
 
-.products-grid-8 .product-card-title {
-  font-family: var(--font-serif), 'Courier Prime', Courier, monospace;
+.vitrin-qefes .m-ad {
+  font-family: var(--serif), 'Courier Prime', Courier, monospace;
   font-size: clamp(0.7rem, 0.85vw, 0.76rem);
   font-weight: 700;
   line-height: 1.25;
@@ -680,60 +646,42 @@ button {
   transition: none;
 }
 
-.products-grid-8 .product-card:hover .product-card-title {
+.vitrin-qefes .m-kart:hover .m-ad {
   color: #000000;
 }
 
-.products-grid-8 .product-card-price {
+.vitrin-qefes .m-qiymet {
   display: none !important;
 }
 
 @media (max-width: 992px) {
-  .products-grid-8 {
+  .vitrin-qefes {
     grid-template-columns: repeat(2, 1fr);
     gap: 1.5rem 0.75rem;
   }
 }
 
 @media (max-width: 768px) {
-  .products-grid-8 {
+  .vitrin-qefes {
     grid-template-columns: repeat(2, 1fr);
     gap: 1.25rem 0.5rem;
   }
 
-  .products-grid-8 .product-card-image-wrap {
+  .vitrin-qefes .m-sekil-qutu {
     aspect-ratio: 2 / 3;
   }
 
-  .products-grid-8 .product-card-title {
+  .vitrin-qefes .m-ad {
     font-size: 0.75rem;
     line-height: 1.3;
   }
 }
 
-.main-products-section {
+.kataloq-bolme {
   padding: 2.5rem 0 3.5rem 0;
 }
 
-.section-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 2rem;
-  border-bottom: 2px solid var(--text-dark);
-  padding-bottom: 0.75rem;
-}
-
-.section-title {
-  font-family: var(--font-serif);
-  font-size: clamp(1.5rem, 2.5vw, 2rem);
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: -0.01em;
-}
-
-/* 6. Peaky Blinders T-Shirts / Best Sellers Carousel Slider (1:1 Replica) */
-.tshirts-carousel-section {
+.slayder-bolme {
   padding: 1.5rem 0 0 0;
   position: relative;
   width: 100%;
@@ -741,13 +689,13 @@ button {
   overflow: hidden;
 }
 
-.tshirts-carousel-wrapper {
+.slayder-qutu {
   position: relative;
   width: 100%;
   padding: 0 14px;
 }
 
-.tshirts-carousel-track {
+.slayder-zolaq {
   display: flex;
   gap: 10px;
   overflow-x: auto;
@@ -761,13 +709,13 @@ button {
   user-select: none;
 }
 
-.tshirts-carousel-track::-webkit-scrollbar {
+.slayder-zolaq::-webkit-scrollbar {
   display: none !important;
   width: 0 !important;
   height: 0 !important;
 }
 
-.tshirt-carousel-card {
+.sl-kart {
   flex: 0 0 calc((100% - 7 * 10px) / 8);
   scroll-snap-align: start;
   display: flex;
@@ -781,16 +729,16 @@ button {
   transition: none;
 }
 
-.tshirt-carousel-spacer {
+.sl-bosluq {
   flex: 0 0 calc(4 * ((100% - 7 * 10px) / 8) + 4 * 10px);
   pointer-events: none;
 }
 
-.tshirt-carousel-card:hover {
+.sl-kart:hover {
   transform: none;
 }
 
-.tshirt-card-image-wrap {
+.sl-sekil-qutu {
   position: relative;
   width: 100%;
   aspect-ratio: 1 / 1;
@@ -802,8 +750,8 @@ button {
   margin-bottom: 6px;
 }
 
-.tshirt-card-image-wrap img,
-.tshirt-carousel-card .product-card-image {
+.sl-sekil-qutu img,
+.sl-kart .m-sekil {
   width: 100%;
   height: 100%;
   object-fit: contain;
@@ -811,7 +759,7 @@ button {
   transition: none;
 }
 
-.tshirt-card-info {
+.sl-melumat {
   text-align: center;
   width: 100%;
   display: flex;
@@ -819,8 +767,8 @@ button {
   align-items: center;
 }
 
-.tshirt-card-title {
-  font-family: var(--font-serif), 'Courier Prime', Courier, monospace;
+.sl-ad {
+  font-family: var(--serif), 'Courier Prime', Courier, monospace;
   font-size: clamp(0.62rem, 0.72vw, 0.72rem);
   font-weight: 700;
   line-height: 1.25;
@@ -833,8 +781,8 @@ button {
   text-align: center;
 }
 
-.tshirt-card-price {
-  font-family: var(--font-serif), 'Courier Prime', Courier, monospace;
+.sl-qiymet {
+  font-family: var(--serif), 'Courier Prime', Courier, monospace;
   font-size: clamp(0.62rem, 0.72vw, 0.72rem);
   font-weight: 700;
   color: #000000;
@@ -842,7 +790,7 @@ button {
   margin: 0;
 }
 
-.tshirts-arrow {
+.sl-ox {
   position: absolute;
   top: 38%;
   transform: translateY(-50%);
@@ -860,39 +808,39 @@ button {
   transition: all 0.2s ease;
 }
 
-.tshirts-arrow:hover {
+.sl-ox:hover {
   background-color: #f8f8f8;
   border-color: #ccc;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
 }
 
-.tshirts-arrow.prev {
+.sl-ox.sol {
   left: 6px;
   display: none;
 }
 
-.tshirts-arrow.next {
+.sl-ox.sag {
   right: 6px;
 }
 
-.tshirts-arrow svg {
+.sl-ox svg {
   width: 10px;
   height: 10px;
   color: #444444;
   fill: currentColor;
 }
 
-.tshirts-carousel-section .section-cta-wrap {
+.slayder-bolme .bolme-btn-qutu {
   text-align: center;
   padding: 25px 0 27px 0;
   margin: 0;
   line-height: 1;
 }
 
-.best-sellers-btn {
+.satilan-btn {
   background-color: #243342;
   color: #ffffff;
-  font-family: var(--font-serif), 'Courier Prime', Courier, monospace;
+  font-family: var(--serif), 'Courier Prime', Courier, monospace;
   font-size: 0.6875rem;
   font-weight: 700;
   text-decoration: none;
@@ -905,98 +853,45 @@ button {
   border: none;
   border-radius: 0;
   letter-spacing: 0.02em;
-  transition: background-color var(--transition-fast);
+  transition: background-color var(--kecid);
 }
 
-.best-sellers-btn:hover {
+.satilan-btn:hover {
   background-color: #1a2530;
   color: #ffffff;
 }
 
 @media (max-width: 1024px) {
-  .tshirt-carousel-card {
+  .sl-kart {
     flex: 0 0 calc((100% - 3 * 10px) / 4);
   }
 
-  .tshirt-carousel-spacer {
+  .sl-bosluq {
     display: none;
   }
 }
 
 @media (max-width: 768px) {
-  .tshirt-carousel-card {
+  .sl-kart {
     flex: 0 0 calc((100% - 8px) / 2);
   }
 }
 
-.carousel-section {
-  padding: 2.5rem 0 3rem 0;
-}
-
-.carousel-nav-buttons {
-  display: flex;
-  gap: 0.5rem;
-}
-
-.carousel-arrow {
-  width: 2.5rem;
-  height: 2.5rem;
-  border: 1px solid var(--text-dark);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  background-color: transparent;
-  transition: all var(--transition-fast);
-}
-
-.carousel-arrow:hover {
-  background-color: var(--text-dark);
-  color: #ffffff;
-}
-
-.carousel-arrow svg {
-  width: 0.875rem;
-  height: 0.875rem;
-  fill: currentColor;
-}
-
-.carousel-track-container {
-  overflow: hidden;
-  position: relative;
-  padding: 0.5rem 0;
-}
-
-.carousel-track {
-  display: flex;
-  gap: 1.5rem;
-  transition: transform var(--transition-smooth);
-  will-change: transform;
-}
-
-.product-carousel-item {
-  flex: 0 0 calc((100% - 4.5rem) / 4);
-  min-width: 250px;
-}
-
-/* ==========================================================
-   6. PRODUCT CARD DESIGN
-   ========================================================== */
-.product-grid-12 {
+.kataloq-qefes {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 2rem 1.5rem;
 }
 
-.product-card {
+.m-kart {
   display: flex;
   flex-direction: column;
-  background-color: var(--bg-white);
-  transition: transform var(--transition-smooth);
+  background-color: var(--ag);
+  transition: transform var(--kecid-yumsaq);
   position: relative;
 }
 
-.product-card-image-wrap {
+.m-sekil-qutu {
   position: relative;
   aspect-ratio: 1 / 1;
   overflow: hidden;
@@ -1004,7 +899,7 @@ button {
   margin-bottom: 0.85rem;
 }
 
-.product-card-image {
+.m-sekil {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -1012,11 +907,11 @@ button {
   transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.product-card:hover .product-card-image {
+.m-kart:hover .m-sekil {
   transform: scale(1.05);
 }
 
-.quick-view-btn {
+.baxis-btn {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -1024,7 +919,7 @@ button {
   opacity: 0;
   background-color: rgba(0, 0, 0, 0.88);
   color: #ffffff;
-  font-family: var(--font-sans);
+  font-family: var(--sans);
   font-size: 0.8125rem;
   font-weight: 700;
   text-transform: uppercase;
@@ -1033,54 +928,51 @@ button {
   white-space: nowrap;
   cursor: pointer;
   border-radius: 0px;
-  transition: all var(--transition-fast);
+  transition: all var(--kecid);
 }
 
-.product-card:hover .quick-view-btn {
+.m-kart:hover .baxis-btn {
   opacity: 1;
   transform: translateX(-50%) translateY(0);
 }
 
-.quick-view-btn:hover {
-  background-color: var(--primary-color);
+.baxis-btn:hover {
+  background-color: var(--esas);
 }
 
-.product-card-info {
+.m-melumat {
   display: flex;
   flex-direction: column;
   flex-grow: 1;
 }
 
-.product-card-title {
-  font-family: var(--font-serif);
+.m-ad {
+  font-family: var(--serif);
   font-size: 0.9375rem;
   font-weight: 700;
   line-height: 1.35;
-  color: var(--text-dark);
+  color: var(--yazi);
   margin-bottom: 0.5rem;
-  transition: color var(--transition-fast);
+  transition: color var(--kecid);
 }
 
-.product-card:hover .product-card-title {
-  color: var(--primary-color);
+.m-kart:hover .m-ad {
+  color: var(--esas);
 }
 
-.product-card-price {
-  font-family: var(--font-serif);
+.m-qiymet {
+  font-family: var(--serif);
   font-size: 0.9375rem;
   font-weight: 700;
-  color: var(--text-dark);
+  color: var(--yazi);
   margin-bottom: 0.25rem;
 }
 
-.product-add-btn {
+.m-at-btn {
   display: none;
 }
 
-/* ==========================================================
-   7. LOOKBOOK 4-IMAGE GRID (EDGE TO EDGE)
-   ========================================================== */
-.lookbook-section {
+.lb-bolme {
   width: 100%;
   padding: 0;
   margin: 0;
@@ -1088,7 +980,7 @@ button {
   overflow: hidden;
 }
 
-.lookbook-grid {
+.lb-qefes {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 0;
@@ -1097,7 +989,7 @@ button {
   padding: 0;
 }
 
-.lookbook-item {
+.lb-element {
   width: 100%;
   aspect-ratio: 1 / 1;
   overflow: hidden;
@@ -1105,17 +997,14 @@ button {
   padding: 0;
 }
 
-.lookbook-item img {
+.lb-element img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
 }
 
-/* ==========================================================
-   8. EDITORIAL STORY SECTION (#253646)
-   ========================================================== */
-.story-section {
+.hekaye-bolme {
   background-color: #253646;
   color: #ffffff;
   padding: 5rem 0 5.25rem 0;
@@ -1123,14 +1012,14 @@ button {
   text-align: left;
 }
 
-.story-content {
+.hekaye-mezmun {
   max-width: 880px;
   margin: 0;
   text-align: left;
 }
 
-.story-title {
-  font-family: var(--font-serif);
+.hekaye-basliq {
+  font-family: var(--serif);
   font-size: 1.25rem;
   font-weight: 700;
   text-transform: none;
@@ -1140,45 +1029,39 @@ button {
   color: #ffffff;
 }
 
-.story-text {
-  font-family: var(--font-serif);
+.hekaye-metn {
+  font-family: var(--serif);
   font-size: 0.8125rem;
   line-height: 1.7;
   color: #ffffff;
   margin-bottom: 1.625rem;
 }
 
-.story-text:last-child {
+.hekaye-metn:last-child {
   margin-bottom: 0;
 }
 
-.story-text em {
+.hekaye-metn em {
   font-style: italic;
 }
 
-/* ==========================================================
-   9. BANNERS (FULLWIDTH)
-   ========================================================== */
-.banner-fullwidth {
+.tam-banner {
   width: 100%;
   overflow: hidden;
 }
 
-.banner-fullwidth img {
+.tam-banner img {
   width: 100%;
   height: auto;
   display: block;
 }
 
-/* ==========================================================
-   10. HIGHLIGHTS 4 CARDS SECTION
-   ========================================================== */
-.highlights-section {
+.secme-bolme {
   padding: 3rem 0 25px 0;
 }
 
-.highlights-title {
-  font-family: var(--font-serif), 'Courier Prime', Courier, monospace;
+.secme-basliq {
+  font-family: var(--serif), 'Courier Prime', Courier, monospace;
   font-size: clamp(1.2rem, 1.6vw, 1.35rem);
   font-weight: 700;
   text-align: center;
@@ -1188,14 +1071,14 @@ button {
   text-transform: none;
 }
 
-.highlights-grid {
+.secme-qefes {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 1.25rem;
   margin-bottom: 0;
 }
 
-.highlight-card {
+.secme-kart {
   display: flex;
   flex-direction: column;
   text-decoration: none;
@@ -1204,7 +1087,7 @@ button {
   background: transparent;
 }
 
-.highlight-card-image-wrap {
+.secme-sekil-qutu {
   position: relative;
   overflow: hidden;
   aspect-ratio: 1 / 1;
@@ -1212,7 +1095,7 @@ button {
   background-color: #f2f2f2;
 }
 
-.highlight-card-image {
+.secme-sekil {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -1220,18 +1103,18 @@ button {
   transition: transform 0.4s ease;
 }
 
-.highlight-card:hover .highlight-card-image {
+.secme-kart:hover .secme-sekil {
   transform: scale(1.03);
 }
 
-.highlight-card-info {
+.secme-melumat {
   padding-top: 8px;
   text-align: left;
   width: 100%;
 }
 
-.highlight-card-title {
-  font-family: var(--font-serif), 'Courier Prime', Courier, monospace;
+.secme-ad {
+  font-family: var(--serif), 'Courier Prime', Courier, monospace;
   font-size: clamp(0.7rem, 0.85vw, 0.76rem);
   font-weight: 700;
   line-height: 1.25;
@@ -1240,17 +1123,17 @@ button {
   text-align: left;
 }
 
-.highlights-section .section-cta-wrap {
+.secme-bolme .bolme-btn-qutu {
   text-align: center;
   padding: 60px 0 0 0;
   margin: 0;
   line-height: 1;
 }
 
-.highlights-btn {
+.secme-btn {
   background-color: #243342;
   color: #ffffff;
-  font-family: var(--font-serif), 'Courier Prime', Courier, monospace;
+  font-family: var(--serif), 'Courier Prime', Courier, monospace;
   font-size: 0.8125rem;
   font-weight: 700;
   text-decoration: none;
@@ -1264,25 +1147,22 @@ button {
   border: none;
   border-radius: 0;
   letter-spacing: 0.02em;
-  transition: background-color var(--transition-fast);
+  transition: background-color var(--kecid);
 }
 
-.highlights-btn:hover {
+.secme-btn:hover {
   background-color: #1a2530;
   color: #ffffff;
 }
 
-/* ==========================================================
-   11. QUALITY GUARANTEE (#702E3F)
-   ========================================================== */
-.trust-section {
+.guven-bolme {
   background-color: #702E3F;
   color: #ffffff;
   padding: 24px 0;
 }
 
-.trust-title {
-  font-family: var(--font-serif), 'Courier Prime', Courier, monospace;
+.guven-basliq {
+  font-family: var(--serif), 'Courier Prime', Courier, monospace;
   font-size: 1.2rem;
   font-weight: 700;
   text-transform: none;
@@ -1293,7 +1173,7 @@ button {
   line-height: 1.25;
 }
 
-.trust-grid {
+.guven-qefes {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   column-gap: 2rem;
@@ -1303,14 +1183,14 @@ button {
   align-items: flex-start;
 }
 
-.trust-item {
+.guven-element {
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
 }
 
-.trust-icon-box {
+.guven-ikon {
   height: 36px;
   display: flex;
   align-items: center;
@@ -1318,7 +1198,7 @@ button {
   margin-bottom: 22px;
 }
 
-.trust-icon-box svg {
+.guven-ikon svg {
   height: 33px;
   width: auto;
   max-width: 42px;
@@ -1326,276 +1206,32 @@ button {
   fill: #ffffff;
 }
 
-.trust-text {
-  font-family: var(--font-serif), 'Courier Prime', Courier, monospace;
+.guven-metn {
+  font-family: var(--serif), 'Courier Prime', Courier, monospace;
   font-size: 0.9375rem;
   font-weight: 700;
   color: #ffffff;
   white-space: nowrap;
   line-height: 1.25;
-}
-
-/* ==========================================================
-   12. NEWSLETTER & FOOTER SECTION (#000000)
-   ========================================================== */
-.bottom-footer-section {
-  background-color: #000000;
-  color: #ffffff;
-  padding: 108px 0 0 0;
-  text-align: center;
-}
-
-.bottom-footer-section .container {
-  max-width: 1400px;
-}
-
-.newsletter-wrap {
-  max-width: 480px;
-  width: 100%;
-  margin: 0 auto;
-  text-align: center;
-}
-
-.newsletter-title {
-  font-family: var(--font-serif), 'Courier Prime', Courier, monospace;
-  font-size: 2.24rem;
-  font-weight: 700;
-  text-transform: none;
-  color: #ffffff;
-  margin-bottom: 11px;
-  line-height: 1.25;
-  letter-spacing: 0.02em;
-}
-
-.newsletter-subtitle {
-  font-family: var(--font-serif), 'Courier Prime', Courier, monospace;
-  font-size: 0.9375rem;
-  line-height: 1.55;
-  color: #ffffff;
-  margin-bottom: 30px;
-  text-align: center;
-}
-
-.newsletter-subtitle .subtitle-line {
-  display: inline-block;
-  white-space: nowrap;
 }
 
 @media (max-width: 480px) {
-  .newsletter-subtitle .subtitle-line {
-    white-space: normal;
-  }
-}
-
-.newsletter-form {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  width: 100%;
-}
-
-.form-field-wrap {
-  position: relative;
-  width: 100%;
-  margin-bottom: 24px;
-}
-
-.form-field-wrap:nth-child(2) {
-  margin-bottom: 18px;
-}
-
-.newsletter-input {
-  width: 100%;
-  height: 48px;
-  background-color: transparent;
-  border: 1px solid #ffffff;
-  font-family: var(--font-serif), 'Courier Prime', Courier, monospace;
-  font-size: 1.05rem;
-  color: #ffffff;
-  padding: 0 14px;
-  border-radius: 0;
-  outline: none;
-  box-sizing: border-box;
-}
-
-.newsletter-input::placeholder {
-  color: #ffffff;
-  opacity: 1;
-}
-
-.newsletter-input:focus {
-  border-color: #ffffff;
-}
-
-.field-required {
-  position: absolute;
-  right: 10px;
-  bottom: -7px;
-  background-color: #000000;
-  padding: 0 4px;
-  font-family: var(--font-serif), 'Courier Prime', Courier, monospace;
-  font-size: 0.8rem;
-  color: #ffffff;
-  line-height: 1;
-  pointer-events: none;
-}
-
-.newsletter-submit {
-  width: 122px;
-  height: 48px;
-  background-color: #253646;
-  color: #ffffff;
-  font-family: var(--font-serif), 'Courier Prime', Courier, monospace;
-  font-size: 1.05rem;
-  font-weight: 700;
-  border: none;
-  border-radius: 0;
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0;
-  margin: 0 0 28px 0;
-  transition: background-color var(--transition-fast);
-}
-
-.newsletter-submit:hover {
-  background-color: #1a2733;
-}
-
-.newsletter-policy-link {
-  font-family: var(--font-serif), 'Courier Prime', Courier, monospace;
-  font-size: 0.9625rem;
-  color: #ffffff;
-  text-decoration: none;
-  margin: 0;
-  line-height: 1;
-  display: inline-block;
-}
-
-.newsletter-policy-link:hover {
-  text-decoration: underline;
-}
-
-.footer-legal-wrap {
-  width: 100%;
-  max-width: 1400px;
-  margin: 0 auto;
-  padding-top: 140px;
-  padding-bottom: 34px;
-  text-align: center;
-  position: relative;
-}
-
-.footer-legal-text {
-  font-family: var(--font-serif), 'Courier Prime', Courier, monospace;
-  font-size: 1.05rem;
-  line-height: 1.5;
-  color: #ffffff;
-  text-align: center;
-  width: 100%;
-  margin: 0 auto;
-}
-
-.legal-text-p {
-  margin: 0;
-  display: inline-block;
-  text-align: center;
-}
-
-.legal-line-1 {
-  display: inline-block;
-  white-space: nowrap;
-}
-
-.legal-line-2 {
-  display: inline-block;
-  white-space: nowrap;
-  margin-top: 7px;
-}
-
-.legal-icon-anchor {
-  position: relative;
-  display: inline-block;
-}
-
-.social-link-floating {
-  position: absolute;
-  bottom: calc(100% + 48px);
-  left: 50%;
-  transform: translateX(-50%);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  color: #ffffff;
-  transition: opacity var(--transition-fast);
-}
-
-.social-link-floating:hover {
-  opacity: 0.75;
-}
-
-.social-link-floating svg {
-  width: 53px;
-  height: 53px;
-  fill: currentColor;
-}
-
-.social-link-floating[aria-label="YouTube"] svg {
-  width: 64px;
-  height: 45px;
-}
-
-@media (max-width: 1150px) {
-  .footer-legal-wrap {
-    padding-top: 40px;
   }
 
-  .legal-line-1,
-  .legal-line-2 {
-    white-space: normal;
-  }
-
-  .social-link-floating {
-    position: static;
-    transform: none;
-    margin: 0 16px 20px 16px;
-  }
-
-  .legal-icon-anchor {
-    display: inline;
-  }
-}
-
-.footer-banner {
-  width: 100%;
-  overflow: hidden;
-  line-height: 0;
-}
-
-.footer-banner-img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
-/* ==========================================================
-   13. MULTI-COLUMN SITE FOOTER & SUBFOOTER (#000000)
-   ========================================================== */
-.site-main-footer {
+.ayaq {
   background-color: #000000;
   color: #ffffff;
   padding: 40px 0 48px 0;
 }
 
-.site-footer-inner {
+.ayaq-ic {
   width: 100%;
   margin: 0 auto;
   padding: 0 1rem;
   transform: none;
 }
 
-.site-footer-cols {
+.ayaq-sutunlar {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
@@ -1603,8 +1239,8 @@ button {
   gap: 2rem;
 }
 
-.footer-col-title {
-  font-family: var(--font-serif), 'Courier Prime', Courier, monospace;
+.ayaq-basliq {
+  font-family: var(--serif), 'Courier Prime', Courier, monospace;
   font-size: 1.125rem;
   font-weight: 700;
   color: #ffffff;
@@ -1612,7 +1248,7 @@ button {
   text-transform: none;
 }
 
-.footer-links-list {
+.ayaq-siyahi {
   list-style: none;
   padding: 0;
   margin: 0;
@@ -1621,46 +1257,46 @@ button {
   gap: 8px;
 }
 
-.footer-links-list a {
-  font-family: var(--font-serif), 'Courier Prime', Courier, monospace;
+.ayaq-siyahi a {
+  font-family: var(--serif), 'Courier Prime', Courier, monospace;
   font-size: 1.03125rem;
   color: #ffffff;
   text-decoration: none;
   line-height: 1.35;
-  transition: opacity var(--transition-fast);
+  transition: opacity var(--kecid);
 }
 
-.footer-links-list a:hover {
+.ayaq-siyahi a:hover {
   opacity: 0.75;
 }
 
-.footer-col-pay {
+.ayaq-odeme {
   max-width: 480px;
 }
 
-.footer-pay-desc {
-  font-family: var(--font-serif), 'Courier Prime', Courier, monospace;
+.ayaq-izah {
+  font-family: var(--serif), 'Courier Prime', Courier, monospace;
   font-size: 0.984375rem;
   line-height: 1.45;
   color: #ffffff;
   margin-bottom: 18px;
 }
 
-.footer-recaptcha-desc {
-  font-family: var(--font-serif), 'Courier Prime', Courier, monospace;
+.ayaq-qoruma {
+  font-family: var(--serif), 'Courier Prime', Courier, monospace;
   font-size: 0.84375rem;
   line-height: 1.4;
   color: #ffffff;
   margin-bottom: 21px;
 }
 
-.footer-payment-icons {
+.ayaq-kartlar {
   display: flex;
   align-items: center;
   gap: 15px;
 }
 
-.payment-badge-pill {
+.kart-nisan {
   background-color: #ffffff;
   color: #000000;
   border-radius: 3px;
@@ -1673,54 +1309,54 @@ button {
   box-sizing: border-box;
 }
 
-.payment-badge-pill svg {
+.kart-nisan svg {
   width: 100%;
   height: 22px;
   fill: currentColor;
 }
 
-.currency-symbols {
+.val-simvollar {
   display: flex;
   align-items: flex-end;
   gap: 18px;
-  font-family: var(--font-serif), 'Courier Prime', Courier, monospace;
+  font-family: var(--serif), 'Courier Prime', Courier, monospace;
   font-size: 1.35rem;
   color: #ffffff;
 }
 
-.currency-symbols sub {
+.val-simvollar sub {
   font-size: 0.55em;
   vertical-align: -0.1em;
   line-height: 1;
 }
 
-.currency-symbol {
+.val-nisan {
   cursor: pointer;
   line-height: 1;
   display: inline-flex;
   align-items: flex-end;
   padding-bottom: 5px;
   border-bottom: 3px solid transparent;
-  transition: border-color var(--transition-fast);
+  transition: border-color var(--kecid);
 }
 
-.currency-symbol svg {
+.val-nisan svg {
   height: 22px;
   width: auto;
   fill: currentColor;
   display: block;
 }
 
-.currency-symbol:hover {
+.val-nisan:hover {
   border-bottom-color: rgba(255, 255, 255, 0.4);
 }
 
-.currency-symbol.active,
-.currency-symbol.active:hover {
+.val-nisan.aktiv,
+.val-nisan.aktiv:hover {
   border-bottom-color: #ffffff;
 }
 
-.site-subfooter {
+.alt-ayaq {
   background-color: #3b3b3d;
   min-height: 35px;
   padding: 8px 0;
@@ -1730,45 +1366,42 @@ button {
   box-sizing: border-box;
 }
 
-.subfooter-links {
+.alt-kecidler {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 30px;
 }
 
-.subfooter-links a {
-  font-family: var(--font-serif), 'Courier Prime', Courier, monospace;
+.alt-kecidler a {
+  font-family: var(--serif), 'Courier Prime', Courier, monospace;
   font-size: 0.85rem;
   color: #ffffff;
   text-decoration: none;
   line-height: 1.2;
-  transition: opacity var(--transition-fast);
+  transition: opacity var(--kecid);
 }
 
-.subfooter-links a:hover {
+.alt-kecidler a:hover {
   opacity: 0.75;
 }
 
-/* ==========================================================
-   15. DRAWERS & MODALS
-   ========================================================== */
-.drawer-backdrop {
+.qutu-fon {
   position: fixed;
   inset: 0;
   background-color: rgba(0, 0, 0, 0.6);
   z-index: 1200;
   opacity: 0;
   visibility: hidden;
-  transition: all var(--transition-smooth);
+  transition: all var(--kecid-yumsaq);
 }
 
-.drawer-backdrop.active {
+.qutu-fon.aktiv {
   opacity: 1;
   visibility: visible;
 }
 
-.cart-drawer {
+.yan-qutu {
   position: fixed;
   top: 0;
   right: 0;
@@ -1776,19 +1409,19 @@ button {
   width: 100%;
   max-width: 440px;
   background-color: #ffffff;
-  color: var(--text-dark);
+  color: var(--yazi);
   z-index: 1300;
   transform: translateX(100%);
-  transition: transform var(--transition-smooth);
+  transition: transform var(--kecid-yumsaq);
   display: flex;
   flex-direction: column;
 }
 
-.cart-drawer.active {
+.yan-qutu.aktiv {
   transform: translateX(0);
 }
 
-.drawer-header {
+.qutu-basliq {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1796,143 +1429,47 @@ button {
   border-bottom: none;
 }
 
-.drawer-title {
-  font-family: var(--font-serif);
+.qutu-ad {
+  font-family: var(--serif);
   font-size: 1.15rem;
   font-weight: 700;
   text-transform: none;
   color: #111111;
 }
 
-.drawer-close {
+.qutu-bagla {
   font-size: 1.5rem;
   line-height: 1;
   cursor: pointer;
-  color: var(--text-dark);
+  color: var(--yazi);
   background: transparent;
   border: none;
   padding: 0;
 }
 
-.cart-drawer-body {
+.qutu-beden {
   flex-grow: 1;
   overflow-y: auto;
   padding: 1.5rem;
 }
 
-.cart-empty-message {
+.qutu-bos {
   text-align: center;
   padding: 4rem 1.5rem;
   color: #111111;
-  font-family: var(--font-serif);
+  font-family: var(--serif);
   font-size: 0.95rem;
   letter-spacing: 0.02em;
 }
 
-.cart-item-row {
-  display: flex;
-  gap: 1rem;
-  margin-bottom: 1.25rem;
-  padding-bottom: 1.25rem;
-  border-bottom: 1px solid #f0f0f0;
-}
-
-.cart-item-thumb {
-  width: 72px;
-  height: 72px;
-  object-fit: cover;
-  flex-shrink: 0;
-  background-color: #f6f6f6;
-}
-
-.cart-item-details {
-  flex-grow: 1;
-  display: flex;
-  flex-direction: column;
-}
-
-.cart-item-title {
-  font-family: var(--font-serif);
+.fav-ad {
+  font-family: var(--serif);
   font-size: 0.9375rem;
   font-weight: 700;
   margin-bottom: 0.25rem;
 }
 
-.cart-item-meta {
-  font-size: 0.8125rem;
-  color: #777777;
-  margin-bottom: 0.5rem;
-}
-
-.cart-item-qty-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.qty-control {
-  display: inline-flex;
-  align-items: center;
-  border: 1px solid #cccccc;
-}
-
-.qty-btn {
-  width: 28px;
-  height: 28px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  font-weight: 700;
-}
-
-.qty-val {
-  padding: 0 0.5rem;
-  font-size: 0.875rem;
-}
-
-.cart-item-del-btn {
-  font-size: 0.8125rem;
-  color: #cc0000;
-  cursor: pointer;
-  text-decoration: underline;
-}
-
-.cart-drawer-footer {
-  padding: 1.5rem;
-  border-top: 1px solid var(--border-color);
-  background-color: #fafafa;
-}
-
-.cart-subtotal-row {
-  display: flex;
-  justify-content: space-between;
-  font-family: var(--font-serif);
-  font-size: 1.125rem;
-  font-weight: 700;
-  margin-bottom: 1rem;
-}
-
-.checkout-btn {
-  width: 100%;
-  padding: 0.9rem 1rem;
-  background-color: var(--primary-color);
-  color: #ffffff;
-  font-family: var(--font-serif);
-  font-size: 1rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  border: none;
-  cursor: pointer;
-  transition: background-color var(--transition-fast);
-}
-
-.checkout-btn:hover {
-  background-color: var(--primary-hover);
-}
-
-.modal-overlay {
+.modal-fon {
   position: fixed;
   inset: 0;
   background-color: rgba(0, 0, 0, 0.65);
@@ -1943,15 +1480,15 @@ button {
   padding: 1.5rem;
   opacity: 0;
   visibility: hidden;
-  transition: all var(--transition-smooth);
+  transition: all var(--kecid-yumsaq);
 }
 
-.modal-overlay.active {
+.modal-fon.aktiv {
   opacity: 1;
   visibility: visible;
 }
 
-.modal-container {
+.modal-qutu {
   background-color: #ffffff;
   max-width: 820px;
   width: 100%;
@@ -1962,7 +1499,7 @@ button {
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
 }
 
-.modal-close-btn {
+.modal-bagla {
   position: absolute;
   top: 1rem;
   right: 1rem;
@@ -1970,53 +1507,53 @@ button {
   line-height: 1;
   cursor: pointer;
   z-index: 10;
-  color: var(--text-dark);
+  color: var(--yazi);
 }
 
-.modal-image-col {
+.modal-sekil {
   background-color: #f6f6f6;
   aspect-ratio: 1 / 1;
 }
 
-.modal-image-col img {
+.modal-sekil img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
-.modal-info-col {
+.modal-melumat {
   padding: 2.5rem 2rem;
   display: flex;
   flex-direction: column;
 }
 
-.modal-product-title {
-  font-family: var(--font-serif);
+.modal-ad {
+  font-family: var(--serif);
   font-size: 1.35rem;
   font-weight: 700;
   margin-bottom: 0.5rem;
 }
 
-.modal-product-price {
-  font-family: var(--font-serif);
+.modal-qiymet {
+  font-family: var(--serif);
   font-size: 1.25rem;
   font-weight: 700;
   margin-bottom: 1.5rem;
 }
 
-.size-selector-label {
+.olcu-etiket {
   font-size: 0.875rem;
   font-weight: 700;
   margin-bottom: 0.5rem;
 }
 
-.size-options {
+.olcu-secimler {
   display: flex;
   gap: 0.5rem;
   margin-bottom: 2rem;
 }
 
-.size-pill {
+.olcu-btn {
   width: 40px;
   height: 40px;
   border: 1px solid #cccccc;
@@ -2024,46 +1561,43 @@ button {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: var(--font-serif);
+  font-family: var(--serif);
   font-weight: 700;
   cursor: pointer;
-  transition: all var(--transition-fast);
+  transition: all var(--kecid);
 }
 
-.size-pill.active,
-.size-pill:hover {
-  background-color: var(--primary-color);
+.olcu-btn.aktiv,
+.olcu-btn:hover {
+  background-color: var(--esas);
   color: #ffffff;
-  border-color: var(--primary-color);
+  border-color: var(--esas);
 }
 
-.toast-notice {
+.bildiris {
   position: fixed;
   bottom: 2rem;
   right: 2rem;
-  background-color: var(--primary-color);
+  background-color: var(--esas);
   color: #ffffff;
   padding: 1rem 1.5rem;
-  font-family: var(--font-serif);
+  font-family: var(--serif);
   font-size: 0.9375rem;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
   transform: translateY(100px);
   opacity: 0;
   visibility: hidden;
-  transition: all var(--transition-smooth);
+  transition: all var(--kecid-yumsaq);
   z-index: 1500;
 }
 
-.toast-notice.show {
+.bildiris.goster {
   transform: translateY(0);
   opacity: 1;
   visibility: visible;
 }
 
-/* ==========================================================
-   16. COLLECTION / CATEGORY PAGE STYLES
-   ========================================================== */
-.collection-header-section {
+.bolme-basliq {
   background-color: #0b0b0b;
   color: #ffffff;
   padding: 3.5rem 0 2.5rem 0;
@@ -2071,8 +1605,8 @@ button {
   text-align: center;
 }
 
-.collection-breadcrumb {
-  font-family: var(--font-serif);
+.bolme-yol {
+  font-family: var(--serif);
   font-size: 0.8125rem;
   color: #888888;
   margin-bottom: 1rem;
@@ -2080,17 +1614,17 @@ button {
   letter-spacing: 0.05em;
 }
 
-.collection-breadcrumb a {
+.bolme-yol a {
   color: #aaaaaa;
-  transition: color var(--transition-fast);
+  transition: color var(--kecid);
 }
 
-.collection-breadcrumb a:hover {
+.bolme-yol a:hover {
   color: #ffffff;
 }
 
-.collection-header-title {
-  font-family: var(--font-serif);
+.bolme-ad {
+  font-family: var(--serif);
   font-size: clamp(2rem, 3.5vw, 2.75rem);
   font-weight: 700;
   text-transform: uppercase;
@@ -2098,8 +1632,8 @@ button {
   margin-bottom: 0.75rem;
 }
 
-.collection-header-desc {
-  font-family: var(--font-serif);
+.bolme-izah {
+  font-family: var(--serif);
   font-size: 1rem;
   color: #bbbbbb;
   max-width: 680px;
@@ -2107,30 +1641,30 @@ button {
   line-height: 1.5;
 }
 
-.collection-toolbar {
+.bolme-panel {
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 1.5rem 0;
   border-bottom: 1px solid #e5e5e5;
   margin-bottom: 2.5rem;
-  font-family: var(--font-serif);
+  font-family: var(--serif);
   font-size: 0.9375rem;
 }
 
-.collection-item-count {
+.bolme-say {
   color: #666666;
   font-weight: 700;
 }
 
-.collection-sort-wrap {
+.bolme-sirala {
   display: flex;
   align-items: center;
   gap: 0.5rem;
 }
 
-.collection-sort-select {
-  font-family: var(--font-serif);
+.sirala-secim {
+  font-family: var(--serif);
   font-size: 0.875rem;
   padding: 0.4rem 0.75rem;
   border: 1px solid #cccccc;
@@ -2138,10 +1672,7 @@ button {
   cursor: pointer;
 }
 
-/* ==========================================================
-   16B. MOBILE NAVIGATION DRAWER (220px DARK SIDEBAR)
-   ========================================================== */
-#mobileNavDrawer {
+#mobilMenyu {
   width: 220px;
   max-width: 220px;
   left: 0;
@@ -2151,32 +1682,32 @@ button {
   box-shadow: 4px 0 24px rgba(0, 0, 0, 0.45);
 }
 
-#mobileNavDrawer.active {
+#mobilMenyu.aktiv {
   transform: translateX(0) !important;
 }
 
-#mobileNavDrawer .drawer-header {
+#mobilMenyu .qutu-basliq {
   padding: 0.5rem 0.65rem 0;
   justify-content: flex-end;
   min-height: 36px;
 }
 
-#mobileNavDrawer .drawer-title {
+#mobilMenyu .qutu-ad {
   display: none;
 }
 
-#mobileNavDrawer .drawer-close {
+#mobilMenyu .qutu-bagla {
   color: #ffffff;
   font-size: 1.5rem;
   line-height: 1;
   padding: 0.25rem 0.35rem;
 }
 
-#mobileNavDrawer .cart-drawer-body {
+#mobilMenyu .qutu-beden {
   padding: 0.75rem 1rem 1.5rem;
 }
 
-#mobileNavDrawer .footer-links {
+#mobilMenyu .mobil-siyahi {
   list-style: none;
   margin: 0;
   padding: 0;
@@ -2185,8 +1716,8 @@ button {
   gap: 1.35rem !important;
 }
 
-#mobileNavDrawer .mobile-nav-link {
-  font-family: var(--font-sans);
+#mobilMenyu .mobil-kecid {
+  font-family: var(--sans);
   font-size: 1.2rem;
   font-weight: 700;
   line-height: 1.4;
@@ -2194,40 +1725,33 @@ button {
   text-transform: none;
   display: block;
   padding: 0.1rem 0.3rem;
-  transition: opacity var(--transition-fast);
+  transition: opacity var(--kecid);
 }
 
-#mobileNavDrawer .mobile-nav-link:hover {
+#mobilMenyu .mobil-kecid:hover {
   opacity: 0.75;
 }
 
-/* ==========================================================
-   17. RESPONSIVE BREAKPOINTS
-   ========================================================== */
 @media (max-width: 1024px) {
-  .category-grid {
+  .kat-qefes {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .product-carousel-item {
-    flex: 0 0 calc((100% - 1.5rem) / 2);
-  }
-
-  .product-grid-12 {
+  .kataloq-qefes {
     grid-template-columns: repeat(3, 1fr);
   }
 
-  .highlights-grid {
+  .secme-qefes {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
 @media (max-width: 991px) {
   :root {
-    --header-height: 56px;
+    --basliq-h: 56px;
   }
 
-  .header-container {
+  .basliq-qutu {
     display: grid;
     grid-template-columns: 1fr auto 1fr;
     align-items: center;
@@ -2235,7 +1759,7 @@ button {
     padding: 0 16px 0 8px;
   }
 
-  .mobile-menu-toggle {
+  .menyu-dugme {
     display: flex;
     justify-self: start;
     width: 40px;
@@ -2243,73 +1767,72 @@ button {
     gap: 5px;
   }
 
-  .mobile-menu-toggle span {
+  .menyu-dugme span {
     width: 18px;
     height: 1.5px;
   }
 
-  .main-navigation {
+  .esas-nav {
     display: none;
   }
 
-  .header-left-group {
+  .basliq-sol {
     justify-self: center;
     gap: 0;
     max-width: 220px;
     padding: 0 12px;
   }
 
-  .site-logo {
+  .loqo {
     height: 40px;
     max-height: 40px;
   }
 
-  .header-actions {
+  .basliq-sag {
     justify-self: end;
     margin-left: 0;
     gap: 0;
   }
 
-  .header-actions .action-btn {
+  .basliq-sag .ikon-btn {
     width: 40px;
     height: 40px;
   }
 
-  .header-actions .action-btn svg {
+  .basliq-sag .ikon-btn svg {
     height: 22px;
     max-height: 22px;
   }
 }
 
 @media (max-width: 768px) {
-  .header-actions .currency-dropdown-wrap,
-  .header-actions .favorites-open-trigger {
+  .basliq-sag .val-qutu,
+  .basliq-sag .fav-ac {
     display: none;
   }
 
-  /* Hero Section (1:1 Mobile Crop & Stacked Buttons) */
-  .hero-section {
+  .hero {
     aspect-ratio: auto;
     min-height: 540px;
     height: clamp(500px, 151.5vw, 620px);
     align-items: flex-end;
   }
 
-  .hero-content {
+  .hero-mezmun {
     bottom: 36px;
     width: 100%;
     max-width: 100%;
     padding: 0 24px;
   }
 
-  .hero-title {
+  .hero-basliq {
     white-space: normal;
     font-size: 1.75rem;
     line-height: 1.25;
     margin-bottom: 6px;
   }
 
-  .hero-subtitle {
+  .hero-altbasliq {
     white-space: normal;
     font-size: 0.875rem;
     font-weight: 700;
@@ -2318,7 +1841,7 @@ button {
     margin: 0 auto 24px auto;
   }
 
-  .hero-buttons {
+  .hero-btnler {
     flex-direction: column;
     gap: 8px;
   }
@@ -2330,8 +1853,7 @@ button {
     padding: 6px 13px;
   }
 
-  /* Announcement Strip */
-  .announcement-strip {
+  .elan {
     min-height: 64px;
     padding: 8px 16px;
     margin: 16px 0;
@@ -2340,38 +1862,37 @@ button {
     line-height: 1.5;
   }
 
-  .announcement-inner {
+  .elan-ic {
     align-items: center;
     gap: 0.5rem;
     text-align: left;
   }
 
-  .announcement-icon svg {
+  .elan-ikon svg {
     width: 18px;
     height: 18px;
   }
 
-  /* 4 Category Cards (2x2 Grid) */
-  .category-grid {
+  .kat-qefes {
     grid-template-columns: repeat(2, 1fr);
     gap: 8px;
   }
 
-  .category-card-overlay {
+  .kat-ust {
     padding-bottom: 8%;
   }
 
-  .category-card-btn {
+  .kat-btn {
     font-size: 0.875rem;
     padding: 6px 13px;
     height: 33px;
   }
 
-  .category-cards-section .section-cta-wrap {
+  .kat-bolme .bolme-btn-qutu {
     padding: 48px 16px;
   }
 
-  .category-cards-section .btn-primary {
+  .kat-bolme .esas-btn {
     width: 300px;
     max-width: 100%;
     height: 48px;
@@ -2379,37 +1900,35 @@ button {
     padding: 12px 18px;
   }
 
-  /* 8-Item Featured Products Grid */
-  .products-grid-section {
+  .vitrin-bolme {
     padding: 0 16px 48px 16px;
   }
 
-  /* Best Sellers Carousel */
-  .tshirts-carousel-section {
+  .slayder-bolme {
     padding: 0;
   }
 
-  .tshirts-carousel-wrapper {
+  .slayder-qutu {
     padding: 0 8px;
   }
 
-  .tshirt-card-title {
+  .sl-ad {
     font-size: 0.8125rem;
     line-height: 1.3;
     min-height: 2.6em;
   }
 
-  .tshirt-card-price {
+  .sl-qiymet {
     font-size: 0.8125rem;
     font-weight: 400;
     color: #333333;
   }
 
-  .tshirts-carousel-section .section-cta-wrap {
+  .slayder-bolme .bolme-btn-qutu {
     padding: 24px 16px 48px 16px;
   }
 
-  .best-sellers-btn {
+  .satilan-btn {
     width: 300px;
     max-width: 100%;
     height: 48px;
@@ -2418,79 +1937,75 @@ button {
     padding: 0 18px;
   }
 
-  /* Lookbook 2x2 Grid */
-  .lookbook-section {
+  .lb-bolme {
     margin-bottom: 48px;
   }
 
-  .lookbook-grid {
+  .lb-qefes {
     grid-template-columns: repeat(2, 1fr);
     gap: 0;
   }
 
-  /* Story Section (Contained #253646 Box with 16px White Margins) */
-  .story-section {
+  .hekaye-bolme {
     background-color: #ffffff;
     padding: 0 16px 48px 16px;
   }
 
-  .story-section > .container {
+  .hekaye-bolme > .qutu {
     background-color: #253646;
     padding: 24px 16px;
     max-width: 100%;
   }
 
-  .story-title {
+  .hekaye-basliq {
     font-size: 1.5rem;
     line-height: 1.33;
     margin-bottom: 24px;
   }
 
-  .story-text {
+  .hekaye-metn {
     font-size: 1rem;
     line-height: 1.5;
     margin-bottom: 24px;
   }
 
-  /* Middle Full-Width Banner (Portrait Crop on Mobile) */
-  .banner-fullwidth {
+  .tam-banner {
     height: clamp(480px, 151.5vw, 620px);
     margin-bottom: 48px;
   }
 
-  .banner-fullwidth img {
+  .tam-banner img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: center;
   }
 
-  /* Highlights 2x2 Grid */
-  .highlights-section {
+  .secme-bolme {
     padding: 0 16px 48px 16px;
   }
 
-  .highlights-title {
+  .secme-basliq {
     font-size: 1.75rem;
     line-height: 1.25;
     margin-bottom: 16px;
   }
 
-  .highlights-grid {
+  .secme-qefes {
     grid-template-columns: repeat(2, 1fr);
     gap: 16px 8px;
   }
 
-  .highlight-card-title {
+  .secme-ad {
     font-size: 0.75rem;
     line-height: 1.3;
   }
 
-  .highlights-section .section-cta-wrap {
+  .secme-bolme .bolme-btn-qutu {
     padding: 24px 0 0 0;
   }
 
-  .highlights-btn {
+  .secme-btn {
     width: 300px;
     max-width: 100%;
     height: 34px;
@@ -2498,76 +2013,74 @@ button {
     font-size: 0.875rem;
   }
 
-  /* Trust Section (2x2 Grid) */
-  .trust-section {
+  .guven-bolme {
     padding: 24px 0 32px 0;
   }
 
-  .trust-title {
+  .guven-basliq {
     font-size: 1.5rem;
     line-height: 1.33;
     margin-bottom: 28px;
   }
 
-  .trust-grid {
+  .guven-qefes {
     grid-template-columns: repeat(2, 1fr);
     column-gap: 12px;
     row-gap: 28px;
   }
 
-  .trust-icon-box {
+  .guven-ikon {
     height: 32px;
     margin-bottom: 12px;
   }
 
-  .trust-icon-box svg {
+  .guven-ikon svg {
     height: 30px;
   }
 
-  .trust-text {
+  .guven-metn {
     font-size: 0.75rem;
     white-space: normal;
     line-height: 1.3;
   }
 
-  /* Footer (1-Column Stacked matching peakyblinders.shop) */
-  .site-main-footer {
+  .ayaq {
     padding: 32px 0;
   }
 
-  .site-footer-cols {
+  .ayaq-sutunlar {
     display: flex;
     flex-direction: column;
     gap: 28px;
   }
 
-  .footer-col,
-  .footer-col-pay {
+  .ayaq-sutun,
+  .ayaq-odeme {
     width: 100%;
     max-width: 100%;
   }
 
-  .footer-col-title {
+  .ayaq-basliq {
     font-size: 1rem;
     margin-bottom: 14px;
   }
 
-  .footer-links-list a {
+  .ayaq-siyahi a {
     font-size: 0.9375rem;
   }
 
-  .footer-links-list br,
-  .footer-pay-desc br,
-  .footer-recaptcha-desc br {
+  .ayaq-siyahi br,
+  .ayaq-izah br,
+  .ayaq-qoruma br {
     display: none;
   }
 
-  .currency-symbols {
+  .val-simvollar {
     gap: 16px;
     flex-wrap: wrap;
   }
 
-  .site-subfooter {
+  .alt-ayaq {
     background-color: #474948;
     min-height: 50px;
     padding: 12px 15px;
@@ -2576,103 +2089,97 @@ button {
     justify-content: center;
   }
 
-  .subfooter-links {
+  .alt-kecidler {
     flex-wrap: wrap;
     gap: 10px 24px;
   }
 
-  .subfooter-links a {
+  .alt-kecidler a {
     font-size: 0.875rem;
   }
 
-  /* Collection Pages Mobile */
-  .collection-header-section {
+  .bolme-basliq {
     padding: 2rem 0 1.75rem;
   }
 
-  .collection-header-title {
+  .bolme-ad {
     font-size: 1.75rem;
   }
 
-  .collection-header-desc {
+  .bolme-izah {
     font-size: 0.9rem;
   }
 
-  .main-products-section {
+  .kataloq-bolme {
     padding: 1.25rem 0 3rem;
   }
 
-  .collection-toolbar {
+  .bolme-panel {
     flex-wrap: wrap;
     gap: 0.75rem;
     padding: 1rem 0;
     margin-bottom: 1.5rem;
   }
 
-  .product-grid-12 {
+  .kataloq-qefes {
     grid-template-columns: repeat(2, 1fr);
     gap: 1.5rem 0.75rem;
   }
 
-  .product-card-title,
-  .product-card-price {
+  .m-ad,
+  .m-qiymet {
     font-size: 0.8125rem;
   }
 
-  .product-carousel-item {
-    flex: 0 0 80%;
-  }
-
-  /* Search Page Mobile */
-  .search-page-section {
+  .axtar-bolme {
     padding: 1.5rem 0 3.5rem;
   }
 
-  .search-page-title {
+  .axtar-basliq {
     font-size: 1.75rem;
     margin-bottom: 1.25rem;
   }
 
-  .search-input-form {
+  .axtar-form {
     margin-bottom: 1.75rem;
   }
 
-  .fav-heart-btn {
+  .urek-btn {
     width: 28px;
     height: 28px;
     top: 6px;
     right: 6px;
   }
 
-  .fav-heart-btn svg {
+  .urek-btn svg {
     width: 14px;
     height: 14px;
   }
 
-  .modal-container {
+  .modal-qutu {
     grid-template-columns: 1fr;
   }
 }
 
 @media (max-width: 480px) {
-  .cart-drawer {
+  .yan-qutu {
     max-width: 100%;
   }
 
-  .cart-drawer-body {
+  .qutu-beden {
     padding: 1rem 1.125rem;
   }
 
-  .cart-drawer-footer {
+  .qutu-ayaq {
     padding: 1rem 1.125rem 1.15rem;
   }
 
-  .bag-item-thumb {
+  .canta-sekil {
     width: 70px;
     height: 82px;
   }
 
-  .toast-notice {
+  .bildiris {
     left: 1rem;
     right: 1rem;
     bottom: 1rem;
@@ -2680,14 +2187,14 @@ button {
   }
 }
 
-.search-page-section {
+.axtar-bolme {
   padding: 3rem 0 5.5rem 0;
   min-height: 65vh;
   background-color: #ffffff;
 }
 
-.search-page-title {
-  font-family: var(--font-serif);
+.axtar-basliq {
+  font-family: var(--serif);
   font-size: clamp(2rem, 3.5vw, 2.5rem);
   font-weight: 700;
   color: #000000;
@@ -2695,37 +2202,37 @@ button {
   letter-spacing: -0.01em;
 }
 
-.search-input-form {
+.axtar-form {
   max-width: 100%;
   margin-bottom: 3rem;
 }
 
-.search-field-container {
+.axtar-sahe {
   width: 100%;
 }
 
-.search-field-label {
+.axtar-etiket {
   display: block;
-  font-family: var(--font-serif);
+  font-family: var(--serif);
   font-size: 0.75rem;
   color: #666666;
   margin-bottom: 6px;
 }
 
-.search-field-box {
+.axtar-qutu {
   display: flex;
   align-items: center;
   border: 1px solid #e0e0e0;
   background-color: #ffffff;
   padding: 0.65rem 0.85rem;
-  transition: border-color var(--transition-fast);
+  transition: border-color var(--kecid);
 }
 
-.search-field-box:focus-within {
+.axtar-qutu:focus-within {
   border-color: #111111;
 }
 
-.search-field-icon {
+.axtar-ikon {
   color: #888888;
   display: flex;
   align-items: center;
@@ -2733,22 +2240,22 @@ button {
   flex-shrink: 0;
 }
 
-.search-field-icon svg {
+.axtar-ikon svg {
   width: 16px;
   height: 16px;
 }
 
-.search-field-input {
+.axtar-giris {
   flex: 1;
   border: none;
   outline: none;
   background: transparent;
-  font-family: var(--font-serif);
+  font-family: var(--serif);
   font-size: 1rem;
   color: #111111;
 }
 
-.search-field-submit {
+.axtar-gonder {
   background: none;
   border: none;
   padding: 0;
@@ -2759,46 +2266,46 @@ button {
   justify-content: center;
   margin-left: 10px;
   flex-shrink: 0;
-  transition: color var(--transition-fast), transform var(--transition-fast);
+  transition: color var(--kecid), transform var(--kecid);
 }
 
-.search-field-submit:hover {
+.axtar-gonder:hover {
   color: #111111;
 }
 
-.search-field-submit svg {
+.axtar-gonder svg {
   width: 20px;
   height: 20px;
 }
 
-.search-results-grid {
+.axtar-qefes {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 2.5rem 1.75rem;
 }
 
 @media (max-width: 1024px) {
-  .search-results-grid {
+  .axtar-qefes {
     grid-template-columns: repeat(3, 1fr);
     gap: 2rem 1.25rem;
   }
 }
 
 @media (max-width: 768px) {
-  .search-results-grid {
+  .axtar-qefes {
     grid-template-columns: repeat(2, 1fr);
     gap: 1.5rem 1rem;
   }
 }
 
-.search-product-card {
+.axtar-kart {
   text-decoration: none;
   color: inherit;
   display: flex;
   flex-direction: column;
 }
 
-.search-product-image-wrap {
+.axtar-sekil-qutu {
   position: relative;
   aspect-ratio: 1 / 1;
   overflow: hidden;
@@ -2806,7 +2313,7 @@ button {
   margin-bottom: 0.85rem;
 }
 
-.search-product-image {
+.axtar-sekil {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -2815,18 +2322,18 @@ button {
   transition: transform 0.4s ease;
 }
 
-.search-product-card:hover .search-product-image {
+.axtar-kart:hover .axtar-sekil {
   transform: scale(1.03);
 }
 
-.search-product-info {
+.axtar-melumat {
   display: flex;
   flex-direction: column;
   gap: 4px;
 }
 
-.search-product-title {
-  font-family: var(--font-serif);
+.axtar-ad {
+  font-family: var(--serif);
   font-size: 0.875rem;
   font-weight: 700;
   color: #000000;
@@ -2834,23 +2341,23 @@ button {
   margin: 0;
 }
 
-.search-product-price {
-  font-family: var(--font-serif);
+.axtar-qiymet {
+  font-family: var(--serif);
   font-size: 0.8125rem;
   font-weight: 400;
   color: #555555;
 }
 
-.search-empty-state {
+.axtar-bos {
   grid-column: 1 / -1;
   padding: 3rem 0;
   text-align: center;
-  font-family: var(--font-serif);
+  font-family: var(--serif);
   color: #777777;
   font-size: 1rem;
 }
 
-.fav-badge {
+.fav-sayac {
   position: absolute;
   top: -5px;
   right: -7px;
@@ -2860,7 +2367,7 @@ button {
   border-radius: 999px;
   background-color: #ffffff;
   color: #000000;
-  font-family: var(--font-serif);
+  font-family: var(--serif);
   font-size: 0.625rem;
   font-weight: 700;
   line-height: 15px;
@@ -2868,7 +2375,7 @@ button {
   pointer-events: none;
 }
 
-.fav-heart-btn {
+.urek-btn {
   position: absolute;
   top: 8px;
   right: 8px;
@@ -2887,65 +2394,65 @@ button {
   transition: transform 0.15s ease, background-color 0.15s ease, color 0.15s ease;
 }
 
-.fav-heart-btn svg {
+.urek-btn svg {
   width: 16px;
   height: 16px;
 }
 
-.fav-heart-btn:hover {
+.urek-btn:hover {
   transform: scale(1.08);
   background-color: #ffffff;
 }
 
-.fav-heart-btn.active {
+.urek-btn.aktiv {
   color: #d32f2f;
   background-color: #ffffff;
 }
 
-.fav-item-actions {
+.fav-emeller {
   display: flex;
   align-items: center;
   gap: 10px;
   margin-top: 6px;
 }
 
-.fav-add-btn {
+.fav-at-btn {
   background-color: #ffffff;
   color: #000000;
   border: none;
   padding: 5px 10px;
-  font-family: var(--font-serif);
+  font-family: var(--serif);
   font-size: 0.75rem;
   font-weight: 700;
   cursor: pointer;
 }
 
-.fav-add-btn:hover {
+.fav-at-btn:hover {
   opacity: 0.85;
 }
 
-.fav-remove-btn {
+.fav-sil-btn {
   background: none;
   border: none;
   color: #888888;
   text-decoration: underline;
-  font-family: var(--font-serif);
+  font-family: var(--serif);
   font-size: 0.75rem;
   cursor: pointer;
   margin-left: auto;
 }
 
-.cart-drawer-footer {
+.qutu-ayaq {
   padding: 1.25rem 1.5rem 1.35rem;
   border-top: 1px solid #e5e7eb;
   background-color: #f3f4f6;
 }
 
-.coupon-section {
+.kupon-bolme {
   margin-bottom: 1rem;
 }
 
-.coupon-toggle-btn {
+.kupon-ac {
   width: 100%;
   display: flex;
   align-items: center;
@@ -2953,77 +2460,77 @@ button {
   background: transparent;
   border: none;
   padding: 0 0 0.75rem 0;
-  font-family: var(--font-serif);
+  font-family: var(--serif);
   font-size: 0.875rem;
   font-weight: 700;
   color: #111111;
   cursor: pointer;
 }
 
-.coupon-chevron {
+.kupon-ox {
   transition: transform 0.2s ease;
 }
 
-.coupon-toggle-btn[aria-expanded="false"] .coupon-chevron {
+.kupon-ac[aria-expanded="false"] .kupon-ox {
   transform: rotate(180deg);
 }
 
-.coupon-form-wrap.collapsed {
+.kupon-qutu.bagli {
   display: none;
 }
 
-.coupon-input-row {
+.kupon-setir {
   display: flex;
   gap: 8px;
 }
 
-.coupon-input {
+.kupon-giris {
   flex: 1;
   min-width: 0;
   height: 44px;
   padding: 0 12px;
   background-color: #ffffff;
   border: 1px solid #d1d5db;
-  font-family: var(--font-serif);
+  font-family: var(--serif);
   font-size: 0.875rem;
   color: #111111;
   outline: none;
 }
 
-.coupon-input:focus {
+.kupon-giris:focus {
   border-color: #111111;
 }
 
-.coupon-apply-btn {
+.kupon-btn {
   height: 44px;
   padding: 0 18px;
   background-color: #ffffff;
   color: #111111;
   border: 1px solid #111111;
-  font-family: var(--font-serif);
+  font-family: var(--serif);
   font-size: 0.875rem;
   font-weight: 700;
   cursor: pointer;
   transition: background-color 0.15s ease, color 0.15s ease;
 }
 
-.coupon-apply-btn:hover {
+.kupon-btn:hover {
   background-color: #111111;
   color: #ffffff;
 }
 
-.coupon-status-msg {
-  font-family: var(--font-serif);
+.kupon-mesaj {
+  font-family: var(--serif);
   font-size: 0.75rem;
   margin-top: 6px;
   color: #166534;
 }
 
-.cart-subtotal-row {
+.sebet-cem-setir {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  font-family: var(--font-serif);
+  font-family: var(--serif);
   font-size: 1.05rem;
   font-weight: 700;
   color: #000000;
@@ -3031,12 +2538,12 @@ button {
   padding-top: 0.25rem;
 }
 
-.checkout-btn {
+.odenis-btn {
   width: 100%;
   padding: 0.9rem 1rem;
   background-color: #1d293b;
   color: #ffffff;
-  font-family: var(--font-serif);
+  font-family: var(--serif);
   font-size: 0.9375rem;
   font-weight: 700;
   text-transform: none;
@@ -3047,11 +2554,11 @@ button {
   transition: background-color 0.2s ease;
 }
 
-.checkout-btn:hover {
+.odenis-btn:hover {
   background-color: #0f172a;
 }
 
-.cart-trust-row {
+.sebet-guven {
   display: flex;
   align-items: center;
   justify-content: space-around;
@@ -3059,16 +2566,16 @@ button {
   padding-top: 0.25rem;
 }
 
-.cart-trust-item {
+.sebet-guven-el {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-family: var(--font-serif);
+  font-family: var(--serif);
   font-size: 0.8125rem;
   color: #222222;
 }
 
-.bag-item-row {
+.canta-setir {
   display: flex;
   gap: 14px;
   padding: 14px 0;
@@ -3076,7 +2583,7 @@ button {
   align-items: flex-start;
 }
 
-.bag-item-thumb {
+.canta-sekil {
   width: 82px;
   height: 94px;
   object-fit: cover;
@@ -3084,13 +2591,13 @@ button {
   flex-shrink: 0;
 }
 
-.bag-item-info {
+.canta-melumat {
   flex: 1;
   min-width: 0;
 }
 
-.bag-item-title {
-  font-family: var(--font-serif);
+.canta-ad {
+  font-family: var(--serif);
   font-size: 0.9375rem;
   font-weight: 700;
   color: #000000;
@@ -3098,23 +2605,23 @@ button {
   margin: 0 0 4px 0;
 }
 
-.bag-item-meta {
-  font-family: var(--font-serif);
+.canta-detal {
+  font-family: var(--serif);
   font-size: 0.8125rem;
   color: #333333;
   margin-bottom: 8px;
 }
 
-.bag-item-price-row {
+.canta-qiymet {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-family: var(--font-serif);
+  font-family: var(--serif);
   font-size: 0.9rem;
   color: #111111;
 }
 
-.bag-item-controls {
+.canta-idare {
   display: flex;
   flex-direction: column;
   align-items: flex-end;
@@ -3122,18 +2629,18 @@ button {
   flex-shrink: 0;
 }
 
-.bag-qty-wrap {
+.canta-say-qutu {
   position: relative;
   width: 72px;
 }
 
-.bag-qty-label {
+.canta-say-etiket {
   position: absolute;
   top: -7px;
   left: 8px;
   background-color: #ffffff;
   padding: 0 4px;
-  font-family: var(--font-serif);
+  font-family: var(--serif);
   font-size: 0.6875rem;
   color: #555555;
   line-height: 1;
@@ -3141,14 +2648,14 @@ button {
   z-index: 1;
 }
 
-.bag-qty-select {
+.canta-say-secim {
   width: 100%;
   height: 44px;
   padding: 0 24px 0 10px;
   border: 1px solid #d1d5db;
   background-color: #ffffff;
   color: #111111;
-  font-family: var(--font-serif);
+  font-family: var(--serif);
   font-size: 0.9rem;
   appearance: none;
   -webkit-appearance: none;
@@ -3158,7 +2665,7 @@ button {
   background-position: right 8px center;
 }
 
-.bag-remove-btn {
+.canta-sil {
   display: inline-flex;
   align-items: center;
   gap: 5px;
@@ -3166,11 +2673,12 @@ button {
   border: none;
   padding: 2px 0;
   color: #222222;
-  font-family: var(--font-serif);
+  font-family: var(--serif);
   font-size: 0.8125rem;
   cursor: pointer;
 }
 
-.bag-remove-btn:hover {
+.canta-sil:hover {
   opacity: 0.65;
 }
+/* emilhs9 */

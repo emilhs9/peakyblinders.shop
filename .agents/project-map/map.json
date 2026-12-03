@@ -7,7 +7,7 @@
       "Python"
     ],
     "analyzedAt": "2026-12-02T13:09:25.135Z",
-    "updatedAt": "2026-12-02T13:19:59.936Z",
+    "updatedAt": "2026-12-03T17:19:43.192Z",
     "stats": {
       "folders": 15,
       "files": 58,
@@ -15,7 +15,7 @@
       "routes": 0,
       "apiEndpoints": 0,
       "models": 0,
-      "functions": 7,
+      "functions": 10,
       "configs": 3,
       "edges": 72
     }
@@ -158,9 +158,9 @@
       "ext": ".css",
       "language": "css",
       "category": "style",
-      "size": 61997,
-      "mtimeMs": 1796217401445,
-      "sha256": "3b3136af663f4de34400033b55c707c49505d921de8cb70012d72ac272cad489",
+      "size": 44267,
+      "mtimeMs": 1796318167155,
+      "sha256": "77c7f3035e1d08e190cca46e18044553613c57bda35d2d2d57e425516b890d5b",
       "imports": [],
       "exports": [],
       "symbols": [],
@@ -177,9 +177,9 @@
       "ext": ".js",
       "language": "javascript",
       "category": "logic",
-      "size": 52900,
-      "mtimeMs": 1796216951064,
-      "sha256": "4b230063cf1204cca726c4a27bc722ef4476c52b6b3788be9eb1e1caf9cd40ff",
+      "size": 49863,
+      "mtimeMs": 1796318382562,
+      "sha256": "9140d812e0ef55aa69e94beb25015163052982a533cb1c22dd44a65368218df0",
       "imports": [],
       "exports": [],
       "symbols": [],
@@ -953,45 +953,6 @@
       "routes": [],
       "renders": []
     },
-    "product/index.html": {
-      "path": "product/index.html",
-      "name": "index.html",
-      "dir": "product",
-      "ext": ".html",
-      "language": "html",
-      "category": "logic",
-      "size": 42550,
-      "mtimeMs": 1796217561019,
-      "sha256": "bf30aaaee43f1e22942155582b8466ea394de08acc0cdc2ca121ca044d9c464f",
-      "imports": [],
-      "exports": [],
-      "symbols": [],
-      "apiEndpoints": [],
-      "apiCalls": [],
-      "routes": [],
-      "models": [],
-      "renders": []
-    },
-    "products-data.js": {
-      "path": "products-data.js",
-      "name": "products-data.js",
-      "dir": ".",
-      "ext": ".js",
-      "language": "javascript",
-      "category": "logic",
-      "size": 1047453,
-      "mtimeMs": 1796216951124,
-      "sha256": "81d99c536534ce3448a59e0d7c3e08af6b68526fbc9b734dd03cc465190e7c3e",
-      "imports": [],
-      "exports": [],
-      "symbols": [],
-      "renders": [],
-      "calls": [],
-      "apiEndpoints": [],
-      "apiCalls": [],
-      "routes": [],
-      "models": []
-    },
     "products.json": {
       "path": "products.json",
       "name": "products.json",
@@ -1021,9 +982,9 @@
       "ext": ".py",
       "language": "python",
       "category": "logic",
-      "size": 5200,
-      "mtimeMs": 1796216951132,
-      "sha256": "aa0b13fa3a2d15af3795debea9579cc207c9283377288cb42915c2c682b7bf5a",
+      "size": 4690,
+      "mtimeMs": 1796313876523,
+      "sha256": "411ce5d31446c394188d15bb3c22fd906688cd64c0025c23d3f13a00e6ed6d5f",
       "imports": [
         {
           "specifier": "urllib.request",
@@ -1077,7 +1038,7 @@
           "name": "main",
           "kind": "function",
           "line": 24,
-          "endLine": 141,
+          "endLine": 132,
           "async": false,
           "exported": true,
           "decorators": []
@@ -1096,23 +1057,28 @@
       "ext": ".py",
       "language": "python",
       "category": "logic",
-      "size": 4425,
-      "mtimeMs": 1796216951134,
-      "sha256": "70767dd842555ef2145ccffb7e5e154f84cef9818d0abf803439413ee5893c54",
+      "size": 6629,
+      "mtimeMs": 1796318253494,
+      "sha256": "872f9301b36698b71f9b9e518066392f838564f966506605b3972c710b42ee33",
       "imports": [
         {
-          "specifier": "json",
+          "specifier": "gzip",
           "line": 1,
           "kind": "import"
         },
         {
-          "specifier": "os",
+          "specifier": "json",
           "line": 2,
           "kind": "import"
         },
         {
-          "specifier": "sqlite3",
+          "specifier": "os",
           "line": 3,
+          "kind": "import"
+        },
+        {
+          "specifier": "sqlite3",
+          "line": 4,
           "kind": "import"
         },
         {
@@ -1121,7 +1087,7 @@
             "SimpleHTTPRequestHandler",
             "ThreadingHTTPServer"
           ],
-          "line": 4,
+          "line": 5,
           "kind": "from"
         },
         {
@@ -1130,56 +1096,78 @@
             "parse_qs",
             "urlparse"
           ],
-          "line": 5,
+          "line": 6,
           "kind": "from"
         }
       ],
       "exports": [
-        "init_db",
-        "StoreRequestHandler",
-        "StoreRequestHandler.send_json",
-        "StoreRequestHandler.do_GET",
-        "StoreRequestHandler.do_POST"
+        "db_qur",
+        "MagazaHandler",
+        "MagazaHandler.end_headers",
+        "MagazaHandler.send_json",
+        "MagazaHandler.do_GET",
+        "MagazaHandler.do_POST"
       ],
       "symbols": [
         {
-          "name": "init_db",
+          "name": "db_qur",
           "kind": "function",
-          "line": 10,
-          "endLine": 25,
+          "line": 14,
+          "endLine": 29,
           "async": false,
           "exported": true,
           "decorators": []
         },
         {
-          "name": "StoreRequestHandler",
+          "name": "MagazaHandler",
           "kind": "class",
-          "line": 28,
-          "endLine": 104,
+          "line": 32,
+          "endLine": 157,
           "bases": [
             "SimpleHTTPRequestHandler"
           ],
           "exported": true
         },
         {
-          "name": "StoreRequestHandler.send_json",
+          "name": "MagazaHandler.end_headers",
           "kind": "method",
-          "line": 29,
-          "endLine": 36,
+          "line": 33,
+          "endLine": 41,
           "exported": true
         },
         {
-          "name": "StoreRequestHandler.do_GET",
+          "name": "MagazaHandler._headers_buffer_str",
           "kind": "method",
-          "line": 38,
-          "endLine": 66,
+          "line": 43,
+          "endLine": 44,
+          "exported": false
+        },
+        {
+          "name": "MagazaHandler.send_json",
+          "kind": "method",
+          "line": 46,
+          "endLine": 53,
           "exported": true
         },
         {
-          "name": "StoreRequestHandler.do_POST",
+          "name": "MagazaHandler._try_send_gzip",
           "kind": "method",
-          "line": 68,
-          "endLine": 104,
+          "line": 55,
+          "endLine": 87,
+          "exported": false
+        },
+        {
+          "name": "MagazaHandler.do_GET",
+          "kind": "method",
+          "line": 89,
+          "endLine": 119,
+          "exported": true
+        },
+        {
+          "name": "MagazaHandler.do_POST",
+          "kind": "method",
+          "line": 121,
+          "endLine": 157,
           "exported": true
         }
       ],
@@ -1196,9 +1184,9 @@
       "ext": ".html",
       "language": "html",
       "category": "logic",
-      "size": 44112,
-      "mtimeMs": 1796217526988,
-      "sha256": "12eddacce93ce4a942adb29753fec5dae066a8f27bc301e4e21d5d4c185a3f76",
+      "size": 40428,
+      "mtimeMs": 1796318199035,
+      "sha256": "0c2e4226cd754bce9026f02206b55de2131baa1ac541cc1adbafc00fc9583d10",
       "imports": [],
       "exports": [],
       "symbols": [],
@@ -1215,9 +1203,9 @@
       "ext": ".html",
       "language": "html",
       "category": "logic",
-      "size": 44124,
-      "mtimeMs": 1796217526993,
-      "sha256": "28c52e608a9bf328558924aa02117a0ecbba1d329d398e6a013f8181d5364985",
+      "size": 40440,
+      "mtimeMs": 1796318199038,
+      "sha256": "d6babdb5e46faaf104c38bdbcd10af79bcd382aa1668f80a11b8728b8c1b6a37",
       "imports": [],
       "exports": [],
       "symbols": [],
@@ -1234,9 +1222,9 @@
       "ext": ".html",
       "language": "html",
       "category": "logic",
-      "size": 51364,
-      "mtimeMs": 1796217526923,
-      "sha256": "a67e932dd7b4537a562b3ba458b2fbbcdd1c37670fb0398195a931b4066c736c",
+      "size": 46692,
+      "mtimeMs": 1796318199042,
+      "sha256": "2cf7b74b7754314034319b69e8deab06f035fad05f175d3cc22371bd329abb9c",
       "imports": [],
       "exports": [],
       "symbols": [],
@@ -1253,9 +1241,9 @@
       "ext": ".html",
       "language": "html",
       "category": "logic",
-      "size": 44080,
-      "mtimeMs": 1796217526934,
-      "sha256": "ce59720248d5f690fb45654c0ad0097f5860132a7a5111f9d0ddea803568d896",
+      "size": 40398,
+      "mtimeMs": 1796318199045,
+      "sha256": "6a82b2725e861369e3944e4f84877418bc6e35a39c29323d76baaae06a7b72a4",
       "imports": [],
       "exports": [],
       "symbols": [],
@@ -1272,9 +1260,9 @@
       "ext": ".html",
       "language": "html",
       "category": "logic",
-      "size": 45060,
-      "mtimeMs": 1796217526984,
-      "sha256": "ef1140d0f5498755e7d7b515d7fe820d3bc62887ef9d794e6a69a2deea2b6031",
+      "size": 41299,
+      "mtimeMs": 1796318199048,
+      "sha256": "e82eb8c3e59c05e83f6a1ec43d9999ac01b7af35e5270797b1c542a46d7dcf74",
       "imports": [],
       "exports": [],
       "symbols": [],
@@ -1284,6 +1272,45 @@
       "models": [],
       "renders": []
     },
+    "product/index.html": {
+      "path": "product/index.html",
+      "name": "index.html",
+      "dir": "product",
+      "ext": ".html",
+      "language": "html",
+      "category": "logic",
+      "size": 39141,
+      "mtimeMs": 1796318199052,
+      "sha256": "f1f9e7a884e67135b1491fa3badbeb680614288d1d2328f4a8e53fd039eb7c11",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "products-data.js": {
+      "path": "products-data.js",
+      "name": "products-data.js",
+      "dir": ".",
+      "ext": ".js",
+      "language": "javascript",
+      "category": "logic",
+      "size": 433343,
+      "mtimeMs": 1796318070075,
+      "sha256": "fe88874faf42a4eff383bad80a8416045a46c48c49e5751495a71d611b430d02",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "renders": [],
+      "calls": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": []
+    },
     "search/index.html": {
       "path": "search/index.html",
       "name": "index.html",
@@ -1291,9 +1318,9 @@
       "ext": ".html",
       "language": "html",
       "category": "logic",
-      "size": 36264,
-      "mtimeMs": 1796217527020,
-      "sha256": "e7cc2ed0ca3788e71311c4e3c079f6cd697a4394ab18c742e329617812d9e020",
+      "size": 33604,
+      "mtimeMs": 1796318199054,
+      "sha256": "1b272977bf5aea06db764a0b32df769e23bbf0ab1bf3aec52cd08ed86675c222",
       "imports": [],
       "exports": [],
       "symbols": [],
@@ -1310,9 +1337,9 @@
       "ext": ".html",
       "language": "html",
       "category": "logic",
-      "size": 44147,
-      "mtimeMs": 1796217526972,
-      "sha256": "d04f66a66945e27ee17e37c9776c3a51406cb24306995fc6cfb602b1d6d6045a",
+      "size": 40463,
+      "mtimeMs": 1796318199056,
+      "sha256": "79054550a4429bc130e72b970f5bf670428f5e7050805b1b7a9b51ce1f99b510",
       "imports": [],
       "exports": [],
       "symbols": [],
@@ -1329,9 +1356,9 @@
       "ext": ".html",
       "language": "html",
       "category": "logic",
-      "size": 44770,
-      "mtimeMs": 1796217526967,
-      "sha256": "003988ea03e94ba4a6360d431fe95cfd3f1c1d01a7f2ddf500db98468b38f7d5",
+      "size": 40955,
+      "mtimeMs": 1796318199059,
+      "sha256": "77c540da64ffbcc7c85ac8ff8939dfcdf32b2924db047d6c7888bd5ec9d4fca1",
       "imports": [],
       "exports": [],
       "symbols": [],
@@ -1348,9 +1375,9 @@
       "ext": ".html",
       "language": "html",
       "category": "logic",
-      "size": 44115,
-      "mtimeMs": 1796217526961,
-      "sha256": "9173dc055559f1b46f3b70ff9a117760b1c3593e261acbc3f59079222ff3093f",
+      "size": 40431,
+      "mtimeMs": 1796318199061,
+      "sha256": "64a2ff65779fa6ea6fac195ce96d9c0ef07222f4b74bffa75ed5a6c84632aa14",
       "imports": [],
       "exports": [],
       "symbols": [],
@@ -1587,7 +1614,7 @@
         "group": "logic",
         "meta": {
           "language": "html",
-          "size": 44112,
+          "size": 40428,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -1604,7 +1631,7 @@
         "group": "style",
         "meta": {
           "language": "css",
-          "size": 61997,
+          "size": 44267,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -1621,7 +1648,7 @@
         "group": "logic",
         "meta": {
           "language": "javascript",
-          "size": 52900,
+          "size": 49863,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -1638,7 +1665,7 @@
         "group": "logic",
         "meta": {
           "language": "html",
-          "size": 44124,
+          "size": 40440,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -2318,7 +2345,7 @@
         "group": "logic",
         "meta": {
           "language": "html",
-          "size": 51364,
+          "size": 46692,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -2335,7 +2362,7 @@
         "group": "logic",
         "meta": {
           "language": "html",
-          "size": 44080,
+          "size": 40398,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -2369,7 +2396,7 @@
         "group": "logic",
         "meta": {
           "language": "html",
-          "size": 45060,
+          "size": 41299,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -2386,7 +2413,7 @@
         "group": "logic",
         "meta": {
           "language": "html",
-          "size": 42550,
+          "size": 39141,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -2403,7 +2430,7 @@
         "group": "logic",
         "meta": {
           "language": "javascript",
-          "size": 1047453,
+          "size": 433343,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -2437,7 +2464,7 @@
         "group": "logic",
         "meta": {
           "language": "python",
-          "size": 5200,
+          "size": 4690,
           "symbolCount": 3,
           "hasComponent": false,
           "exports": [
@@ -2458,7 +2485,7 @@
         "group": "logic",
         "meta": {
           "language": "html",
-          "size": 36264,
+          "size": 33604,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -2475,15 +2502,16 @@
         "group": "logic",
         "meta": {
           "language": "python",
-          "size": 4425,
-          "symbolCount": 5,
+          "size": 6629,
+          "symbolCount": 8,
           "hasComponent": false,
           "exports": [
-            "init_db",
-            "StoreRequestHandler",
-            "StoreRequestHandler.send_json",
-            "StoreRequestHandler.do_GET",
-            "StoreRequestHandler.do_POST"
+            "db_qur",
+            "MagazaHandler",
+            "MagazaHandler.end_headers",
+            "MagazaHandler.send_json",
+            "MagazaHandler.do_GET",
+            "MagazaHandler.do_POST"
           ],
           "envKeys": []
         }
@@ -2498,7 +2526,7 @@
         "group": "logic",
         "meta": {
           "language": "html",
-          "size": 44147,
+          "size": 40463,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -2515,7 +2543,7 @@
         "group": "logic",
         "meta": {
           "language": "html",
-          "size": 44770,
+          "size": 40955,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -2532,7 +2560,7 @@
         "group": "logic",
         "meta": {
           "language": "html",
-          "size": 44115,
+          "size": 40431,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -3093,8 +3121,6 @@
       "images/img-38-winter-jumper-flat.png": [],
       "images/img-39-small-heath-flat.png": [],
       "new_products.json": [],
-      "product/index.html": [],
-      "products-data.js": [],
       "products.json": [],
       "scripts/scrape_new_products.py": [],
       "server.py": [],
@@ -3103,6 +3129,8 @@
       "index.html": [],
       "men/index.html": [],
       "oversized/index.html": [],
+      "product/index.html": [],
+      "products-data.js": [],
       "search/index.html": [],
       "sweatshirts/index.html": [],
       "t-shirts/index.html": [],
@@ -3153,8 +3181,6 @@
       "images/img-38-winter-jumper-flat.png": [],
       "images/img-39-small-heath-flat.png": [],
       "new_products.json": [],
-      "product/index.html": [],
-      "products-data.js": [],
       "products.json": [],
       "scripts/scrape_new_products.py": [],
       "server.py": [],
@@ -3163,6 +3189,8 @@
       "index.html": [],
       "men/index.html": [],
       "oversized/index.html": [],
+      "product/index.html": [],
+      "products-data.js": [],
       "search/index.html": [],
       "sweatshirts/index.html": [],
       "t-shirts/index.html": [],
@@ -3191,47 +3219,71 @@
         "filePath": "scripts/scrape_new_products.py",
         "kind": "function",
         "line": 24,
-        "endLine": 141
+        "endLine": 132
       }
     ],
-    "init_db": [
+    "db_qur": [
       {
         "filePath": "server.py",
         "kind": "function",
-        "line": 10,
-        "endLine": 25
+        "line": 14,
+        "endLine": 29
       }
     ],
-    "StoreRequestHandler": [
+    "MagazaHandler": [
       {
         "filePath": "server.py",
         "kind": "class",
-        "line": 28,
-        "endLine": 104
+        "line": 32,
+        "endLine": 157
       }
     ],
-    "StoreRequestHandler.send_json": [
+    "MagazaHandler.end_headers": [
       {
         "filePath": "server.py",
         "kind": "method",
-        "line": 29,
-        "endLine": 36
+        "line": 33,
+        "endLine": 41
       }
     ],
-    "StoreRequestHandler.do_GET": [
+    "MagazaHandler._headers_buffer_str": [
       {
         "filePath": "server.py",
         "kind": "method",
-        "line": 38,
-        "endLine": 66
+        "line": 43,
+        "endLine": 44
       }
     ],
-    "StoreRequestHandler.do_POST": [
+    "MagazaHandler.send_json": [
       {
         "filePath": "server.py",
         "kind": "method",
-        "line": 68,
-        "endLine": 104
+        "line": 46,
+        "endLine": 53
+      }
+    ],
+    "MagazaHandler._try_send_gzip": [
+      {
+        "filePath": "server.py",
+        "kind": "method",
+        "line": 55,
+        "endLine": 87
+      }
+    ],
+    "MagazaHandler.do_GET": [
+      {
+        "filePath": "server.py",
+        "kind": "method",
+        "line": 89,
+        "endLine": 119
+      }
+    ],
+    "MagazaHandler.do_POST": [
+      {
+        "filePath": "server.py",
+        "kind": "method",
+        "line": 121,
+        "endLine": 157
       }
     ]
   },
@@ -3242,7 +3294,7 @@
     "routes": 0,
     "apiEndpoints": 0,
     "models": 0,
-    "functions": 7,
+    "functions": 10,
     "configs": 3,
     "edges": 72
   }
