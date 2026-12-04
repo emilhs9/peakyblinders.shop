@@ -9,6 +9,8 @@ const DATA_FAYL = path.join(ESAS_QOVLUQ, 'store_data.json');
 const MEHSUL_JSON = path.join(ESAS_QOVLUQ, 'products.json');
 const MEHSUL_JS = path.join(ESAS_QOVLUQ, 'products-data.js');
 const ADMIN_HTML = path.join(ESAS_QOVLUQ, 'a', 'index.html');
+const ADMIN_ISTIFADECI = process.env.ADMIN_USER || 'a';
+const ADMIN_SIFRE = process.env.ADMIN_PASS || 'a';
 
 const GZIP_EXT = new Set(['.html', '.css', '.js', '.json', '.svg']);
 const STATIK_KES_EXT = new Set(['.png', '.jpg', '.jpeg', '.webp', '.svg', '.ico']);
@@ -250,13 +252,55 @@ function adminYoludurmu(urlYol) {
   return false;
 }
 
+const GIZLI_FAYLLAR = new Set([
+  'server.js',
+  'store_data.json',
+  'package.json',
+  'package-lock.json',
+  'deploy'
+]);
+
+function gizliYoldurmu(relYol) {
+  const hisseler = String(relYol || '').split(/[\\/]+/).filter(Boolean);
+  for (const hisse of hisseler) {
+    const ad = hisse.toLowerCase();
+    if (ad === '.well-known') continue;
+    if (ad.startsWith('.')) return true;
+    if (GIZLI_FAYLLAR.has(ad)) return true;
+  }
+  return false;
+}
+
 function indikiVaxt() {
   return new Date().toISOString().replace('T', ' ').slice(0, 19);
 }
 
+function guvenliBeraberlik(a, b) {
+  const ab = Buffer.from(String(a), 'utf8');
+  const bb = Buffer.from(String(b), 'utf8');
+  if (ab.length !== bb.length) return false;
+  return crypto.timingSafeEqual(ab, bb);
+}
+
 function vaxtTeqdimEt(req, res) {
+  try {
+    return marsrutIcraEt(req, res);
+  } catch (xeta) {
+    console.error(`[${indikiVaxt()}] Sorğu xətası (${req.method} ${req.url}):`, xeta);
+    if (!res.headersSent) {
+      res.writeHead(500, { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' });
+    }
+    res.end('Server xətası');
+  }
+}
+
+function marsrutIcraEt(req, res) {
   const parsed = new URL(req.url, 'http://localhost');
   const pathname = decodeURIComponent(parsed.pathname);
+
+  if (req.method === 'GET' && pathname === '/api/health') {
+    return jsonGonder(res, 200, { ok: true, vaxt: indikiVaxt() });
+  }
 
   if (req.method === 'GET' && pathname === '/api/state') {
     const deviceId = String(parsed.searchParams.get('deviceId') || '').trim();
@@ -333,8 +377,8 @@ function vaxtTeqdimEt(req, res) {
     return jsonGovdeOxu(req).then(data => {
       const ad = String(data.ad || '');
       const sifre = String(data.sifre || '');
-      const adOk = ad.length === 1 && crypto.timingSafeEqual(Buffer.from(ad), Buffer.from('a'));
-      const sifreOk = sifre.length === 1 && crypto.timingSafeEqual(Buffer.from(sifre), Buffer.from('a'));
+      const adOk = guvenliBeraberlik(ad, ADMIN_ISTIFADECI);
+      const sifreOk = guvenliBeraberlik(sifre, ADMIN_SIFRE);
       if (!adOk || !sifreOk) return jsonGonder(res, 401, { error: 'Ad və ya şifrə yanlışdır' });
       const token = crypto.randomBytes(24).toString('base64url');
       const baza = bazaOxu();
@@ -549,6 +593,11 @@ function vaxtTeqdimEt(req, res) {
   }
 
   const temizRel = path.normalize(pathname).replace(/^([/\\])+/, '');
+  if (gizliYoldurmu(temizRel)) {
+    res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' });
+    res.end('Not found');
+    return;
+  }
   let fsYol = path.resolve(ESAS_QOVLUQ, temizRel);
   if (!fsYol.startsWith(ESAS_QOVLUQ)) {
     res.writeHead(403, { 'Content-Type': 'text/plain' });
@@ -570,8 +619,17 @@ function vaxtTeqdimEt(req, res) {
   return faylGonder(req, res, fsYol);
 }
 
+process.on('unhandledRejection', (sebeb) => {
+  console.error(`[${indikiVaxt()}] Tutulmamış promise xətası:`, sebeb);
+});
+
+process.on('uncaughtException', (xeta) => {
+  console.error(`[${indikiVaxt()}] Tutulmamış xəta:`, xeta);
+});
+
 const port = Number(process.env.PORT || 8080);
 http.createServer(vaxtTeqdimEt).listen(port, '0.0.0.0', () => {
-  console.log(`Server running on http://localhost:${port}`);
+  console.log(`[${indikiVaxt()}] Server running on http://localhost:${port}`);
+  console.log(`Admin panel: http://localhost:${port}/a/`);
 });
 // emilhs9
