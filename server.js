@@ -635,30 +635,41 @@ process.on('uncaughtException', (xeta) => {
 
 const port = process.env.PORT || 8080;
 const reqemliPort = /^\d+$/.test(String(port));
-const server = http.createServer(vaxtTeqdimEt);
+const passengerMi = Boolean(
+  process.env.PASSENGER_APP_ENV ||
+  process.env.PASSENGER_BASE_URI ||
+  process.env.PASSENGER_VERSION
+);
 
-server.on('error', (xeta) => {
-  console.error(`[${indikiVaxt()}] Server xətası:`, xeta);
-  if (xeta.code === 'EADDRINUSE') {
-    console.error(`Port ${port} artıq istifadədədir.`);
-  }
-});
-
-function hazirdir() {
-  if (reqemliPort) {
-    const unvan = `http://localhost:${port}`;
+function dinle(dinlenecek, etiket) {
+  const server = http.createServer(vaxtTeqdimEt);
+  server.on('error', (xeta) => {
+    console.error(`[${indikiVaxt()}] Server xətası (${etiket}):`, xeta.message || xeta);
+    if (xeta.code === 'EADDRINUSE') {
+      console.error(`Port ${etiket} artıq istifadədədir.`);
+    }
+  });
+  server.listen(dinlenecek, process.env.HOST || '0.0.0.0', () => {
+    const unvan = `http://localhost:${etiket}`;
     console.log(`[${indikiVaxt()}] Server running on ${unvan}`);
     console.log(`Admin panel: ${unvan}/a/`);
-  } else {
-    console.log(`[${indikiVaxt()}] Server Passenger socket üzərində işləyir: ${port}`);
-  }
+  });
+  return server;
 }
 
 if (reqemliPort) {
-  // Normal VPS / Docker / PaaS
-  server.listen(Number(port), process.env.HOST || '0.0.0.0', hazirdir);
+  // Normal VPS / Docker / PaaS. PORT verilməyibsə həm 8080, həm 3000 dinlənir.
+  const portlar = new Set([Number(port)]);
+  if (!process.env.PORT && !passengerMi) portlar.add(3000);
+  for (const p of portlar) dinle(p, p);
 } else {
   // cPanel/Passenger bəzən PORT-a Unix socket yolu verir
-  server.listen(port, hazirdir);
+  const server = http.createServer(vaxtTeqdimEt);
+  server.on('error', (xeta) => {
+    console.error(`[${indikiVaxt()}] Passenger socket xətası:`, xeta.message || xeta);
+  });
+  server.listen(port, () => {
+    console.log(`[${indikiVaxt()}] Server Passenger socket üzərində işləyir: ${port}`);
+  });
 }
 // emilhs9
