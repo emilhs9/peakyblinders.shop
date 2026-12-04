@@ -78,9 +78,15 @@ document.addEventListener('DOMContentLoaded', () => {
       .replace(/"/g, '&quot;');
   }
 
+  function statikBildirisGoster() {
+    const el = document.getElementById('statikBildiris');
+    if (el) el.classList.remove('gizli');
+  }
+
   function statikRejimeKec() {
     statikRejim = true;
     try { sessionStorage.setItem('peaky_statik_api', '1'); } catch (e) { }
+    statikBildirisGoster();
   }
 
   function qiymetCedveli(gbpQiymet) {
@@ -301,6 +307,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       if (ad === 'a' && sifre === 'a') {
         try { sessionStorage.setItem('peaky_admin_statik', '1'); } catch (ex) { }
+        statikBildirisGoster();
         ekraniDeyis(true);
       } else {
         girisXeta.textContent = 'Ad və ya şifrə yanlışdır';
@@ -420,6 +427,24 @@ document.addEventListener('DOMContentLoaded', () => {
       a.remove();
       URL.revokeObjectURL(url);
       bildiris('products.json ixrac edildi');
+    });
+  }
+
+  const mehsulDataIxracBtn = document.getElementById('mehsulDataIxracBtn');
+  if (mehsulDataIxracBtn) {
+    mehsulDataIxracBtn.addEventListener('click', () => {
+      const data = { products: mehsulSiyahi };
+      const mezmun = `window.PEAKY_PRODUCTS_DATA=${JSON.stringify(data)};\n// emilhs9\n`;
+      const blob = new Blob([mezmun], { type: 'application/javascript;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'products-data.js';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+      bildiris('products-data.js ixrac edildi');
     });
   }
 

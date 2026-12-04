@@ -173,6 +173,26 @@
       margin: 0 auto;
       padding: 24px 16px 48px;
     }
+    .statikBildiris {
+      max-width: 1200px;
+      margin: 20px auto 0;
+      padding: 12px 16px;
+      background: #fff8e1;
+      border: 1px solid #f0d58c;
+      border-radius: 8px;
+      color: #5c4500;
+      font-size: 0.875rem;
+      line-height: 1.55;
+    }
+    .statikBildiris strong {
+      font-weight: 700;
+    }
+    .statikBildiris code {
+      background: #fff1c2;
+      border-radius: 4px;
+      padding: 1px 5px;
+      font-family: "Courier Prime", monospace;
+    }
     .adminPanelBas {
       display: flex;
       align-items: center;
@@ -525,6 +545,12 @@
       </div>
     </header>
 
+    <div class="statikBildiris gizli" id="statikBildiris">
+      <strong>Statik rejim:</strong> dəyişikliklər yalnız bu brauzerdə saxlanılır.
+      Onları saytda yayımlamaq üçün <code>products-data.js</code> faylını yükləyin
+      və GitHub-da həmin faylı əvəz edin. Sayt avtomatik yenilənəcək.
+    </div>
+
     <main class="adminBeden">
       <section id="tabMehsullar">
         <div class="adminPanelBas">
@@ -538,6 +564,7 @@
               <option value="Accessories">Accessories</option>
             </select>
             <button type="button" class="btnAg" id="mehsulIxracBtn">JSON ixrac</button>
+            <button type="button" class="btnAg" id="mehsulDataIxracBtn">products-data.js</button>
             <button type="button" class="btnEsas" id="yeniMehsulBtn">+ Yeni məhsul</button>
           </div>
         </div>
