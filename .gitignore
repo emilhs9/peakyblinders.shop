@@ -1,3 +1,6 @@
 store_data.db
+store_data.json
+.peaky_auth.json
+node_modules/
 __pycache__/
 .playwright-mcp/

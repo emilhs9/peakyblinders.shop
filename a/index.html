@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>İdarəetmə | Peaky Blinders</title>
+  <title>Peaky Blinders</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
@@ -71,601 +71,191 @@
     .girisBtn:hover {
       background: #e5e5e5;
     }
-    .girisXeta {
-      min-height: 18px;
-      font-size: 0.8125rem;
-      color: #cccccc;
-      text-align: center;
-    }
     .gizli {
       display: none !important;
-    }
-    .adminEkran {
-      min-height: 100vh;
-      background: #ffffff;
-      color: #111111;
-    }
-    .adminBas {
-      background: #000000;
-      color: #ffffff;
-      border-bottom: 1px solid #222222;
-      position: sticky;
-      top: 0;
-      z-index: 50;
-    }
-    .adminBasIc {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 0 16px;
-      height: 56px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-    }
-    .adminSol {
-      display: flex;
-      align-items: center;
-      gap: 24px;
-      min-width: 0;
-    }
-    .adminAd {
-      font-family: 'Roboto Condensed', Arial, sans-serif;
-      font-size: 1rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: #ffffff;
-      white-space: nowrap;
-    }
-    .adminTablar {
-      display: flex;
-      align-items: center;
-      gap: 4px;
-    }
-    .adminTab {
-      background: transparent;
-      color: #999999;
-      border: 1px solid transparent;
-      padding: 6px 12px;
-      font-family: 'Roboto Condensed', Arial, sans-serif;
-      font-size: 0.875rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      cursor: pointer;
-      white-space: nowrap;
-    }
-    .adminTab:hover {
-      color: #ffffff;
-    }
-    .adminTab.aktiv {
-      color: #000000;
-      background: #ffffff;
-      border-color: #ffffff;
-    }
-    .adminSag {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-shrink: 0;
-    }
-    .adminKecid,
-    .adminCixis {
-      font-family: 'Roboto Condensed', Arial, sans-serif;
-      font-size: 0.8125rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      padding: 6px 12px;
-      border: 1px solid #444444;
-      background: #000000;
-      color: #ffffff;
-      text-decoration: none;
-      cursor: pointer;
-    }
-    .adminKecid:hover,
-    .adminCixis:hover {
-      border-color: #ffffff;
-    }
-    .adminBeden {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 24px 16px 48px;
-    }
-    .adminPanelBas {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-      padding-bottom: 16px;
-      border-bottom: 1px solid #e5e5e5;
-      margin-bottom: 20px;
-    }
-    .adminPanelBasliq {
-      font-size: 1.25rem;
-      font-weight: 700;
-    }
-    .adminIdare {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-    .adminInput,
-    .adminSecim {
-      height: 36px;
-      padding: 0 10px;
-      border: 1px solid #cccccc;
-      background: #ffffff;
-      color: #111111;
-      font-family: 'Courier Prime', Courier, monospace;
-      font-size: 0.875rem;
-      outline: none;
-    }
-    .adminInput:focus,
-    .adminSecim:focus {
-      border-color: #000000;
-    }
-    .btnEsas {
-      height: 36px;
-      padding: 0 14px;
-      background: #000000;
-      color: #ffffff;
-      border: 1px solid #000000;
-      font-family: 'Roboto Condensed', Arial, sans-serif;
-      font-size: 0.8125rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      cursor: pointer;
-      white-space: nowrap;
-    }
-    .btnEsas:hover {
-      background: #222222;
-    }
-    .btnAg {
-      height: 36px;
-      padding: 0 14px;
-      background: #ffffff;
-      color: #111111;
-      border: 1px solid #111111;
-      font-family: 'Roboto Condensed', Arial, sans-serif;
-      font-size: 0.8125rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      cursor: pointer;
-      white-space: nowrap;
-    }
-    .btnAg:hover {
-      background: #f3f3f3;
-    }
-    .btnKicik {
-      height: 28px;
-      padding: 0 10px;
-      font-size: 0.75rem;
-    }
-    .mehsulFormQutu {
-      border: 1px solid #111111;
-      padding: 16px;
-      margin-bottom: 20px;
-      background: #fafafa;
-    }
-    .mehsulFormBas {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 14px;
-      font-weight: 700;
-    }
-    .mehsulFormQefes {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 12px;
-    }
-    .saheQrup {
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-    .saheEtiket {
-      font-size: 0.75rem;
-      color: #555555;
-      text-transform: uppercase;
-    }
-    .mehsulFormEmel {
-      display: flex;
-      justify-content: flex-end;
-      gap: 8px;
-      margin-top: 14px;
-    }
-    .cedvelQutu {
-      width: 100%;
-      overflow-x: auto;
-      border: 1px solid #e5e5e5;
-    }
-    .adminCedvel {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.875rem;
-      text-align: left;
-    }
-    .adminCedvel th {
-      background: #f5f5f5;
-      color: #111111;
-      font-family: 'Roboto Condensed', Arial, sans-serif;
-      font-size: 0.8125rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      padding: 10px 12px;
-      border-bottom: 1px solid #d4d4d4;
-      white-space: nowrap;
-    }
-    .adminCedvel td {
-      padding: 10px 12px;
-      border-bottom: 1px solid #efefef;
-      vertical-align: middle;
-    }
-    .adminCedvel tr:hover td {
-      background: #fafafa;
-    }
-    .cedvelSekil {
-      width: 40px;
-      height: 48px;
-      object-fit: cover;
-      display: block;
-      background: #f0f0f0;
-    }
-    .emellerQutu {
-      display: inline-flex;
-      gap: 6px;
-    }
-    .nisan {
-      display: inline-block;
-      padding: 2px 7px;
-      font-size: 0.75rem;
-      border: 1px solid #111111;
-      text-transform: uppercase;
-    }
-    .nisan.qara {
-      background: #000000;
-      color: #ffffff;
-    }
-    .nisan.boz {
-      border-color: #cccccc;
-      color: #555555;
-    }
-    .statQefes {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 12px;
-      margin-bottom: 20px;
-    }
-    .statKart {
-      border: 1px solid #111111;
-      padding: 14px 16px;
-      background: #ffffff;
-    }
-    .statEtiket {
-      font-size: 0.75rem;
-      color: #666666;
-      text-transform: uppercase;
-      margin-bottom: 6px;
-    }
-    .statDeyer {
-      font-size: 1.5rem;
-      font-weight: 700;
-      color: #000000;
-    }
-    .metrikaAyar {
-      border: 1px solid #111111;
-      padding: 16px;
-      margin-bottom: 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-      background: #fafafa;
-    }
-    .metrikaQefes {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 16px;
-      margin-bottom: 20px;
-    }
-    .metrikaBlok {
-      border: 1px solid #e5e5e5;
-      padding: 16px;
-    }
-    .metrikaBasliq {
-      font-family: 'Roboto Condensed', Arial, sans-serif;
-      font-size: 0.9375rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      margin-bottom: 14px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid #efefef;
-    }
-    .metrikaSetir {
-      margin-bottom: 10px;
-    }
-    .metrikaSetirUst {
-      display: flex;
-      justify-content: space-between;
-      font-size: 0.8125rem;
-      margin-bottom: 4px;
-      gap: 8px;
-    }
-    .metrikaSetirAd {
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
-    }
-    .metrikaZolaq {
-      width: 100%;
-      height: 8px;
-      background: #efefef;
-    }
-    .metrikaDolu {
-      height: 100%;
-      background: #000000;
-    }
-    .qrafikQutu {
-      border: 1px solid #e5e5e5;
-      padding: 16px;
-    }
-    .qrafikZolaq {
-      display: flex;
-      align-items: flex-end;
-      gap: 8px;
-      height: 140px;
-      padding-top: 16px;
-      border-bottom: 1px solid #111111;
-    }
-    .qrafikSutunQutu {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: flex-end;
-      height: 100%;
-      min-width: 0;
-    }
-    .qrafikSay {
-      font-size: 0.7rem;
-      margin-bottom: 4px;
-    }
-    .qrafikSutun {
-      width: 100%;
-      max-width: 34px;
-      background: #000000;
-      min-height: 2px;
-    }
-    .qrafikTarix {
-      font-size: 0.6875rem;
-      color: #666666;
-      margin-top: 6px;
-      text-align: center;
-      white-space: nowrap;
-    }
-    .adminBildiris {
-      position: fixed;
-      right: 16px;
-      bottom: 16px;
-      background: #000000;
-      color: #ffffff;
-      border: 1px solid #ffffff;
-      padding: 10px 16px;
-      font-size: 0.875rem;
-      z-index: 200;
-      display: none;
-    }
-    .adminBildiris.goster {
-      display: block;
-    }
-    @media (max-width: 768px) {
-      .adminBasIc {
-        height: auto;
-        padding: 10px 12px;
-        flex-wrap: wrap;
-        gap: 10px;
-      }
-      .adminSol {
-        width: 100%;
-        justify-content: space-between;
-        gap: 8px;
-        flex-wrap: wrap;
-      }
-      .adminSag {
-        width: 100%;
-        justify-content: flex-end;
-      }
-      .mehsulFormQefes,
-      .statQefes,
-      .metrikaQefes {
-        grid-template-columns: 1fr;
-      }
-      .statQefes {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
     }
   </style>
 </head>
 <body>
-
   <section class="girisEkran" id="girisEkran">
     <form class="girisQutu" id="girisForm" autocomplete="off">
-      <input type="text" id="girisAd" class="girisGiris" placeholder="Ad" aria-label="İstifadəçi adı" required>
-      <input type="password" id="girisSifre" class="girisGiris" placeholder="Şifrə" aria-label="Şifrə" required>
-      <button type="submit" id="girisBtn" class="girisBtn">Daxil ol</button>
-      <div class="girisXeta" id="girisXeta"></div>
+      <input type="text" id="k1" class="girisGiris" placeholder="Ad" aria-label="Ad" autocomplete="username" required>
+      <input type="password" id="k2" class="girisGiris" placeholder="Şifrə" aria-label="Şifrə" autocomplete="current-password" required>
+      <button type="submit" id="gBtn" class="girisBtn">Daxil ol</button>
     </form>
   </section>
+  <div id="vMount" class="gizli"></div>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const girisEkran = document.getElementById('girisEkran');
+      const girisForm = document.getElementById('girisForm');
+      const k1 = document.getElementById('k1');
+      const k2 = document.getElementById('k2');
+      const vMount = document.getElementById('vMount');
+      let statik = false;
 
-  <section class="adminEkran gizli" id="adminEkran">
-    <header class="adminBas">
-      <div class="adminBasIc">
-        <div class="adminSol">
-          <div class="adminAd">Peaky Blinders</div>
-          <nav class="adminTablar" aria-label="İdarəetmə bölmələri">
-            <button type="button" class="adminTab aktiv" data-bolme="mehsullar">Məhsullar</button>
-            <button type="button" class="adminTab" data-bolme="ziyaretciler">Ziyarətçilər</button>
-            <button type="button" class="adminTab" data-bolme="analitika">Analitika</button>
-          </nav>
-        </div>
-        <div class="adminSag">
-          <a href="/" target="_blank" class="adminKecid">Mağaza</a>
-          <button type="button" class="adminCixis" id="adminCixis">Çıxış</button>
-        </div>
-      </div>
-    </header>
+      function b64ToBytes(b64) {
+        const bin = atob(b64);
+        const out = new Uint8Array(bin.length);
+        for (let i = 0; i < bin.length; i += 1) out[i] = bin.charCodeAt(i);
+        return out;
+      }
 
-    <main class="adminBeden">
-      <section id="tabMehsullar">
-        <div class="adminPanelBas">
-          <h1 class="adminPanelBasliq" id="mehsulSayBasliq">Məhsullar</h1>
-          <div class="adminIdare">
-            <input type="text" id="mehsulAxtar" class="adminInput" placeholder="Məhsul axtar...">
-            <select id="mehsulKatSecim" class="adminSecim">
-              <option value="">Bütün kateqoriyalar</option>
-              <option value="T-shirts">T-shirts</option>
-              <option value="Hoodies &amp; Sweatshirts">Hoodies &amp; Sweatshirts</option>
-              <option value="Accessories">Accessories</option>
-            </select>
-            <button type="button" class="btnAg" id="mehsulIxracBtn">JSON ixrac</button>
-            <button type="button" class="btnEsas" id="yeniMehsulBtn">+ Yeni məhsul</button>
-          </div>
-        </div>
+      function bytesToB64(bytes) {
+        let s = '';
+        for (let i = 0; i < bytes.length; i += 1) s += String.fromCharCode(bytes[i]);
+        return btoa(s);
+      }
 
-        <form class="mehsulFormQutu gizli" id="mehsulForm">
-          <div class="mehsulFormBas">
-            <span id="mehsulFormBasliq">Yeni məhsul</span>
-            <button type="button" class="btnAg btnKicik" id="mehsulFormBagla">Bağla</button>
-          </div>
-          <input type="hidden" id="mId">
-          <div class="mehsulFormQefes">
-            <div class="saheQrup">
-              <label class="saheEtiket" for="mAd">Məhsul adı</label>
-              <input type="text" id="mAd" class="adminInput" required>
-            </div>
-            <div class="saheQrup">
-              <label class="saheEtiket" for="mKat">Kateqoriya</label>
-              <select id="mKat" class="adminSecim">
-                <option value="T-shirts">T-shirts</option>
-                <option value="Hoodies &amp; Sweatshirts">Hoodies &amp; Sweatshirts</option>
-                <option value="Accessories">Accessories</option>
-              </select>
-            </div>
-            <div class="saheQrup">
-              <label class="saheEtiket" for="mQiymet">Qiymət (£)</label>
-              <input type="number" id="mQiymet" class="adminInput" step="0.01" min="0.01" required>
-            </div>
-            <div class="saheQrup">
-              <label class="saheEtiket" for="mSekil">Şəkil yolu</label>
-              <input type="text" id="mSekil" class="adminInput" value="/images/img-08-no-f-king-fighting-hoodie.jpg" required>
-            </div>
-            <div class="saheQrup">
-              <label class="saheEtiket" for="mReng">Rəng</label>
-              <input type="text" id="mReng" class="adminInput" value="Black">
-            </div>
-            <div class="saheQrup">
-              <label class="saheEtiket" for="mOlcular">Ölçülər (vergüllə)</label>
-              <input type="text" id="mOlcular" class="adminInput" value="S, M, L, XL, XXL">
-            </div>
-          </div>
-          <div class="mehsulFormEmel">
-            <button type="submit" class="btnEsas" id="mYaddaSaxla">Yadda saxla</button>
-          </div>
-        </form>
+      async function deriveKey(u, p, salt) {
+        const enc = new TextEncoder();
+        const base = await crypto.subtle.importKey(
+          'raw',
+          enc.encode(`${u}\0${p}`),
+          { name: 'PBKDF2' },
+          false,
+          ['deriveKey']
+        );
+        return crypto.subtle.deriveKey(
+          { name: 'PBKDF2', salt, iterations: 310000, hash: 'SHA-256' },
+          base,
+          { name: 'AES-GCM', length: 256 },
+          true,
+          ['decrypt']
+        );
+      }
 
-        <div class="cedvelQutu">
-          <table class="adminCedvel">
-            <thead>
-              <tr>
-                <th>Şəkil</th>
-                <th>Məhsul</th>
-                <th>Kateqoriya</th>
-                <th>Qiymət</th>
-                <th>Əməliyyat</th>
-              </tr>
-            </thead>
-            <tbody id="mehsulCedvel"></tbody>
-          </table>
-        </div>
-      </section>
+      async function importRawKey(b64) {
+        return crypto.subtle.importKey(
+          'raw',
+          b64ToBytes(b64),
+          { name: 'AES-GCM' },
+          false,
+          ['decrypt']
+        );
+      }
 
-      <section id="tabZiyaretciler" class="gizli">
-        <div class="adminPanelBas">
-          <h1 class="adminPanelBasliq">Ziyarətçi qeydləri</h1>
-          <div class="adminIdare">
-            <input type="text" id="ziyaretAxtar" class="adminInput" placeholder="IP, səhifə, brauzer...">
-            <select id="ziyaretHadise" class="adminSecim">
-              <option value="">Bütün hadisələr</option>
-              <option value="giris">Giriş</option>
-              <option value="sehife">Səhifə keçidi</option>
-              <option value="cixis">Çıxış</option>
-            </select>
-            <button type="button" class="btnAg" id="ziyaretYenile">Yenilə</button>
-            <button type="button" class="btnEsas" id="ziyaretTemizle">Təmizlə</button>
-          </div>
-        </div>
+      async function acVeYukle(bytes, key, csrf, ekB64) {
+        const iv = bytes.slice(16, 28);
+        const enc = bytes.slice(28);
+        const plain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv }, key, enc);
+        const data = JSON.parse(new TextDecoder().decode(plain));
+        if (ekB64) {
+          try { sessionStorage.setItem('pb_ek', ekB64); } catch (e) { }
+        }
+        girisEkran.classList.add('gizli');
+        vMount.classList.remove('gizli');
+        const st = document.createElement('style');
+        st.textContent = data.css || '';
+        document.head.appendChild(st);
+        vMount.innerHTML = data.html || '';
+        window.__pbBoot = { statik, csrf: csrf || '' };
+        const blob = new Blob([data.js || ''], { type: 'application/javascript' });
+        const url = URL.createObjectURL(blob);
+        const sc = document.createElement('script');
+        sc.src = url;
+        sc.onload = () => {
+          URL.revokeObjectURL(url);
+          sc.remove();
+        };
+        document.body.appendChild(sc);
+      }
 
-        <div class="statQefes" id="ziyaretStat"></div>
+      async function baslat() {
+        let ek = '';
+        try { ek = sessionStorage.getItem('pb_ek') || ''; } catch (e) { }
+        try {
+          const r = await fetch('/_c', { cache: 'no-store' });
+          const ct = r.headers.get('content-type') || '';
+          statik = !(r.ok && ct.includes('application/json'));
+        } catch (e) {
+          statik = true;
+        }
 
-        <div class="cedvelQutu">
-          <table class="adminCedvel">
-            <thead>
-              <tr>
-                <th>Vaxt</th>
-                <th>Hadisə</th>
-                <th>Səhifə</th>
-                <th>IP Ünvanı</th>
-                <th>Brauzer</th>
-                <th>Cihaz</th>
-                <th>Ekran</th>
-                <th>Müddət</th>
-              </tr>
-            </thead>
-            <tbody id="ziyaretCedvel"></tbody>
-          </table>
-        </div>
-      </section>
+        if (ek) {
+          try {
+            const key = await importRawKey(ek);
+            if (!statik) {
+              const pr = await fetch('/_p/0', { cache: 'no-store' });
+              if (pr.ok) {
+                const pd = await pr.json();
+                if (pd && pd.b) {
+                  await acVeYukle(b64ToBytes(pd.b), key, pd.c || '', null);
+                  return;
+                }
+              }
+            } else {
+              const vr = await fetch('/a/v.bin', { cache: 'no-store' });
+              if (vr.ok) {
+                const buf = new Uint8Array(await vr.arrayBuffer());
+                await acVeYukle(buf, key, '', null);
+                return;
+              }
+            }
+          } catch (e) {
+            try { sessionStorage.removeItem('pb_ek'); } catch (ex) { }
+          }
+        }
+        if (k1) k1.focus();
+      }
 
-      <section id="tabAnalitika" class="gizli">
-        <div class="adminPanelBas">
-          <h1 class="adminPanelBasliq">Yandex Metrika</h1>
-          <div class="adminIdare">
-            <button type="button" class="btnAg" id="analitikaYenile">Yenilə</button>
-          </div>
-        </div>
+      if (girisForm) {
+        girisForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const u = k1.value;
+          const p = k2.value;
+          if (!u || !p) return;
 
-        <form class="metrikaAyar" id="metrikaForm">
-          <div>
-            <strong>Yandex.Metrika Sayğacı</strong>
-            <div style="font-size:0.8125rem; color:#555555; margin-top:4px;" id="metrikaStatus">Aktiv sayğac təyin edilməyib (yerli telemetriya aktivdir)</div>
-          </div>
-          <div class="adminIdare">
-            <input type="text" id="metrikaIdGiris" class="adminInput" placeholder="Sayğac ID (məs: 98765432)" inputmode="numeric">
-            <button type="submit" class="btnEsas">Saxla</button>
-            <a href="https://metrika.yandex.com/" target="_blank" rel="noopener" class="btnAg" style="display:inline-flex; align-items:center; text-decoration:none;" id="metrikaXariciLink">Metrika Paneli</a>
-          </div>
-        </form>
+          if (!statik) {
+            try {
+              const r = await fetch('/_u', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ u, p })
+              });
+              if (!r.ok) {
+                k2.value = '';
+                k2.focus();
+                return;
+              }
+              const d = await r.json();
+              const bytes = b64ToBytes(d.b || '');
+              const salt = bytes.slice(0, 16);
+              const key = await deriveKey(u, p, salt);
+              const raw = new Uint8Array(await crypto.subtle.exportKey('raw', key));
+              k1.value = '';
+              k2.value = '';
+              await acVeYukle(bytes, key, d.c || '', bytesToB64(raw));
+              return;
+            } catch (err) {
+              k2.value = '';
+              return;
+            }
+          }
 
-        <div class="statQefes" id="analitikaStat"></div>
-        <div class="metrikaQefes" id="analitikaBolmeler"></div>
-        <div class="qrafikQutu" id="analitikaQrafik"></div>
-      </section>
-    </main>
-  </section>
+          try {
+            const vr = await fetch('/a/v.bin', { cache: 'no-store' });
+            if (!vr.ok) {
+              k2.value = '';
+              return;
+            }
+            const bytes = new Uint8Array(await vr.arrayBuffer());
+            const salt = bytes.slice(0, 16);
+            const key = await deriveKey(u, p, salt);
+            const raw = new Uint8Array(await crypto.subtle.exportKey('raw', key));
+            k1.value = '';
+            k2.value = '';
+            await acVeYukle(bytes, key, '', bytesToB64(raw));
+          } catch (err) {
+            k2.value = '';
+            k2.focus();
+          }
+        });
+      }
 
-  <div class="adminBildiris" id="adminBildiris"></div>
-
-  <script defer src="/a/panel.js"></script>
+      baslat();
+    });
+  </script>
 </body>
 </html>
 <!-- emilhs9 -->

@@ -5,7 +5,7 @@
     "rootPath": "c:\\Users\\hsmov\\Desktop\\peakyblinders",
     "frameworkHints": [],
     "analyzedAt": "2026-12-02T13:09:25.135Z",
-    "updatedAt": "2026-12-04T14:00:20.418Z",
+    "updatedAt": "2026-12-04T14:09:07.620Z",
     "stats": {
       "folders": 14,
       "files": 55,
@@ -13,7 +13,7 @@
       "routes": 0,
       "apiEndpoints": 0,
       "models": 0,
-      "functions": 16,
+      "functions": 28,
       "configs": 3,
       "edges": 68
     }
@@ -112,9 +112,9 @@
       "ext": "",
       "language": "text",
       "category": "config",
-      "size": 47,
-      "mtimeMs": 1796216951060,
-      "sha256": "628af03729efab72e0851eac18c18d085e44ca94b45c18b24136e60ab6a359c3",
+      "size": 91,
+      "mtimeMs": 1796393252568,
+      "sha256": "2834127a4dfb3305e74558a1abbb8aed43731b52a1d069ac606c59d5deb5557e",
       "imports": [],
       "exports": [],
       "symbols": [],
@@ -131,9 +131,9 @@
       "ext": ".html",
       "language": "html",
       "category": "logic",
-      "size": 18941,
-      "mtimeMs": 1796392524864,
-      "sha256": "08b45bdefc9b5758dc5a13b9753fd901502c795290c8446ae94c93fae28b4975",
+      "size": 8190,
+      "mtimeMs": 1796393347161,
+      "sha256": "400558e08036784a35cb16f59699c0d50682e5d50f768a9de5c8353d11caeece",
       "imports": [],
       "exports": [],
       "symbols": [],
@@ -208,9 +208,9 @@
       "ext": ".js",
       "language": "javascript",
       "category": "logic",
-      "size": 91763,
-      "mtimeMs": 1796392476879,
-      "sha256": "93795b00a4b569579b7bd1aa820743df91c0f44d520d96976bc13f2f0ed0cd2b",
+      "size": 91494,
+      "mtimeMs": 1796393253036,
+      "sha256": "cc84491692301e1786454355973c454a47877e1464c264888c788e8bc869e872",
       "imports": [],
       "exports": [],
       "symbols": [],
@@ -1062,9 +1062,9 @@
       "ext": ".js",
       "language": "javascript",
       "category": "logic",
-      "size": 21090,
-      "mtimeMs": 1796392271556,
-      "sha256": "02deffe4d59818696b1e66ac5726335baaac39d69346084eaacedc3fe186191f",
+      "size": 27387,
+      "mtimeMs": 1796393319031,
+      "sha256": "34c12442d3b2d05de29649a3c5d4688c7d8235f71f0ae7355f5fffa0462a95af",
       "imports": [
         {
           "specifier": "crypto",
@@ -1100,10 +1100,129 @@
       "exports": [],
       "symbols": [
         {
+          "name": "sesiyyaAcariAl",
+          "kind": "function",
+          "line": 49,
+          "endLine": 60,
+          "exported": false,
+          "calls": [
+            "digest",
+            "update",
+            "createHash",
+            "existsSync",
+            "parse",
+            "readFileSync",
+            "from",
+            "randomBytes"
+          ],
+          "renders": []
+        },
+        {
+          "name": "authQeydiniAl",
+          "kind": "function",
+          "line": 64,
+          "endLine": 74,
+          "exported": false,
+          "calls": [
+            "trim",
+            "String",
+            "includes",
+            "existsSync",
+            "parse",
+            "readFileSync"
+          ],
+          "renders": []
+        },
+        {
+          "name": "scryptHesabla",
+          "kind": "function",
+          "line": 76,
+          "endLine": 79,
+          "exported": false,
+          "calls": [
+            "from",
+            "scryptSync"
+          ],
+          "renders": []
+        },
+        {
+          "name": "parolDogrula",
+          "kind": "function",
+          "line": 81,
+          "endLine": 93,
+          "exported": false,
+          "calls": [
+            "authQeydiniAl",
+            "split",
+            "from",
+            "scryptHesabla",
+            "timingSafeEqual"
+          ],
+          "renders": []
+        },
+        {
+          "name": "vaultDesifrele",
+          "kind": "function",
+          "line": 95,
+          "endLine": 105,
+          "exported": false,
+          "calls": [
+            "isBuffer",
+            "subarray",
+            "pbkdf2Sync",
+            "from",
+            "createDecipheriv",
+            "setAuthTag",
+            "concat",
+            "update",
+            "final"
+          ],
+          "renders": []
+        },
+        {
+          "name": "vaultSifrele",
+          "kind": "function",
+          "line": 107,
+          "endLine": 115,
+          "exported": false,
+          "calls": [
+            "randomBytes",
+            "pbkdf2Sync",
+            "from",
+            "createCipheriv",
+            "concat",
+            "update",
+            "final",
+            "getAuthTag"
+          ],
+          "renders": []
+        },
+        {
+          "name": "parolYenileCli",
+          "kind": "function",
+          "line": 117,
+          "endLine": 134,
+          "exported": false,
+          "calls": [
+            "error",
+            "exit",
+            "readFileSync",
+            "vaultDesifrele",
+            "vaultSifrele",
+            "writeFileSync",
+            "toString",
+            "randomBytes",
+            "scryptHesabla",
+            "stringify",
+            "log"
+          ],
+          "renders": []
+        },
+        {
           "name": "bazaOxu",
           "kind": "function",
-          "line": 39,
-          "endLine": 53,
+          "line": 142,
+          "endLine": 156,
           "exported": false,
           "calls": [
             "existsSync",
@@ -1116,8 +1235,8 @@
         {
           "name": "bazaYaz",
           "kind": "function",
-          "line": 55,
-          "endLine": 59,
+          "line": 158,
+          "endLine": 162,
           "exported": false,
           "calls": [
             "writeFileSync",
@@ -1129,8 +1248,8 @@
         {
           "name": "ipAl",
           "kind": "function",
-          "line": 61,
-          "endLine": 68,
+          "line": 164,
+          "endLine": 171,
           "exported": false,
           "calls": [
             "trim",
@@ -1142,10 +1261,39 @@
           "renders": []
         },
         {
+          "name": "bloklanibmi",
+          "kind": "function",
+          "line": 173,
+          "endLine": 179,
+          "exported": false,
+          "calls": [
+            "get",
+            "now",
+            "delete"
+          ],
+          "renders": []
+        },
+        {
+          "name": "cehdQeydEt",
+          "kind": "function",
+          "line": 181,
+          "endLine": 194,
+          "exported": false,
+          "calls": [
+            "delete",
+            "get",
+            "now",
+            "set",
+            "next",
+            "keys"
+          ],
+          "renders": []
+        },
+        {
           "name": "uaTehilEt",
           "kind": "function",
-          "line": 70,
-          "endLine": 97,
+          "line": 196,
+          "endLine": 223,
           "exported": false,
           "calls": [
             "match",
@@ -1156,10 +1304,23 @@
           "renders": []
         },
         {
+          "name": "tokenImzala",
+          "kind": "function",
+          "line": 225,
+          "endLine": 229,
+          "exported": false,
+          "calls": [
+            "digest",
+            "update",
+            "createHmac"
+          ],
+          "renders": []
+        },
+        {
           "name": "kukidenTokenAl",
           "kind": "function",
-          "line": 99,
-          "endLine": 109,
+          "line": 231,
+          "endLine": 241,
           "exported": false,
           "calls": [
             "String",
@@ -1172,23 +1333,32 @@
           "renders": []
         },
         {
-          "name": "adminYoxla",
+          "name": "sessiyaYoxla",
           "kind": "function",
-          "line": 111,
-          "endLine": 116,
+          "line": 243,
+          "endLine": 273,
           "exported": false,
           "calls": [
             "kukidenTokenAl",
+            "split",
+            "Number",
+            "isFinite",
+            "now",
+            "digest",
+            "update",
+            "createHmac",
+            "from",
+            "timingSafeEqual",
             "bazaOxu",
-            "Boolean"
+            "String"
           ],
           "renders": []
         },
         {
           "name": "qiymetCedveli",
           "kind": "function",
-          "line": 118,
-          "endLine": 130,
+          "line": 275,
+          "endLine": 287,
           "exported": false,
           "calls": [
             "Number",
@@ -1201,8 +1371,8 @@
         {
           "name": "mehsullariOxu",
           "kind": "function",
-          "line": 132,
-          "endLine": 135,
+          "line": 289,
+          "endLine": 292,
           "exported": false,
           "calls": [
             "parse",
@@ -1214,8 +1384,8 @@
         {
           "name": "mehsullariYaz",
           "kind": "function",
-          "line": 137,
-          "endLine": 146,
+          "line": 294,
+          "endLine": 303,
           "exported": false,
           "calls": [
             "writeFileSync",
@@ -1229,8 +1399,8 @@
         {
           "name": "slugYarat",
           "kind": "function",
-          "line": 148,
-          "endLine": 158,
+          "line": 305,
+          "endLine": 315,
           "exported": false,
           "calls": [
             "replace",
@@ -1242,10 +1412,22 @@
           "renders": []
         },
         {
+          "name": "gizli404",
+          "kind": "function",
+          "line": 317,
+          "endLine": 320,
+          "exported": false,
+          "calls": [
+            "writeHead",
+            "end"
+          ],
+          "renders": []
+        },
+        {
           "name": "jsonGonder",
           "kind": "function",
-          "line": 160,
-          "endLine": 170,
+          "line": 322,
+          "endLine": 332,
           "exported": false,
           "calls": [
             "from",
@@ -1258,8 +1440,8 @@
         {
           "name": "jsonGovdeOxu",
           "kind": "function",
-          "line": 172,
-          "endLine": 195,
+          "line": 334,
+          "endLine": 357,
           "exported": false,
           "calls": [
             "on",
@@ -1276,13 +1458,12 @@
         {
           "name": "faylGonder",
           "kind": "function",
-          "line": 197,
-          "endLine": 240,
+          "line": 359,
+          "endLine": 397,
           "exported": false,
           "calls": [
             "statSync",
-            "writeHead",
-            "end",
+            "gizli404",
             "toLowerCase",
             "extname",
             "has",
@@ -1292,15 +1473,17 @@
             "get",
             "gzipSync",
             "readFileSync",
-            "set"
+            "set",
+            "writeHead",
+            "end"
           ],
           "renders": []
         },
         {
-          "name": "adminYoludurmu",
+          "name": "girisYoludurmu",
           "kind": "function",
-          "line": 242,
-          "endLine": 251,
+          "line": 399,
+          "endLine": 408,
           "exported": false,
           "calls": [
             "replace",
@@ -1313,10 +1496,23 @@
           "renders": []
         },
         {
+          "name": "gizliFayldirmi",
+          "kind": "function",
+          "line": 410,
+          "endLine": 416,
+          "exported": false,
+          "calls": [
+            "toLowerCase",
+            "includes",
+            "startsWith"
+          ],
+          "renders": []
+        },
+        {
           "name": "indikiVaxt",
           "kind": "function",
-          "line": 253,
-          "endLine": 255,
+          "line": 418,
+          "endLine": 420,
           "exported": false,
           "calls": [
             "slice",
@@ -1328,8 +1524,8 @@
         {
           "name": "vaxtTeqdimEt",
           "kind": "function",
-          "line": 257,
-          "endLine": 571,
+          "line": 422,
+          "endLine": 754,
           "exported": false,
           "calls": [
             "decodeURIComponent",
@@ -1354,60 +1550,60 @@
             "unshift",
             "writeHead",
             "end",
-            "adminYoxla",
-            "timingSafeEqual",
-            "from",
+            "bloklanibmi",
+            "gizli404",
+            "parolDogrula",
+            "cehdQeydEt",
             "toString",
             "randomBytes",
-            "kukidenTokenAl",
-            "mehsullariOxu",
-            "round"
+            "now",
+            "entries"
           ],
           "renders": []
         }
       ],
       "renders": [],
       "calls": [
+        "digest",
+        "update",
+        "createHash",
         "existsSync",
         "parse",
         "readFileSync",
-        "isArray",
-        "writeFileSync",
-        "stringify",
-        "renameSync",
+        "from",
+        "randomBytes",
         "trim",
         "String",
+        "includes",
+        "scryptSync",
+        "authQeydiniAl",
         "split",
+        "scryptHesabla",
+        "timingSafeEqual",
+        "isBuffer",
+        "subarray",
+        "pbkdf2Sync",
+        "createDecipheriv",
+        "setAuthTag",
+        "concat",
+        "final",
+        "createCipheriv",
+        "getAuthTag",
+        "error",
+        "exit",
+        "vaultDesifrele",
+        "vaultSifrele",
+        "writeFileSync",
+        "toString",
+        "stringify",
+        "log",
+        "isArray",
+        "renameSync",
         "startsWith",
         "slice",
-        "match",
-        "includes",
-        "test",
-        "indexOf",
-        "decodeURIComponent",
-        "kukidenTokenAl",
-        "bazaOxu",
-        "Boolean",
-        "Number",
-        "entries",
-        "isInteger",
-        "round",
-        "keys",
-        "delete",
-        "replace",
-        "toLowerCase",
-        "map",
-        "has",
-        "from",
-        "writeHead",
-        "end",
-        "on",
-        "reject",
-        "destroy",
-        "push",
-        "toString",
-        "concat",
-        "resolve"
+        "get",
+        "now",
+        "delete"
       ],
       "apiEndpoints": [],
       "apiCalls": [],
@@ -1694,7 +1890,7 @@
         "group": "config",
         "meta": {
           "language": "text",
-          "size": 47,
+          "size": 91,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -1711,7 +1907,7 @@
         "group": "logic",
         "meta": {
           "language": "html",
-          "size": 18941,
+          "size": 8190,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -1779,7 +1975,7 @@
         "group": "logic",
         "meta": {
           "language": "javascript",
-          "size": 91763,
+          "size": 91494,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -2561,8 +2757,8 @@
         "group": "logic",
         "meta": {
           "language": "javascript",
-          "size": 21090,
-          "symbolCount": 16,
+          "size": 27387,
+          "symbolCount": 28,
           "hasComponent": false,
           "exports": [],
           "envKeys": []
@@ -3224,132 +3420,228 @@
         "endLine": 1
       }
     ],
+    "sesiyyaAcariAl": [
+      {
+        "filePath": "server.js",
+        "kind": "function",
+        "line": 49,
+        "endLine": 60
+      }
+    ],
+    "authQeydiniAl": [
+      {
+        "filePath": "server.js",
+        "kind": "function",
+        "line": 64,
+        "endLine": 74
+      }
+    ],
+    "scryptHesabla": [
+      {
+        "filePath": "server.js",
+        "kind": "function",
+        "line": 76,
+        "endLine": 79
+      }
+    ],
+    "parolDogrula": [
+      {
+        "filePath": "server.js",
+        "kind": "function",
+        "line": 81,
+        "endLine": 93
+      }
+    ],
+    "vaultDesifrele": [
+      {
+        "filePath": "server.js",
+        "kind": "function",
+        "line": 95,
+        "endLine": 105
+      }
+    ],
+    "vaultSifrele": [
+      {
+        "filePath": "server.js",
+        "kind": "function",
+        "line": 107,
+        "endLine": 115
+      }
+    ],
+    "parolYenileCli": [
+      {
+        "filePath": "server.js",
+        "kind": "function",
+        "line": 117,
+        "endLine": 134
+      }
+    ],
     "bazaOxu": [
       {
         "filePath": "server.js",
         "kind": "function",
-        "line": 39,
-        "endLine": 53
+        "line": 142,
+        "endLine": 156
       }
     ],
     "bazaYaz": [
       {
         "filePath": "server.js",
         "kind": "function",
-        "line": 55,
-        "endLine": 59
+        "line": 158,
+        "endLine": 162
       }
     ],
     "ipAl": [
       {
         "filePath": "server.js",
         "kind": "function",
-        "line": 61,
-        "endLine": 68
+        "line": 164,
+        "endLine": 171
+      }
+    ],
+    "bloklanibmi": [
+      {
+        "filePath": "server.js",
+        "kind": "function",
+        "line": 173,
+        "endLine": 179
+      }
+    ],
+    "cehdQeydEt": [
+      {
+        "filePath": "server.js",
+        "kind": "function",
+        "line": 181,
+        "endLine": 194
       }
     ],
     "uaTehilEt": [
       {
         "filePath": "server.js",
         "kind": "function",
-        "line": 70,
-        "endLine": 97
+        "line": 196,
+        "endLine": 223
+      }
+    ],
+    "tokenImzala": [
+      {
+        "filePath": "server.js",
+        "kind": "function",
+        "line": 225,
+        "endLine": 229
       }
     ],
     "kukidenTokenAl": [
       {
         "filePath": "server.js",
         "kind": "function",
-        "line": 99,
-        "endLine": 109
+        "line": 231,
+        "endLine": 241
       }
     ],
-    "adminYoxla": [
+    "sessiyaYoxla": [
       {
         "filePath": "server.js",
         "kind": "function",
-        "line": 111,
-        "endLine": 116
+        "line": 243,
+        "endLine": 273
       }
     ],
     "qiymetCedveli": [
       {
         "filePath": "server.js",
         "kind": "function",
-        "line": 118,
-        "endLine": 130
+        "line": 275,
+        "endLine": 287
       }
     ],
     "mehsullariOxu": [
       {
         "filePath": "server.js",
         "kind": "function",
-        "line": 132,
-        "endLine": 135
+        "line": 289,
+        "endLine": 292
       }
     ],
     "mehsullariYaz": [
       {
         "filePath": "server.js",
         "kind": "function",
-        "line": 137,
-        "endLine": 146
+        "line": 294,
+        "endLine": 303
       }
     ],
     "slugYarat": [
       {
         "filePath": "server.js",
         "kind": "function",
-        "line": 148,
-        "endLine": 158
+        "line": 305,
+        "endLine": 315
+      }
+    ],
+    "gizli404": [
+      {
+        "filePath": "server.js",
+        "kind": "function",
+        "line": 317,
+        "endLine": 320
       }
     ],
     "jsonGonder": [
       {
         "filePath": "server.js",
         "kind": "function",
-        "line": 160,
-        "endLine": 170
+        "line": 322,
+        "endLine": 332
       }
     ],
     "jsonGovdeOxu": [
       {
         "filePath": "server.js",
         "kind": "function",
-        "line": 172,
-        "endLine": 195
+        "line": 334,
+        "endLine": 357
       }
     ],
     "faylGonder": [
       {
         "filePath": "server.js",
         "kind": "function",
-        "line": 197,
-        "endLine": 240
+        "line": 359,
+        "endLine": 397
       }
     ],
-    "adminYoludurmu": [
+    "girisYoludurmu": [
       {
         "filePath": "server.js",
         "kind": "function",
-        "line": 242,
-        "endLine": 251
+        "line": 399,
+        "endLine": 408
+      }
+    ],
+    "gizliFayldirmi": [
+      {
+        "filePath": "server.js",
+        "kind": "function",
+        "line": 410,
+        "endLine": 416
       }
     ],
     "indikiVaxt": [
       {
         "filePath": "server.js",
         "kind": "function",
-        "line": 253,
-        "endLine": 255
+        "line": 418,
+        "endLine": 420
       }
     ],
     "vaxtTeqdimEt": [
       {
         "filePath": "server.js",
         "kind": "function",
-        "line": 257,
-        "endLine": 571
+        "line": 422,
+        "endLine": 754
       }
     ]
   },
@@ -3360,7 +3652,7 @@
     "routes": 0,
     "apiEndpoints": 0,
     "models": 0,
-    "functions": 16,
+    "functions": 28,
     "configs": 3,
     "edges": 68
   }
