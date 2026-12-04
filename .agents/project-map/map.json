@@ -7,17 +7,17 @@
       "Python"
     ],
     "analyzedAt": "2026-12-02T13:09:25.135Z",
-    "updatedAt": "2026-12-03T17:42:58.473Z",
+    "updatedAt": "2026-12-04T13:10:21.241Z",
     "stats": {
-      "folders": 15,
-      "files": 58,
+      "folders": 12,
+      "files": 51,
       "components": 0,
       "routes": 0,
       "apiEndpoints": 0,
       "models": 0,
-      "functions": 10,
-      "configs": 3,
-      "edges": 72
+      "functions": 7,
+      "configs": 2,
+      "edges": 62
     }
   },
   "folders": [
@@ -25,19 +25,7 @@
       "path": ".",
       "name": "peakyblinders",
       "parent": null,
-      "fileCount": 8
-    },
-    {
-      "path": ".agent",
-      "name": ".agent",
-      "parent": ".",
-      "fileCount": 0
-    },
-    {
-      "path": ".agent/memory",
-      "name": "memory",
-      "parent": ".agent",
-      "fileCount": 1
+      "fileCount": 7
     },
     {
       "path": ".agents",
@@ -61,7 +49,7 @@
       "path": "images",
       "name": "images",
       "parent": ".",
-      "fileCount": 39
+      "fileCount": 35
     },
     {
       "path": "men",
@@ -78,12 +66,6 @@
     {
       "path": "product",
       "name": "product",
-      "parent": ".",
-      "fileCount": 1
-    },
-    {
-      "path": "scripts",
-      "name": "scripts",
       "parent": ".",
       "fileCount": 1
     },
@@ -113,25 +95,6 @@
     }
   ],
   "files": {
-    ".agent/memory/project-map.md": {
-      "path": ".agent/memory/project-map.md",
-      "name": "project-map.md",
-      "dir": ".agent/memory",
-      "ext": ".md",
-      "language": "markdown",
-      "category": "doc",
-      "size": 1629,
-      "mtimeMs": 1796216951058,
-      "sha256": "1392feb657b9b5725c4bda8166c7f0b101bed12aee8ec355d1e83ea1809c9487",
-      "imports": [],
-      "exports": [],
-      "symbols": [],
-      "apiEndpoints": [],
-      "apiCalls": [],
-      "routes": [],
-      "models": [],
-      "renders": []
-    },
     ".gitignore": {
       "path": ".gitignore",
       "name": ".gitignore",
@@ -151,25 +114,6 @@
       "models": [],
       "renders": []
     },
-    "app.css": {
-      "path": "app.css",
-      "name": "app.css",
-      "dir": ".",
-      "ext": ".css",
-      "language": "css",
-      "category": "style",
-      "size": 47568,
-      "mtimeMs": 1796319724449,
-      "sha256": "30ef2b34845eb392e810be8644ee4e2083bd40ffafd817eeb3baf383165852d5",
-      "imports": [],
-      "exports": [],
-      "symbols": [],
-      "apiEndpoints": [],
-      "apiCalls": [],
-      "routes": [],
-      "models": [],
-      "renders": []
-    },
     "app.js": {
       "path": "app.js",
       "name": "app.js",
@@ -177,9 +121,9 @@
       "ext": ".js",
       "language": "javascript",
       "category": "logic",
-      "size": 69761,
-      "mtimeMs": 1796319722812,
-      "sha256": "8f5277905ec5478a4e8346c6a37c90dae6947abf91ef52153f1fa3952602b32d",
+      "size": 69613,
+      "mtimeMs": 1796389604091,
+      "sha256": "c6f3312fd205bec53abdb9b03a6fc2a33b11592413880303f925ac2be3740ff0",
       "imports": [],
       "exports": [],
       "symbols": [],
@@ -817,25 +761,6 @@
       "models": [],
       "renders": []
     },
-    "images/img-34-banner.jpg": {
-      "path": "images/img-34-banner.jpg",
-      "name": "img-34-banner.jpg",
-      "dir": "images",
-      "ext": ".jpg",
-      "language": "jpg",
-      "category": "other",
-      "size": 152062,
-      "mtimeMs": 1796216951103,
-      "sha256": "c9444e2effb5d405d0ffc142efbda0e53b322e7a8db3500a8c7e6bd3fb04ea60",
-      "imports": [],
-      "exports": [],
-      "symbols": [],
-      "apiEndpoints": [],
-      "apiCalls": [],
-      "routes": [],
-      "models": [],
-      "renders": []
-    },
     "images/img-35-king-of-hearts-backprint.png": {
       "path": "images/img-35-king-of-hearts-backprint.png",
       "name": "img-35-king-of-hearts-backprint.png",
@@ -874,84 +799,25 @@
       "models": [],
       "renders": []
     },
-    "images/img-37-garrison-tavern-flat.png": {
-      "path": "images/img-37-garrison-tavern-flat.png",
-      "name": "img-37-garrison-tavern-flat.png",
-      "dir": "images",
-      "ext": ".png",
-      "language": "png",
-      "category": "other",
-      "size": 45821,
-      "mtimeMs": 1796216951107,
-      "sha256": "d2696109464d7d6e168336dc9c1901027fd8583bd06f68233e433825beb48c7e",
-      "imports": [],
-      "exports": [],
-      "symbols": [],
-      "apiEndpoints": [],
-      "apiCalls": [],
-      "routes": [],
-      "models": [],
-      "renders": []
-    },
-    "images/img-38-winter-jumper-flat.png": {
-      "path": "images/img-38-winter-jumper-flat.png",
-      "name": "img-38-winter-jumper-flat.png",
-      "dir": "images",
-      "ext": ".png",
-      "language": "png",
-      "category": "other",
-      "size": 107185,
-      "mtimeMs": 1796216951109,
-      "sha256": "7f2d560be806e33810eeeddc4300cc76132be665fc98462c565246a719e92be8",
-      "imports": [],
-      "exports": [],
-      "symbols": [],
-      "apiEndpoints": [],
-      "apiCalls": [],
-      "routes": [],
-      "models": [],
-      "renders": []
-    },
-    "images/img-39-small-heath-flat.png": {
-      "path": "images/img-39-small-heath-flat.png",
-      "name": "img-39-small-heath-flat.png",
-      "dir": "images",
-      "ext": ".png",
-      "language": "png",
-      "category": "other",
-      "size": 53831,
-      "mtimeMs": 1796216951110,
-      "sha256": "c9654a07616219662ac9e1da40b5ae31974cec1129bd4be044d19bc420bcc90f",
-      "imports": [],
-      "exports": [],
-      "symbols": [],
-      "apiEndpoints": [],
-      "apiCalls": [],
-      "routes": [],
-      "models": [],
-      "renders": []
-    },
-    "new_products.json": {
-      "path": "new_products.json",
-      "name": "new_products.json",
+    "products-data.js": {
+      "path": "products-data.js",
+      "name": "products-data.js",
       "dir": ".",
-      "ext": ".json",
-      "language": "json",
-      "category": "config",
-      "size": 307586,
-      "mtimeMs": 1796216951116,
-      "sha256": "f30397aa63c6a80252f2dace8031d242f7c3a1dd95f0035de6d13ccbe8748574",
+      "ext": ".js",
+      "language": "javascript",
+      "category": "logic",
+      "size": 433343,
+      "mtimeMs": 1796318070075,
+      "sha256": "fe88874faf42a4eff383bad80a8416045a46c48c49e5751495a71d611b430d02",
       "imports": [],
       "exports": [],
       "symbols": [],
-      "configSummary": {
-        "kind": "json"
-      },
-      "models": [],
+      "renders": [],
+      "calls": [],
       "apiEndpoints": [],
       "apiCalls": [],
       "routes": [],
-      "renders": []
+      "models": []
     },
     "products.json": {
       "path": "products.json",
@@ -973,81 +839,6 @@
       "apiEndpoints": [],
       "apiCalls": [],
       "routes": [],
-      "renders": []
-    },
-    "scripts/scrape_new_products.py": {
-      "path": "scripts/scrape_new_products.py",
-      "name": "scrape_new_products.py",
-      "dir": "scripts",
-      "ext": ".py",
-      "language": "python",
-      "category": "logic",
-      "size": 4690,
-      "mtimeMs": 1796313876523,
-      "sha256": "411ce5d31446c394188d15bb3c22fd906688cd64c0025c23d3f13a00e6ed6d5f",
-      "imports": [
-        {
-          "specifier": "urllib.request",
-          "line": 1,
-          "kind": "import"
-        },
-        {
-          "specifier": "json",
-          "line": 2,
-          "kind": "import"
-        },
-        {
-          "specifier": "concurrent.futures",
-          "line": 3,
-          "kind": "import"
-        },
-        {
-          "specifier": "datetime",
-          "names": [
-            "datetime"
-          ],
-          "line": 4,
-          "kind": "from"
-        }
-      ],
-      "exports": [
-        "fetch_json",
-        "map_category",
-        "main"
-      ],
-      "symbols": [
-        {
-          "name": "fetch_json",
-          "kind": "function",
-          "line": 10,
-          "endLine": 13,
-          "async": false,
-          "exported": true,
-          "decorators": []
-        },
-        {
-          "name": "map_category",
-          "kind": "function",
-          "line": 15,
-          "endLine": 22,
-          "async": false,
-          "exported": true,
-          "decorators": []
-        },
-        {
-          "name": "main",
-          "kind": "function",
-          "line": 24,
-          "endLine": 132,
-          "async": false,
-          "exported": true,
-          "decorators": []
-        }
-      ],
-      "apiEndpoints": [],
-      "apiCalls": [],
-      "routes": [],
-      "models": [],
       "renders": []
     },
     "server.py": {
@@ -1184,9 +975,28 @@
       "ext": ".html",
       "language": "html",
       "category": "logic",
-      "size": 40428,
-      "mtimeMs": 1796318199035,
-      "sha256": "0c2e4226cd754bce9026f02206b55de2131baa1ac541cc1adbafc00fc9583d10",
+      "size": 40271,
+      "mtimeMs": 1796389584500,
+      "sha256": "0815744d3e48effd9f45d1ba67c699bcce2164c6b648979d83a918b34e949da5",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "app.css": {
+      "path": "app.css",
+      "name": "app.css",
+      "dir": ".",
+      "ext": ".css",
+      "language": "css",
+      "category": "style",
+      "size": 47751,
+      "mtimeMs": 1796389820917,
+      "sha256": "3b6ae9ce11dc757b0911bc6a1fc5e2c943e5f7de8d729eea7913c6d82ad5ddf5",
       "imports": [],
       "exports": [],
       "symbols": [],
@@ -1203,9 +1013,9 @@
       "ext": ".html",
       "language": "html",
       "category": "logic",
-      "size": 40440,
-      "mtimeMs": 1796318199038,
-      "sha256": "d6babdb5e46faaf104c38bdbcd10af79bcd382aa1668f80a11b8728b8c1b6a37",
+      "size": 40283,
+      "mtimeMs": 1796389584501,
+      "sha256": "2a7468f3f1d0be8f43a4cf240c08402c4b3696b80e28d6a385eab1af04430872",
       "imports": [],
       "exports": [],
       "symbols": [],
@@ -1222,9 +1032,9 @@
       "ext": ".html",
       "language": "html",
       "category": "logic",
-      "size": 46692,
-      "mtimeMs": 1796318199042,
-      "sha256": "2cf7b74b7754314034319b69e8deab06f035fad05f175d3cc22371bd329abb9c",
+      "size": 46468,
+      "mtimeMs": 1796389584502,
+      "sha256": "bfc4ea93be9be13b9f5a8375c774fd39bec1da8fc836f66d36ad2f606c745b7c",
       "imports": [],
       "exports": [],
       "symbols": [],
@@ -1241,9 +1051,9 @@
       "ext": ".html",
       "language": "html",
       "category": "logic",
-      "size": 40398,
-      "mtimeMs": 1796318199045,
-      "sha256": "6a82b2725e861369e3944e4f84877418bc6e35a39c29323d76baaae06a7b72a4",
+      "size": 40241,
+      "mtimeMs": 1796389584505,
+      "sha256": "1450cf28b68201d5edd49cd60c5cb328b29f126f5e56bc911e858b3008006977",
       "imports": [],
       "exports": [],
       "symbols": [],
@@ -1260,9 +1070,9 @@
       "ext": ".html",
       "language": "html",
       "category": "logic",
-      "size": 40432,
-      "mtimeMs": 1796319627748,
-      "sha256": "5b22b734c35ebb2547655d28ac296da53f0b70a9214df812259b8185a79ff3bb",
+      "size": 40275,
+      "mtimeMs": 1796389584506,
+      "sha256": "d7283c868911856fb2a6cd46159950beed364e0508495e244f49f35d4e443c6a",
       "imports": [],
       "exports": [],
       "symbols": [],
@@ -1279,9 +1089,9 @@
       "ext": ".html",
       "language": "html",
       "category": "logic",
-      "size": 39141,
-      "mtimeMs": 1796318199052,
-      "sha256": "f1f9e7a884e67135b1491fa3badbeb680614288d1d2328f4a8e53fd039eb7c11",
+      "size": 38967,
+      "mtimeMs": 1796389584508,
+      "sha256": "f4a330984d6a0f6deab74bc781064a2d7ad958ec31bce6330b057bde22ea6b18",
       "imports": [],
       "exports": [],
       "symbols": [],
@@ -1291,26 +1101,6 @@
       "models": [],
       "renders": []
     },
-    "products-data.js": {
-      "path": "products-data.js",
-      "name": "products-data.js",
-      "dir": ".",
-      "ext": ".js",
-      "language": "javascript",
-      "category": "logic",
-      "size": 433343,
-      "mtimeMs": 1796318070075,
-      "sha256": "fe88874faf42a4eff383bad80a8416045a46c48c49e5751495a71d611b430d02",
-      "imports": [],
-      "exports": [],
-      "symbols": [],
-      "renders": [],
-      "calls": [],
-      "apiEndpoints": [],
-      "apiCalls": [],
-      "routes": [],
-      "models": []
-    },
     "search/index.html": {
       "path": "search/index.html",
       "name": "index.html",
@@ -1318,9 +1108,9 @@
       "ext": ".html",
       "language": "html",
       "category": "logic",
-      "size": 33604,
-      "mtimeMs": 1796318199054,
-      "sha256": "1b272977bf5aea06db764a0b32df769e23bbf0ab1bf3aec52cd08ed86675c222",
+      "size": 33483,
+      "mtimeMs": 1796389584509,
+      "sha256": "00bc8e9cbe43cf79075445846115ee47e1c356be220ffe8f531213f61d669ae8",
       "imports": [],
       "exports": [],
       "symbols": [],
@@ -1337,9 +1127,9 @@
       "ext": ".html",
       "language": "html",
       "category": "logic",
-      "size": 40463,
-      "mtimeMs": 1796318199056,
-      "sha256": "79054550a4429bc130e72b970f5bf670428f5e7050805b1b7a9b51ce1f99b510",
+      "size": 40306,
+      "mtimeMs": 1796389584510,
+      "sha256": "7fc9723aad31752a5df695ab1e5abe1fe558fe99917cdfa56cc30452652745dd",
       "imports": [],
       "exports": [],
       "symbols": [],
@@ -1356,9 +1146,9 @@
       "ext": ".html",
       "language": "html",
       "category": "logic",
-      "size": 40955,
-      "mtimeMs": 1796318199059,
-      "sha256": "77c540da64ffbcc7c85ac8ff8939dfcdf32b2924db047d6c7888bd5ec9d4fca1",
+      "size": 40798,
+      "mtimeMs": 1796389584511,
+      "sha256": "e5a92e1e58ba29a808d2371ea34ca601b7e5c797e4fedc97f53fef5cab1b5fd6",
       "imports": [],
       "exports": [],
       "symbols": [],
@@ -1375,9 +1165,9 @@
       "ext": ".html",
       "language": "html",
       "category": "logic",
-      "size": 40431,
-      "mtimeMs": 1796318199061,
-      "sha256": "64a2ff65779fa6ea6fac195ce96d9c0ef07222f4b74bffa75ed5a6c84632aa14",
+      "size": 40274,
+      "mtimeMs": 1796389584512,
+      "sha256": "97dd928d3e1f4b3c1a47862062830c1bc3adffedd93f5c7fac826211b0a726e2",
       "imports": [],
       "exports": [],
       "symbols": [],
@@ -1398,32 +1188,8 @@
         "line": 1,
         "group": "structure",
         "meta": {
-          "fileCount": 8,
+          "fileCount": 7,
           "parent": null
-        }
-      },
-      {
-        "id": "folder:.agent",
-        "kind": "folder",
-        "label": ".agent",
-        "filePath": ".agent",
-        "line": 1,
-        "group": "structure",
-        "meta": {
-          "fileCount": 0,
-          "parent": "."
-        }
-      },
-      {
-        "id": "folder:.agent/memory",
-        "kind": "folder",
-        "label": "memory",
-        "filePath": ".agent/memory",
-        "line": 1,
-        "group": "structure",
-        "meta": {
-          "fileCount": 1,
-          "parent": ".agent"
         }
       },
       {
@@ -1470,7 +1236,7 @@
         "line": 1,
         "group": "structure",
         "meta": {
-          "fileCount": 39,
+          "fileCount": 35,
           "parent": "."
         }
       },
@@ -1503,18 +1269,6 @@
         "kind": "folder",
         "label": "product",
         "filePath": "product",
-        "line": 1,
-        "group": "structure",
-        "meta": {
-          "fileCount": 1,
-          "parent": "."
-        }
-      },
-      {
-        "id": "folder:scripts",
-        "kind": "folder",
-        "label": "scripts",
-        "filePath": "scripts",
         "line": 1,
         "group": "structure",
         "meta": {
@@ -1571,23 +1325,6 @@
         }
       },
       {
-        "id": "file:.agent/memory/project-map.md",
-        "kind": "doc",
-        "label": "project-map.md",
-        "filePath": ".agent/memory/project-map.md",
-        "line": 1,
-        "endLine": 1,
-        "group": "doc",
-        "meta": {
-          "language": "markdown",
-          "size": 1629,
-          "symbolCount": 0,
-          "hasComponent": false,
-          "exports": [],
-          "envKeys": []
-        }
-      },
-      {
         "id": "file:.gitignore",
         "kind": "config",
         "label": ".gitignore",
@@ -1614,7 +1351,7 @@
         "group": "logic",
         "meta": {
           "language": "html",
-          "size": 40428,
+          "size": 40271,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -1631,7 +1368,7 @@
         "group": "style",
         "meta": {
           "language": "css",
-          "size": 47568,
+          "size": 47751,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -1648,7 +1385,7 @@
         "group": "logic",
         "meta": {
           "language": "javascript",
-          "size": 69761,
+          "size": 69613,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -1665,7 +1402,7 @@
         "group": "logic",
         "meta": {
           "language": "html",
-          "size": 40440,
+          "size": 40283,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -2234,23 +1971,6 @@
         }
       },
       {
-        "id": "file:images/img-34-banner.jpg",
-        "kind": "file",
-        "label": "img-34-banner.jpg",
-        "filePath": "images/img-34-banner.jpg",
-        "line": 1,
-        "endLine": 1,
-        "group": "other",
-        "meta": {
-          "language": "jpg",
-          "size": 152062,
-          "symbolCount": 0,
-          "hasComponent": false,
-          "exports": [],
-          "envKeys": []
-        }
-      },
-      {
         "id": "file:images/img-35-king-of-hearts-backprint.png",
         "kind": "file",
         "label": "img-35-king-of-hearts-backprint.png",
@@ -2285,57 +2005,6 @@
         }
       },
       {
-        "id": "file:images/img-37-garrison-tavern-flat.png",
-        "kind": "file",
-        "label": "img-37-garrison-tavern-flat.png",
-        "filePath": "images/img-37-garrison-tavern-flat.png",
-        "line": 1,
-        "endLine": 1,
-        "group": "other",
-        "meta": {
-          "language": "png",
-          "size": 45821,
-          "symbolCount": 0,
-          "hasComponent": false,
-          "exports": [],
-          "envKeys": []
-        }
-      },
-      {
-        "id": "file:images/img-38-winter-jumper-flat.png",
-        "kind": "file",
-        "label": "img-38-winter-jumper-flat.png",
-        "filePath": "images/img-38-winter-jumper-flat.png",
-        "line": 1,
-        "endLine": 1,
-        "group": "other",
-        "meta": {
-          "language": "png",
-          "size": 107185,
-          "symbolCount": 0,
-          "hasComponent": false,
-          "exports": [],
-          "envKeys": []
-        }
-      },
-      {
-        "id": "file:images/img-39-small-heath-flat.png",
-        "kind": "file",
-        "label": "img-39-small-heath-flat.png",
-        "filePath": "images/img-39-small-heath-flat.png",
-        "line": 1,
-        "endLine": 1,
-        "group": "other",
-        "meta": {
-          "language": "png",
-          "size": 53831,
-          "symbolCount": 0,
-          "hasComponent": false,
-          "exports": [],
-          "envKeys": []
-        }
-      },
-      {
         "id": "file:index.html",
         "kind": "logic",
         "label": "index.html",
@@ -2345,7 +2014,7 @@
         "group": "logic",
         "meta": {
           "language": "html",
-          "size": 46692,
+          "size": 46468,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -2362,24 +2031,7 @@
         "group": "logic",
         "meta": {
           "language": "html",
-          "size": 40398,
-          "symbolCount": 0,
-          "hasComponent": false,
-          "exports": [],
-          "envKeys": []
-        }
-      },
-      {
-        "id": "file:new_products.json",
-        "kind": "config",
-        "label": "new_products.json",
-        "filePath": "new_products.json",
-        "line": 1,
-        "endLine": 1,
-        "group": "config",
-        "meta": {
-          "language": "json",
-          "size": 307586,
+          "size": 40241,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -2396,7 +2048,7 @@
         "group": "logic",
         "meta": {
           "language": "html",
-          "size": 40432,
+          "size": 40275,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -2413,7 +2065,7 @@
         "group": "logic",
         "meta": {
           "language": "html",
-          "size": 39141,
+          "size": 38967,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -2455,27 +2107,6 @@
         }
       },
       {
-        "id": "file:scripts/scrape_new_products.py",
-        "kind": "logic",
-        "label": "scrape_new_products.py",
-        "filePath": "scripts/scrape_new_products.py",
-        "line": 1,
-        "endLine": 1,
-        "group": "logic",
-        "meta": {
-          "language": "python",
-          "size": 4690,
-          "symbolCount": 3,
-          "hasComponent": false,
-          "exports": [
-            "fetch_json",
-            "map_category",
-            "main"
-          ],
-          "envKeys": []
-        }
-      },
-      {
         "id": "file:search/index.html",
         "kind": "logic",
         "label": "index.html",
@@ -2485,7 +2116,7 @@
         "group": "logic",
         "meta": {
           "language": "html",
-          "size": 33604,
+          "size": 33483,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -2526,7 +2157,7 @@
         "group": "logic",
         "meta": {
           "language": "html",
-          "size": 40463,
+          "size": 40306,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -2543,7 +2174,7 @@
         "group": "logic",
         "meta": {
           "language": "html",
-          "size": 40955,
+          "size": 40798,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -2560,7 +2191,7 @@
         "group": "logic",
         "meta": {
           "language": "html",
-          "size": 40431,
+          "size": 40274,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -2569,20 +2200,6 @@
       }
     ],
     "edges": [
-      {
-        "id": "folder:.->folder:.agent:contains",
-        "source": "folder:.",
-        "target": "folder:.agent",
-        "kind": "contains",
-        "label": ""
-      },
-      {
-        "id": "folder:.agent->folder:.agent/memory:contains",
-        "source": "folder:.agent",
-        "target": "folder:.agent/memory",
-        "kind": "contains",
-        "label": ""
-      },
       {
         "id": "folder:.->folder:.agents:contains",
         "source": "folder:.",
@@ -2633,13 +2250,6 @@
         "label": ""
       },
       {
-        "id": "folder:.->folder:scripts:contains",
-        "source": "folder:.",
-        "target": "folder:scripts",
-        "kind": "contains",
-        "label": ""
-      },
-      {
         "id": "folder:.->folder:search:contains",
         "source": "folder:.",
         "target": "folder:search",
@@ -2664,13 +2274,6 @@
         "id": "folder:.->folder:women:contains",
         "source": "folder:.",
         "target": "folder:women",
-        "kind": "contains",
-        "label": ""
-      },
-      {
-        "id": "folder:.agent/memory->file:.agent/memory/project-map.md:contains",
-        "source": "folder:.agent/memory",
-        "target": "file:.agent/memory/project-map.md",
         "kind": "contains",
         "label": ""
       },
@@ -2941,13 +2544,6 @@
         "label": ""
       },
       {
-        "id": "folder:images->file:images/img-34-banner.jpg:contains",
-        "source": "folder:images",
-        "target": "file:images/img-34-banner.jpg",
-        "kind": "contains",
-        "label": ""
-      },
-      {
         "id": "folder:images->file:images/img-35-king-of-hearts-backprint.png:contains",
         "source": "folder:images",
         "target": "file:images/img-35-king-of-hearts-backprint.png",
@@ -2962,27 +2558,6 @@
         "label": ""
       },
       {
-        "id": "folder:images->file:images/img-37-garrison-tavern-flat.png:contains",
-        "source": "folder:images",
-        "target": "file:images/img-37-garrison-tavern-flat.png",
-        "kind": "contains",
-        "label": ""
-      },
-      {
-        "id": "folder:images->file:images/img-38-winter-jumper-flat.png:contains",
-        "source": "folder:images",
-        "target": "file:images/img-38-winter-jumper-flat.png",
-        "kind": "contains",
-        "label": ""
-      },
-      {
-        "id": "folder:images->file:images/img-39-small-heath-flat.png:contains",
-        "source": "folder:images",
-        "target": "file:images/img-39-small-heath-flat.png",
-        "kind": "contains",
-        "label": ""
-      },
-      {
         "id": "folder:.->file:index.html:contains",
         "source": "folder:.",
         "target": "file:index.html",
@@ -2993,13 +2568,6 @@
         "id": "folder:men->file:men/index.html:contains",
         "source": "folder:men",
         "target": "file:men/index.html",
-        "kind": "contains",
-        "label": ""
-      },
-      {
-        "id": "folder:.->file:new_products.json:contains",
-        "source": "folder:.",
-        "target": "file:new_products.json",
         "kind": "contains",
         "label": ""
       },
@@ -3028,13 +2596,6 @@
         "id": "folder:.->file:products.json:contains",
         "source": "folder:.",
         "target": "file:products.json",
-        "kind": "contains",
-        "label": ""
-      },
-      {
-        "id": "folder:scripts->file:scripts/scrape_new_products.py:contains",
-        "source": "folder:scripts",
-        "target": "file:scripts/scrape_new_products.py",
         "kind": "contains",
         "label": ""
       },
@@ -3077,9 +2638,7 @@
   },
   "dependencyIndex": {
     "outgoing": {
-      ".agent/memory/project-map.md": [],
       ".gitignore": [],
-      "app.css": [],
       "app.js": [],
       "images/img-01-peaky-blinders.png": [],
       "images/img-02-peaky-blinders-apparel.png": [],
@@ -3114,32 +2673,25 @@
       "images/img-31-women-s-bestsellers.jpg": [],
       "images/img-32-oversized-collection.png": [],
       "images/img-33-shop-gifts.jpg": [],
-      "images/img-34-banner.jpg": [],
       "images/img-35-king-of-hearts-backprint.png": [],
       "images/img-36-shelby-co-ltd-t-shirt.png": [],
-      "images/img-37-garrison-tavern-flat.png": [],
-      "images/img-38-winter-jumper-flat.png": [],
-      "images/img-39-small-heath-flat.png": [],
-      "new_products.json": [],
+      "products-data.js": [],
       "products.json": [],
-      "scripts/scrape_new_products.py": [],
       "server.py": [],
       "accessories/index.html": [],
+      "app.css": [],
       "gift-guide/index.html": [],
       "index.html": [],
       "men/index.html": [],
       "oversized/index.html": [],
       "product/index.html": [],
-      "products-data.js": [],
       "search/index.html": [],
       "sweatshirts/index.html": [],
       "t-shirts/index.html": [],
       "women/index.html": []
     },
     "incoming": {
-      ".agent/memory/project-map.md": [],
       ".gitignore": [],
-      "app.css": [],
       "app.js": [],
       "images/img-01-peaky-blinders.png": [],
       "images/img-02-peaky-blinders-apparel.png": [],
@@ -3174,23 +2726,18 @@
       "images/img-31-women-s-bestsellers.jpg": [],
       "images/img-32-oversized-collection.png": [],
       "images/img-33-shop-gifts.jpg": [],
-      "images/img-34-banner.jpg": [],
       "images/img-35-king-of-hearts-backprint.png": [],
       "images/img-36-shelby-co-ltd-t-shirt.png": [],
-      "images/img-37-garrison-tavern-flat.png": [],
-      "images/img-38-winter-jumper-flat.png": [],
-      "images/img-39-small-heath-flat.png": [],
-      "new_products.json": [],
+      "products-data.js": [],
       "products.json": [],
-      "scripts/scrape_new_products.py": [],
       "server.py": [],
       "accessories/index.html": [],
+      "app.css": [],
       "gift-guide/index.html": [],
       "index.html": [],
       "men/index.html": [],
       "oversized/index.html": [],
       "product/index.html": [],
-      "products-data.js": [],
       "search/index.html": [],
       "sweatshirts/index.html": [],
       "t-shirts/index.html": [],
@@ -3198,30 +2745,6 @@
     }
   },
   "symbolIndex": {
-    "fetch_json": [
-      {
-        "filePath": "scripts/scrape_new_products.py",
-        "kind": "function",
-        "line": 10,
-        "endLine": 13
-      }
-    ],
-    "map_category": [
-      {
-        "filePath": "scripts/scrape_new_products.py",
-        "kind": "function",
-        "line": 15,
-        "endLine": 22
-      }
-    ],
-    "main": [
-      {
-        "filePath": "scripts/scrape_new_products.py",
-        "kind": "function",
-        "line": 24,
-        "endLine": 132
-      }
-    ],
     "db_qur": [
       {
         "filePath": "server.py",
@@ -3288,14 +2811,14 @@
     ]
   },
   "stats": {
-    "folders": 15,
-    "files": 58,
+    "folders": 12,
+    "files": 51,
     "components": 0,
     "routes": 0,
     "apiEndpoints": 0,
     "models": 0,
-    "functions": 10,
-    "configs": 3,
-    "edges": 72
+    "functions": 7,
+    "configs": 2,
+    "edges": 62
   }
 }

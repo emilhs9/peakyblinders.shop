@@ -77,7 +77,7 @@ button {
   cursor: pointer;
 }
 
-.reqem-eyni {
+.reqemEyni {
   font-variant-numeric: tabular-nums;
 }
 
@@ -119,21 +119,23 @@ button {
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
-.basliq-qutu {
+.basliqQutu {
   height: 100%;
   display: flex;
   align-items: center;
-  justify-content: flex-start;
-  gap: clamp(2.5rem, 4.5vw, 4rem);
+  justify-content: space-between;
+  gap: 1rem;
 }
 
-.basliq-sol {
+.basliqSol {
   display: flex;
   align-items: center;
-  gap: 2.5rem;
+  gap: clamp(1rem, 2.2vw, 2.5rem);
+  flex: 1 1 auto;
+  min-width: 0;
 }
 
-.loqo-qutu {
+.loqoQutu {
   display: flex;
   align-items: center;
   height: 100%;
@@ -152,38 +154,40 @@ button {
   opacity: 0.9;
 }
 
-.esas-nav {
+.esasNav {
   display: flex;
   align-items: center;
-  gap: 1.15rem;
+  gap: clamp(0.65rem, 1.1vw, 1.15rem);
+  min-width: 0;
 }
 
-.nav-kecid {
+.navKecid {
   font-family: var(--sans);
-  font-size: 16px;
+  font-size: clamp(13px, 1.12vw, 16px);
   line-height: 24px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: normal;
   color: #ffffff;
   white-space: nowrap;
+  flex-shrink: 0;
   display: block;
   transition: opacity var(--kecid);
 }
 
-.nav-kecid:hover {
+.navKecid:hover {
   opacity: 0.75;
 }
 
-.basliq-sag {
+.basliqSag {
   display: flex;
   align-items: center;
-  gap: 1.25rem;
+  gap: clamp(0.85rem, 1.25vw, 1.25rem);
   margin-left: auto;
   flex-shrink: 0;
 }
 
-.ikon-btn {
+.ikonBtn {
   color: #ffffff;
   cursor: pointer;
   display: inline-flex;
@@ -199,11 +203,11 @@ button {
   transition: opacity var(--kecid);
 }
 
-.ikon-btn:hover {
+.ikonBtn:hover {
   opacity: 0.7;
 }
 
-.ikon-btn svg {
+.ikonBtn svg {
   width: auto;
   height: 18px;
   max-height: 18px;
@@ -211,13 +215,13 @@ button {
   display: block;
 }
 
-.val-qutu {
+.valQutu {
   position: relative;
   display: inline-flex;
   align-items: center;
 }
 
-.val-dugme {
+.valDugme {
   color: #ffffff;
   cursor: pointer;
   display: inline-flex;
@@ -236,11 +240,11 @@ button {
   transition: opacity var(--kecid);
 }
 
-.val-dugme:hover {
+.valDugme:hover {
   opacity: 0.7;
 }
 
-.val-dugme #valSimvol {
+.valDugme #valSimvol {
   font-family: var(--serif);
   font-weight: 700;
   color: #ffffff;
@@ -250,14 +254,14 @@ button {
   line-height: 1;
 }
 
-.val-dugme #valSimvol svg {
+.valDugme #valSimvol svg {
   height: 24px;
   width: auto;
   fill: currentColor;
   display: block;
 }
 
-.val-dugme #valSimvol sub {
+.valDugme #valSimvol sub {
   font-size: 0.55em;
   font-weight: 700;
   line-height: 1;
@@ -265,7 +269,7 @@ button {
   margin-bottom: 2px;
 }
 
-.val-menyu {
+.valMenyu {
   position: absolute;
   top: calc(100% + 14px);
   right: -8px;
@@ -277,11 +281,11 @@ button {
   display: none;
 }
 
-.val-menyu.aktiv {
+.valMenyu.aktiv {
   display: block;
 }
 
-.val-secim {
+.valSecim {
   display: flex;
   align-items: center;
   padding: 18px 12px;
@@ -296,15 +300,15 @@ button {
   user-select: none;
 }
 
-.val-secim:hover {
+.valSecim:hover {
   background-color: rgba(255, 255, 255, 0.1);
 }
 
-.val-secim.aktiv {
+.valSecim.aktiv {
   font-weight: 700;
 }
 
-.val-simvol {
+.valSimvol {
   width: 38px;
   flex-shrink: 0;
   font-size: 1.25rem;
@@ -315,7 +319,7 @@ button {
   line-height: 1;
 }
 
-.val-simvol sub {
+.valSimvol sub {
   font-size: 0.55em;
   font-weight: 700;
   line-height: 1;
@@ -323,20 +327,20 @@ button {
   margin-bottom: 2px;
 }
 
-.val-simvol svg {
+.valSimvol svg {
   height: 20px;
   width: auto;
   fill: currentColor;
   display: block;
 }
 
-.val-ad {
+.valAd {
   flex-grow: 1;
   font-family: var(--serif);
   font-weight: 700;
 }
 
-.menyu-dugme {
+.menyuDugme {
   display: none;
   color: #ffffff;
   width: 2.5rem;
@@ -348,7 +352,7 @@ button {
   gap: 5px;
 }
 
-.menyu-dugme span {
+.menyuDugme span {
   display: block;
   width: 22px;
   height: 2px;
@@ -366,7 +370,7 @@ button {
   justify-content: center;
 }
 
-.hero-sekil {
+.heroSekil {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -375,7 +379,7 @@ button {
   object-position: center;
 }
 
-.hero-mezmun {
+.heroMezmun {
   position: absolute;
   bottom: 18.5%;
   left: 50%;
@@ -388,7 +392,7 @@ button {
   z-index: 2;
 }
 
-.hero-basliq {
+.heroBasliq {
   font-family: var(--serif);
   font-size: clamp(1.6rem, 2.7vw, 2.35rem);
   font-weight: 700;
@@ -399,7 +403,7 @@ button {
   white-space: nowrap;
 }
 
-.hero-altbasliq {
+.heroAltbasliq {
   font-family: var(--serif);
   font-size: clamp(0.72rem, 1.05vw, 0.8125rem);
   font-weight: 400;
@@ -410,14 +414,14 @@ button {
   white-space: nowrap;
 }
 
-.hero-btnler {
+.heroBtnler {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 2.6rem;
 }
 
-.hero-btn {
+.heroBtn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -436,7 +440,7 @@ button {
   transition: background-color var(--kecid);
 }
 
-.hero-btn:hover {
+.heroBtn:hover {
   background-color: #f0f0f0;
 }
 
@@ -457,33 +461,33 @@ button {
   justify-content: center;
 }
 
-.elan-ic {
+.elanIc {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 0.65rem;
 }
 
-.elan-ikon {
+.elanIkon {
   display: inline-flex;
   align-items: center;
   justify-content: center;
 }
 
-.elan-ikon svg {
+.elanIkon svg {
   width: 1.1rem;
   height: 1.1rem;
   fill: currentColor;
   display: block;
 }
 
-.kat-bolme {
+.katBolme {
   width: 100%;
   padding: 0;
   margin: 0;
 }
 
-.kat-qefes {
+.katQefes {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 8px;
@@ -492,7 +496,7 @@ button {
   margin: 0;
 }
 
-.kat-kart {
+.katKart {
   position: relative;
   overflow: hidden;
   aspect-ratio: 1 / 1;
@@ -500,7 +504,7 @@ button {
   background-color: #000000;
 }
 
-.kat-kart img {
+.katKart img {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -508,11 +512,11 @@ button {
   transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.kat-kart:hover img {
+.katKart:hover img {
   transform: scale(1.05);
 }
 
-.kat-ust {
+.katUst {
   position: absolute;
   inset: 0;
   display: flex;
@@ -523,11 +527,11 @@ button {
   transition: background-color var(--kecid);
 }
 
-.kat-kart:hover .kat-ust {
+.katKart:hover .katUst {
   background: rgba(0, 0, 0, 0.25);
 }
 
-.kat-btn {
+.katBtn {
   background-color: #702E3F;
   color: #ffffff;
   font-family: var(--serif);
@@ -543,17 +547,17 @@ button {
   transition: transform var(--kecid), background-color var(--kecid);
 }
 
-.kat-kart:hover .kat-btn {
+.katKart:hover .katBtn {
   transform: scale(1.05);
   background-color: #5c2432;
 }
 
-.bolme-btn-qutu {
+.bolmeBtnQutu {
   text-align: center;
   padding: 2.25rem 0 1.5rem 0;
 }
 
-.esas-btn {
+.esasBtn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -570,24 +574,24 @@ button {
   transition: all var(--kecid);
 }
 
-.esas-btn:hover {
+.esasBtn:hover {
   background-color: var(--esas-tund);
   border-color: var(--esas-tund);
   transform: translateY(-2px);
 }
 
-.vitrin-bolme {
+.vitrinBolme {
   padding: 1rem 0 2.5rem 0;
 }
 
-.vitrin-qefes {
+.vitrinQefes {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 1.375rem 0.95rem;
   width: 100%;
 }
 
-.vitrin-qefes .m-kart {
+.vitrinQefes .mKart {
   display: flex;
   flex-direction: column;
   text-decoration: none;
@@ -597,11 +601,11 @@ button {
   transition: none;
 }
 
-.vitrin-qefes .m-kart:hover {
+.vitrinQefes .mKart:hover {
   transform: none;
 }
 
-.vitrin-qefes .m-sekil-qutu {
+.vitrinQefes .mSekilQutu {
   aspect-ratio: 3 / 4;
   overflow: hidden;
   background-color: #f2f2f2;
@@ -609,7 +613,7 @@ button {
   margin-bottom: 0;
 }
 
-.vitrin-qefes .m-sekil {
+.vitrinQefes .mSekil {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -618,15 +622,15 @@ button {
   transition: none;
 }
 
-.vitrin-qefes .m-kart:hover .m-sekil {
+.vitrinQefes .mKart:hover .mSekil {
   transform: none;
 }
 
-.vitrin-qefes .baxis-btn {
+.vitrinQefes .baxisBtn {
   display: none !important;
 }
 
-.vitrin-qefes .m-melumat {
+.vitrinQefes .mMelumat {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -635,7 +639,7 @@ button {
   padding-top: 7px;
 }
 
-.vitrin-qefes .m-ad {
+.vitrinQefes .mAd {
   font-family: var(--serif), 'Courier Prime', Courier, monospace;
   font-size: clamp(0.7rem, 0.85vw, 0.76rem);
   font-weight: 700;
@@ -646,42 +650,42 @@ button {
   transition: none;
 }
 
-.vitrin-qefes .m-kart:hover .m-ad {
+.vitrinQefes .mKart:hover .mAd {
   color: #000000;
 }
 
-.vitrin-qefes .m-qiymet {
+.vitrinQefes .mQiymet {
   display: none !important;
 }
 
 @media (max-width: 992px) {
-  .vitrin-qefes {
+  .vitrinQefes {
     grid-template-columns: repeat(2, 1fr);
     gap: 1.5rem 0.75rem;
   }
 }
 
 @media (max-width: 768px) {
-  .vitrin-qefes {
+  .vitrinQefes {
     grid-template-columns: repeat(2, 1fr);
     gap: 1.25rem 0.5rem;
   }
 
-  .vitrin-qefes .m-sekil-qutu {
+  .vitrinQefes .mSekilQutu {
     aspect-ratio: 2 / 3;
   }
 
-  .vitrin-qefes .m-ad {
+  .vitrinQefes .mAd {
     font-size: 0.75rem;
     line-height: 1.3;
   }
 }
 
-.kataloq-bolme {
+.kataloqBolme {
   padding: 2.5rem 0 3.5rem 0;
 }
 
-.slayder-bolme {
+.slayderBolme {
   padding: 1.5rem 0 0 0;
   position: relative;
   width: 100%;
@@ -689,13 +693,13 @@ button {
   overflow: hidden;
 }
 
-.slayder-qutu {
+.slayderQutu {
   position: relative;
   width: 100%;
   padding: 0 14px;
 }
 
-.slayder-zolaq {
+.slayderZolaq {
   display: flex;
   gap: 10px;
   overflow-x: auto;
@@ -709,13 +713,13 @@ button {
   user-select: none;
 }
 
-.slayder-zolaq::-webkit-scrollbar {
+.slayderZolaq::-webkit-scrollbar {
   display: none !important;
   width: 0 !important;
   height: 0 !important;
 }
 
-.sl-kart {
+.slKart {
   flex: 0 0 calc((100% - 7 * 10px) / 8);
   scroll-snap-align: start;
   display: flex;
@@ -729,16 +733,16 @@ button {
   transition: none;
 }
 
-.sl-bosluq {
+.slBosluq {
   flex: 0 0 calc(4 * ((100% - 7 * 10px) / 8) + 4 * 10px);
   pointer-events: none;
 }
 
-.sl-kart:hover {
+.slKart:hover {
   transform: none;
 }
 
-.sl-sekil-qutu {
+.slSekilQutu {
   position: relative;
   width: 100%;
   aspect-ratio: 1 / 1;
@@ -750,8 +754,8 @@ button {
   margin-bottom: 6px;
 }
 
-.sl-sekil-qutu img,
-.sl-kart .m-sekil {
+.slSekilQutu img,
+.slKart .mSekil {
   width: 100%;
   height: 100%;
   object-fit: contain;
@@ -759,7 +763,7 @@ button {
   transition: none;
 }
 
-.sl-melumat {
+.slMelumat {
   text-align: center;
   width: 100%;
   display: flex;
@@ -767,7 +771,7 @@ button {
   align-items: center;
 }
 
-.sl-ad {
+.slAd {
   font-family: var(--serif), 'Courier Prime', Courier, monospace;
   font-size: clamp(0.62rem, 0.72vw, 0.72rem);
   font-weight: 700;
@@ -781,7 +785,7 @@ button {
   text-align: center;
 }
 
-.sl-qiymet {
+.slQiymet {
   font-family: var(--serif), 'Courier Prime', Courier, monospace;
   font-size: clamp(0.62rem, 0.72vw, 0.72rem);
   font-weight: 700;
@@ -790,7 +794,7 @@ button {
   margin: 0;
 }
 
-.sl-ox {
+.slOx {
   position: absolute;
   top: 38%;
   transform: translateY(-50%);
@@ -808,36 +812,36 @@ button {
   transition: all 0.2s ease;
 }
 
-.sl-ox:hover {
+.slOx:hover {
   background-color: #f8f8f8;
   border-color: #ccc;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
 }
 
-.sl-ox.sol {
+.slOx.sol {
   left: 6px;
   display: none;
 }
 
-.sl-ox.sag {
+.slOx.sag {
   right: 6px;
 }
 
-.sl-ox svg {
+.slOx svg {
   width: 10px;
   height: 10px;
   color: #444444;
   fill: currentColor;
 }
 
-.slayder-bolme .bolme-btn-qutu {
+.slayderBolme .bolmeBtnQutu {
   text-align: center;
   padding: 25px 0 27px 0;
   margin: 0;
   line-height: 1;
 }
 
-.satilan-btn {
+.satilanBtn {
   background-color: #243342;
   color: #ffffff;
   font-family: var(--serif), 'Courier Prime', Courier, monospace;
@@ -856,34 +860,34 @@ button {
   transition: background-color var(--kecid);
 }
 
-.satilan-btn:hover {
+.satilanBtn:hover {
   background-color: #1a2530;
   color: #ffffff;
 }
 
 @media (max-width: 1024px) {
-  .sl-kart {
+  .slKart {
     flex: 0 0 calc((100% - 3 * 10px) / 4);
   }
 
-  .sl-bosluq {
+  .slBosluq {
     display: none;
   }
 }
 
 @media (max-width: 768px) {
-  .sl-kart {
+  .slKart {
     flex: 0 0 calc((100% - 8px) / 2);
   }
 }
 
-.kataloq-qefes {
+.kataloqQefes {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 2rem 1.5rem;
 }
 
-.m-kart {
+.mKart {
   display: flex;
   flex-direction: column;
   background-color: var(--ag);
@@ -891,7 +895,7 @@ button {
   position: relative;
 }
 
-.m-sekil-qutu {
+.mSekilQutu {
   position: relative;
   aspect-ratio: 1 / 1;
   overflow: hidden;
@@ -899,7 +903,7 @@ button {
   margin-bottom: 0.85rem;
 }
 
-.m-sekil {
+.mSekil {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -907,11 +911,11 @@ button {
   transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.m-kart:hover .m-sekil {
+.mKart:hover .mSekil {
   transform: scale(1.05);
 }
 
-.baxis-btn {
+.baxisBtn {
   position: absolute;
   bottom: 1rem;
   left: 50%;
@@ -931,22 +935,22 @@ button {
   transition: all var(--kecid);
 }
 
-.m-kart:hover .baxis-btn {
+.mKart:hover .baxisBtn {
   opacity: 1;
   transform: translateX(-50%) translateY(0);
 }
 
-.baxis-btn:hover {
+.baxisBtn:hover {
   background-color: var(--esas);
 }
 
-.m-melumat {
+.mMelumat {
   display: flex;
   flex-direction: column;
   flex-grow: 1;
 }
 
-.m-ad {
+.mAd {
   font-family: var(--serif);
   font-size: 0.9375rem;
   font-weight: 700;
@@ -956,11 +960,11 @@ button {
   transition: color var(--kecid);
 }
 
-.m-kart:hover .m-ad {
+.mKart:hover .mAd {
   color: var(--esas);
 }
 
-.m-qiymet {
+.mQiymet {
   font-family: var(--serif);
   font-size: 0.9375rem;
   font-weight: 700;
@@ -968,11 +972,11 @@ button {
   margin-bottom: 0.25rem;
 }
 
-.m-at-btn {
+.mAtBtn {
   display: none;
 }
 
-.lb-bolme {
+.lbBolme {
   width: 100%;
   padding: 0;
   margin: 0;
@@ -980,7 +984,7 @@ button {
   overflow: hidden;
 }
 
-.lb-qefes {
+.lbQefes {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 0;
@@ -989,7 +993,7 @@ button {
   padding: 0;
 }
 
-.lb-element {
+.lbElement {
   width: 100%;
   aspect-ratio: 1 / 1;
   overflow: hidden;
@@ -997,14 +1001,14 @@ button {
   padding: 0;
 }
 
-.lb-element img {
+.lbElement img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
 }
 
-.hekaye-bolme {
+.hekayeBolme {
   background-color: #253646;
   color: #ffffff;
   padding: 5rem 0 5.25rem 0;
@@ -1012,13 +1016,13 @@ button {
   text-align: left;
 }
 
-.hekaye-mezmun {
+.hekayeMezmun {
   max-width: 880px;
   margin: 0;
   text-align: left;
 }
 
-.hekaye-basliq {
+.hekayeBasliq {
   font-family: var(--serif);
   font-size: 1.25rem;
   font-weight: 700;
@@ -1029,7 +1033,7 @@ button {
   color: #ffffff;
 }
 
-.hekaye-metn {
+.hekayeMetn {
   font-family: var(--serif);
   font-size: 0.8125rem;
   line-height: 1.7;
@@ -1037,30 +1041,30 @@ button {
   margin-bottom: 1.625rem;
 }
 
-.hekaye-metn:last-child {
+.hekayeMetn:last-child {
   margin-bottom: 0;
 }
 
-.hekaye-metn em {
+.hekayeMetn em {
   font-style: italic;
 }
 
-.tam-banner {
+.tamBanner {
   width: 100%;
   overflow: hidden;
 }
 
-.tam-banner img {
+.tamBanner img {
   width: 100%;
   height: auto;
   display: block;
 }
 
-.secme-bolme {
+.secmeBolme {
   padding: 3rem 0 25px 0;
 }
 
-.secme-basliq {
+.secmeBasliq {
   font-family: var(--serif), 'Courier Prime', Courier, monospace;
   font-size: clamp(1.2rem, 1.6vw, 1.35rem);
   font-weight: 700;
@@ -1071,14 +1075,14 @@ button {
   text-transform: none;
 }
 
-.secme-qefes {
+.secmeQefes {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 1.25rem;
   margin-bottom: 0;
 }
 
-.secme-kart {
+.secmeKart {
   display: flex;
   flex-direction: column;
   text-decoration: none;
@@ -1087,7 +1091,7 @@ button {
   background: transparent;
 }
 
-.secme-sekil-qutu {
+.secmeSekilQutu {
   position: relative;
   overflow: hidden;
   aspect-ratio: 1 / 1;
@@ -1095,7 +1099,7 @@ button {
   background-color: #f2f2f2;
 }
 
-.secme-sekil {
+.secmeSekil {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -1103,17 +1107,17 @@ button {
   transition: transform 0.4s ease;
 }
 
-.secme-kart:hover .secme-sekil {
+.secmeKart:hover .secmeSekil {
   transform: scale(1.03);
 }
 
-.secme-melumat {
+.secmeMelumat {
   padding-top: 8px;
   text-align: left;
   width: 100%;
 }
 
-.secme-ad {
+.secmeAd {
   font-family: var(--serif), 'Courier Prime', Courier, monospace;
   font-size: clamp(0.7rem, 0.85vw, 0.76rem);
   font-weight: 700;
@@ -1123,14 +1127,14 @@ button {
   text-align: left;
 }
 
-.secme-bolme .bolme-btn-qutu {
+.secmeBolme .bolmeBtnQutu {
   text-align: center;
   padding: 60px 0 0 0;
   margin: 0;
   line-height: 1;
 }
 
-.secme-btn {
+.secmeBtn {
   background-color: #243342;
   color: #ffffff;
   font-family: var(--serif), 'Courier Prime', Courier, monospace;
@@ -1150,18 +1154,18 @@ button {
   transition: background-color var(--kecid);
 }
 
-.secme-btn:hover {
+.secmeBtn:hover {
   background-color: #1a2530;
   color: #ffffff;
 }
 
-.guven-bolme {
+.guvenBolme {
   background-color: #702E3F;
   color: #ffffff;
   padding: 24px 0;
 }
 
-.guven-basliq {
+.guvenBasliq {
   font-family: var(--serif), 'Courier Prime', Courier, monospace;
   font-size: 1.2rem;
   font-weight: 700;
@@ -1173,7 +1177,7 @@ button {
   line-height: 1.25;
 }
 
-.guven-qefes {
+.guvenQefes {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   column-gap: 2rem;
@@ -1183,14 +1187,14 @@ button {
   align-items: flex-start;
 }
 
-.guven-element {
+.guvenElement {
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
 }
 
-.guven-ikon {
+.guvenIkon {
   height: 36px;
   display: flex;
   align-items: center;
@@ -1198,7 +1202,7 @@ button {
   margin-bottom: 22px;
 }
 
-.guven-ikon svg {
+.guvenIkon svg {
   height: 33px;
   width: auto;
   max-width: 42px;
@@ -1206,7 +1210,7 @@ button {
   fill: #ffffff;
 }
 
-.guven-metn {
+.guvenMetn {
   font-family: var(--serif), 'Courier Prime', Courier, monospace;
   font-size: 0.9375rem;
   font-weight: 700;
@@ -1224,14 +1228,14 @@ button {
   padding: 40px 0 48px 0;
 }
 
-.ayaq-ic {
+.ayaqIc {
   width: 100%;
   margin: 0 auto;
   padding: 0 1rem;
   transform: none;
 }
 
-.ayaq-sutunlar {
+.ayaqSutunlar {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
@@ -1239,7 +1243,7 @@ button {
   gap: 2rem;
 }
 
-.ayaq-basliq {
+.ayaqBasliq {
   font-family: var(--serif), 'Courier Prime', Courier, monospace;
   font-size: 1.125rem;
   font-weight: 700;
@@ -1248,7 +1252,7 @@ button {
   text-transform: none;
 }
 
-.ayaq-siyahi {
+.ayaqSiyahi {
   list-style: none;
   padding: 0;
   margin: 0;
@@ -1257,7 +1261,7 @@ button {
   gap: 8px;
 }
 
-.ayaq-siyahi a {
+.ayaqSiyahi a {
   font-family: var(--serif), 'Courier Prime', Courier, monospace;
   font-size: 1.03125rem;
   color: #ffffff;
@@ -1266,15 +1270,15 @@ button {
   transition: opacity var(--kecid);
 }
 
-.ayaq-siyahi a:hover {
+.ayaqSiyahi a:hover {
   opacity: 0.75;
 }
 
-.ayaq-odeme {
+.ayaqOdeme {
   max-width: 480px;
 }
 
-.ayaq-izah {
+.ayaqIzah {
   font-family: var(--serif), 'Courier Prime', Courier, monospace;
   font-size: 0.984375rem;
   line-height: 1.45;
@@ -1282,7 +1286,7 @@ button {
   margin-bottom: 18px;
 }
 
-.ayaq-qoruma {
+.ayaqQoruma {
   font-family: var(--serif), 'Courier Prime', Courier, monospace;
   font-size: 0.84375rem;
   line-height: 1.4;
@@ -1290,13 +1294,13 @@ button {
   margin-bottom: 21px;
 }
 
-.ayaq-kartlar {
+.ayaqKartlar {
   display: flex;
   align-items: center;
   gap: 15px;
 }
 
-.kart-nisan {
+.kartNisan {
   background-color: #ffffff;
   color: #000000;
   border-radius: 3px;
@@ -1309,13 +1313,13 @@ button {
   box-sizing: border-box;
 }
 
-.kart-nisan svg {
+.kartNisan svg {
   width: 100%;
   height: 22px;
   fill: currentColor;
 }
 
-.val-simvollar {
+.valSimvollar {
   display: flex;
   align-items: flex-end;
   gap: 18px;
@@ -1324,13 +1328,13 @@ button {
   color: #ffffff;
 }
 
-.val-simvollar sub {
+.valSimvollar sub {
   font-size: 0.55em;
   vertical-align: -0.1em;
   line-height: 1;
 }
 
-.val-nisan {
+.valNisan {
   cursor: pointer;
   line-height: 1;
   display: inline-flex;
@@ -1340,23 +1344,23 @@ button {
   transition: border-color var(--kecid);
 }
 
-.val-nisan svg {
+.valNisan svg {
   height: 22px;
   width: auto;
   fill: currentColor;
   display: block;
 }
 
-.val-nisan:hover {
+.valNisan:hover {
   border-bottom-color: rgba(255, 255, 255, 0.4);
 }
 
-.val-nisan.aktiv,
-.val-nisan.aktiv:hover {
+.valNisan.aktiv,
+.valNisan.aktiv:hover {
   border-bottom-color: #ffffff;
 }
 
-.alt-ayaq {
+.altAyaq {
   background-color: #3b3b3d;
   min-height: 35px;
   padding: 8px 0;
@@ -1366,14 +1370,14 @@ button {
   box-sizing: border-box;
 }
 
-.alt-kecidler {
+.altKecidler {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 30px;
 }
 
-.alt-kecidler a {
+.altKecidler a {
   font-family: var(--serif), 'Courier Prime', Courier, monospace;
   font-size: 0.85rem;
   color: #ffffff;
@@ -1382,11 +1386,11 @@ button {
   transition: opacity var(--kecid);
 }
 
-.alt-kecidler a:hover {
+.altKecidler a:hover {
   opacity: 0.75;
 }
 
-.qutu-fon {
+.qutuFon {
   position: fixed;
   inset: 0;
   background-color: rgba(0, 0, 0, 0.6);
@@ -1396,12 +1400,12 @@ button {
   transition: all var(--kecid-yumsaq);
 }
 
-.qutu-fon.aktiv {
+.qutuFon.aktiv {
   opacity: 1;
   visibility: visible;
 }
 
-.yan-qutu {
+.yanQutu {
   position: fixed;
   top: 0;
   right: 0;
@@ -1417,11 +1421,11 @@ button {
   flex-direction: column;
 }
 
-.yan-qutu.aktiv {
+.yanQutu.aktiv {
   transform: translateX(0);
 }
 
-.qutu-basliq {
+.qutuBasliq {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1429,7 +1433,7 @@ button {
   border-bottom: none;
 }
 
-.qutu-ad {
+.qutuAd {
   font-family: var(--serif);
   font-size: 1.15rem;
   font-weight: 700;
@@ -1437,7 +1441,7 @@ button {
   color: #111111;
 }
 
-.qutu-bagla {
+.qutuBagla {
   font-size: 1.5rem;
   line-height: 1;
   cursor: pointer;
@@ -1447,13 +1451,13 @@ button {
   padding: 0;
 }
 
-.qutu-beden {
+.qutuBeden {
   flex-grow: 1;
   overflow-y: auto;
   padding: 1.5rem;
 }
 
-.qutu-bos {
+.qutuBos {
   text-align: center;
   padding: 4rem 1.5rem;
   color: #111111;
@@ -1462,14 +1466,14 @@ button {
   letter-spacing: 0.02em;
 }
 
-.fav-ad {
+.favAd {
   font-family: var(--serif);
   font-size: 0.9375rem;
   font-weight: 700;
   margin-bottom: 0.25rem;
 }
 
-.modal-fon {
+.modalFon {
   position: fixed;
   inset: 0;
   background-color: rgba(0, 0, 0, 0.65);
@@ -1483,12 +1487,12 @@ button {
   transition: all var(--kecid-yumsaq);
 }
 
-.modal-fon.aktiv {
+.modalFon.aktiv {
   opacity: 1;
   visibility: visible;
 }
 
-.modal-qutu {
+.modalQutu {
   background-color: #ffffff;
   max-width: 820px;
   width: 100%;
@@ -1499,7 +1503,7 @@ button {
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
 }
 
-.modal-bagla {
+.modalBagla {
   position: absolute;
   top: 1rem;
   right: 1rem;
@@ -1510,50 +1514,50 @@ button {
   color: var(--yazi);
 }
 
-.modal-sekil {
+.modalSekil {
   background-color: #f6f6f6;
   aspect-ratio: 1 / 1;
 }
 
-.modal-sekil img {
+.modalSekil img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
-.modal-melumat {
+.modalMelumat {
   padding: 2.5rem 2rem;
   display: flex;
   flex-direction: column;
 }
 
-.modal-ad {
+.modalAd {
   font-family: var(--serif);
   font-size: 1.35rem;
   font-weight: 700;
   margin-bottom: 0.5rem;
 }
 
-.modal-qiymet {
+.modalQiymet {
   font-family: var(--serif);
   font-size: 1.25rem;
   font-weight: 700;
   margin-bottom: 1.5rem;
 }
 
-.olcu-etiket {
+.olcuEtiket {
   font-size: 0.875rem;
   font-weight: 700;
   margin-bottom: 0.5rem;
 }
 
-.olcu-secimler {
+.olcuSecimler {
   display: flex;
   gap: 0.5rem;
   margin-bottom: 2rem;
 }
 
-.olcu-btn {
+.olcuBtn {
   width: 40px;
   height: 40px;
   border: 1px solid #cccccc;
@@ -1567,8 +1571,8 @@ button {
   transition: all var(--kecid);
 }
 
-.olcu-btn.aktiv,
-.olcu-btn:hover {
+.olcuBtn.aktiv,
+.olcuBtn:hover {
   background-color: var(--esas);
   color: #ffffff;
   border-color: var(--esas);
@@ -1597,7 +1601,7 @@ button {
   visibility: visible;
 }
 
-.bolme-basliq {
+.bolmeBasliq {
   background-color: #0b0b0b;
   color: #ffffff;
   padding: 3.5rem 0 2.5rem 0;
@@ -1605,7 +1609,7 @@ button {
   text-align: center;
 }
 
-.bolme-yol {
+.bolmeYol {
   font-family: var(--serif);
   font-size: 0.8125rem;
   color: #888888;
@@ -1614,16 +1618,16 @@ button {
   letter-spacing: 0.05em;
 }
 
-.bolme-yol a {
+.bolmeYol a {
   color: #aaaaaa;
   transition: color var(--kecid);
 }
 
-.bolme-yol a:hover {
+.bolmeYol a:hover {
   color: #ffffff;
 }
 
-.bolme-ad {
+.bolmeAd {
   font-family: var(--serif);
   font-size: clamp(2rem, 3.5vw, 2.75rem);
   font-weight: 700;
@@ -1632,7 +1636,7 @@ button {
   margin-bottom: 0.75rem;
 }
 
-.bolme-izah {
+.bolmeIzah {
   font-family: var(--serif);
   font-size: 1rem;
   color: #bbbbbb;
@@ -1641,7 +1645,7 @@ button {
   line-height: 1.5;
 }
 
-.bolme-panel {
+.bolmePanel {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1652,18 +1656,18 @@ button {
   font-size: 0.9375rem;
 }
 
-.bolme-say {
+.bolmeSay {
   color: #666666;
   font-weight: 700;
 }
 
-.bolme-sirala {
+.bolmeSirala {
   display: flex;
   align-items: center;
   gap: 0.5rem;
 }
 
-.sirala-secim {
+.siralaSecim {
   font-family: var(--serif);
   font-size: 0.875rem;
   padding: 0.4rem 0.75rem;
@@ -1686,28 +1690,28 @@ button {
   transform: translateX(0) !important;
 }
 
-#mobilMenyu .qutu-basliq {
+#mobilMenyu .qutuBasliq {
   padding: 0.5rem 0.65rem 0;
   justify-content: flex-end;
   min-height: 36px;
 }
 
-#mobilMenyu .qutu-ad {
+#mobilMenyu .qutuAd {
   display: none;
 }
 
-#mobilMenyu .qutu-bagla {
+#mobilMenyu .qutuBagla {
   color: #ffffff;
   font-size: 1.5rem;
   line-height: 1;
   padding: 0.25rem 0.35rem;
 }
 
-#mobilMenyu .qutu-beden {
+#mobilMenyu .qutuBeden {
   padding: 0.75rem 1rem 1.5rem;
 }
 
-#mobilMenyu .mobil-siyahi {
+#mobilMenyu .mobilSiyahi {
   list-style: none;
   margin: 0;
   padding: 0;
@@ -1716,7 +1720,7 @@ button {
   gap: 1.35rem !important;
 }
 
-#mobilMenyu .mobil-kecid {
+#mobilMenyu .mobilKecid {
   font-family: var(--sans);
   font-size: 1.2rem;
   font-weight: 700;
@@ -1728,20 +1732,52 @@ button {
   transition: opacity var(--kecid);
 }
 
-#mobilMenyu .mobil-kecid:hover {
+#mobilMenyu .mobilKecid:hover {
   opacity: 0.75;
 }
 
+@media (max-width: 1199px) and (min-width: 992px) {
+  .basliqSol {
+    gap: 1rem;
+  }
+
+  .loqo {
+    height: 36px;
+  }
+
+  .esasNav {
+    gap: 0.75rem;
+  }
+
+  .navKecid {
+    font-size: 13.5px;
+  }
+
+  .basliqSag {
+    gap: 1rem;
+  }
+}
+
 @media (max-width: 1024px) {
-  .kat-qefes {
+  .heroBasliq,
+  .heroAltbasliq {
+    white-space: normal;
+  }
+
+  .heroBtnler {
+    flex-wrap: wrap;
+    gap: 1rem 1.75rem;
+  }
+
+  .katQefes {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .kataloq-qefes {
+  .kataloqQefes {
     grid-template-columns: repeat(3, 1fr);
   }
 
-  .secme-qefes {
+  .secmeQefes {
     grid-template-columns: repeat(2, 1fr);
   }
 }
@@ -1751,7 +1787,7 @@ button {
     --basliq-h: 56px;
   }
 
-  .basliq-qutu {
+  .basliqQutu {
     display: grid;
     grid-template-columns: 1fr auto 1fr;
     align-items: center;
@@ -1759,7 +1795,7 @@ button {
     padding: 0 16px 0 8px;
   }
 
-  .menyu-dugme {
+  .menyuDugme {
     display: flex;
     justify-self: start;
     width: 40px;
@@ -1767,16 +1803,16 @@ button {
     gap: 5px;
   }
 
-  .menyu-dugme span {
+  .menyuDugme span {
     width: 18px;
     height: 1.5px;
   }
 
-  .esas-nav {
+  .esasNav {
     display: none;
   }
 
-  .basliq-sol {
+  .basliqSol {
     justify-self: center;
     gap: 0;
     max-width: 220px;
@@ -1788,26 +1824,36 @@ button {
     max-height: 40px;
   }
 
-  .basliq-sag {
+  .basliqSag {
     justify-self: end;
     margin-left: 0;
     gap: 0;
   }
 
-  .basliq-sag .ikon-btn {
+  .basliqSag .ikonBtn {
     width: 40px;
     height: 40px;
   }
 
-  .basliq-sag .ikon-btn svg {
+  .basliqSag .ikonBtn svg {
     height: 22px;
     max-height: 22px;
+  }
+
+  .ayaqSutunlar {
+    flex-wrap: wrap;
+    gap: 28px;
+  }
+
+  .bolmePanel {
+    flex-wrap: wrap;
+    gap: 0.75rem 1rem;
   }
 }
 
 @media (max-width: 768px) {
-  .basliq-sag .val-qutu,
-  .basliq-sag .fav-ac {
+  .basliqSag .valQutu,
+  .basliqSag .favAc {
     display: none;
   }
 
@@ -1818,21 +1864,21 @@ button {
     align-items: flex-end;
   }
 
-  .hero-mezmun {
+  .heroMezmun {
     bottom: 36px;
     width: 100%;
     max-width: 100%;
     padding: 0 24px;
   }
 
-  .hero-basliq {
+  .heroBasliq {
     white-space: normal;
     font-size: 1.75rem;
     line-height: 1.25;
     margin-bottom: 6px;
   }
 
-  .hero-altbasliq {
+  .heroAltbasliq {
     white-space: normal;
     font-size: 0.875rem;
     font-weight: 700;
@@ -1841,12 +1887,12 @@ button {
     margin: 0 auto 24px auto;
   }
 
-  .hero-btnler {
+  .heroBtnler {
     flex-direction: column;
     gap: 8px;
   }
 
-  .hero-btn {
+  .heroBtn {
     width: 218px;
     height: 32px;
     font-size: 0.875rem;
@@ -1862,37 +1908,37 @@ button {
     line-height: 1.5;
   }
 
-  .elan-ic {
+  .elanIc {
     align-items: center;
     gap: 0.5rem;
     text-align: left;
   }
 
-  .elan-ikon svg {
+  .elanIkon svg {
     width: 18px;
     height: 18px;
   }
 
-  .kat-qefes {
+  .katQefes {
     grid-template-columns: repeat(2, 1fr);
     gap: 8px;
   }
 
-  .kat-ust {
+  .katUst {
     padding-bottom: 8%;
   }
 
-  .kat-btn {
+  .katBtn {
     font-size: 0.875rem;
     padding: 6px 13px;
     height: 33px;
   }
 
-  .kat-bolme .bolme-btn-qutu {
+  .katBolme .bolmeBtnQutu {
     padding: 48px 16px;
   }
 
-  .kat-bolme .esas-btn {
+  .katBolme .esasBtn {
     width: 300px;
     max-width: 100%;
     height: 48px;
@@ -1900,35 +1946,35 @@ button {
     padding: 12px 18px;
   }
 
-  .vitrin-bolme {
+  .vitrinBolme {
     padding: 0 16px 48px 16px;
   }
 
-  .slayder-bolme {
+  .slayderBolme {
     padding: 0;
   }
 
-  .slayder-qutu {
+  .slayderQutu {
     padding: 0 8px;
   }
 
-  .sl-ad {
+  .slAd {
     font-size: 0.8125rem;
     line-height: 1.3;
     min-height: 2.6em;
   }
 
-  .sl-qiymet {
+  .slQiymet {
     font-size: 0.8125rem;
     font-weight: 400;
     color: #333333;
   }
 
-  .slayder-bolme .bolme-btn-qutu {
+  .slayderBolme .bolmeBtnQutu {
     padding: 24px 16px 48px 16px;
   }
 
-  .satilan-btn {
+  .satilanBtn {
     width: 300px;
     max-width: 100%;
     height: 48px;
@@ -1937,75 +1983,75 @@ button {
     padding: 0 18px;
   }
 
-  .lb-bolme {
+  .lbBolme {
     margin-bottom: 48px;
   }
 
-  .lb-qefes {
+  .lbQefes {
     grid-template-columns: repeat(2, 1fr);
     gap: 0;
   }
 
-  .hekaye-bolme {
+  .hekayeBolme {
     background-color: #ffffff;
     padding: 0 16px 48px 16px;
   }
 
-  .hekaye-bolme > .qutu {
+  .hekayeBolme > .qutu {
     background-color: #253646;
     padding: 24px 16px;
     max-width: 100%;
   }
 
-  .hekaye-basliq {
+  .hekayeBasliq {
     font-size: 1.5rem;
     line-height: 1.33;
     margin-bottom: 24px;
   }
 
-  .hekaye-metn {
+  .hekayeMetn {
     font-size: 1rem;
     line-height: 1.5;
     margin-bottom: 24px;
   }
 
-  .tam-banner {
+  .tamBanner {
     height: clamp(480px, 151.5vw, 620px);
     margin-bottom: 48px;
   }
 
-  .tam-banner img {
+  .tamBanner img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: center;
   }
 
-  .secme-bolme {
+  .secmeBolme {
     padding: 0 16px 48px 16px;
   }
 
-  .secme-basliq {
+  .secmeBasliq {
     font-size: 1.75rem;
     line-height: 1.25;
     margin-bottom: 16px;
   }
 
-  .secme-qefes {
+  .secmeQefes {
     grid-template-columns: repeat(2, 1fr);
     gap: 16px 8px;
   }
 
-  .secme-ad {
+  .secmeAd {
     font-size: 0.75rem;
     line-height: 1.3;
   }
 
-  .secme-bolme .bolme-btn-qutu {
+  .secmeBolme .bolmeBtnQutu {
     padding: 24px 0 0 0;
   }
 
-  .secme-btn {
+  .secmeBtn {
     width: 300px;
     max-width: 100%;
     height: 34px;
@@ -2013,32 +2059,32 @@ button {
     font-size: 0.875rem;
   }
 
-  .guven-bolme {
+  .guvenBolme {
     padding: 24px 0 32px 0;
   }
 
-  .guven-basliq {
+  .guvenBasliq {
     font-size: 1.5rem;
     line-height: 1.33;
     margin-bottom: 28px;
   }
 
-  .guven-qefes {
+  .guvenQefes {
     grid-template-columns: repeat(2, 1fr);
     column-gap: 12px;
     row-gap: 28px;
   }
 
-  .guven-ikon {
+  .guvenIkon {
     height: 32px;
     margin-bottom: 12px;
   }
 
-  .guven-ikon svg {
+  .guvenIkon svg {
     height: 30px;
   }
 
-  .guven-metn {
+  .guvenMetn {
     font-size: 0.75rem;
     white-space: normal;
     line-height: 1.3;
@@ -2048,39 +2094,39 @@ button {
     padding: 32px 0;
   }
 
-  .ayaq-sutunlar {
+  .ayaqSutunlar {
     display: flex;
     flex-direction: column;
     gap: 28px;
   }
 
-  .ayaq-sutun,
-  .ayaq-odeme {
+  .ayaqSutun,
+  .ayaqOdeme {
     width: 100%;
     max-width: 100%;
   }
 
-  .ayaq-basliq {
+  .ayaqBasliq {
     font-size: 1rem;
     margin-bottom: 14px;
   }
 
-  .ayaq-siyahi a {
+  .ayaqSiyahi a {
     font-size: 0.9375rem;
   }
 
-  .ayaq-siyahi br,
-  .ayaq-izah br,
-  .ayaq-qoruma br {
+  .ayaqSiyahi br,
+  .ayaqIzah br,
+  .ayaqQoruma br {
     display: none;
   }
 
-  .val-simvollar {
+  .valSimvollar {
     gap: 16px;
     flex-wrap: wrap;
   }
 
-  .alt-ayaq {
+  .altAyaq {
     background-color: #474948;
     min-height: 50px;
     padding: 12px 15px;
@@ -2089,92 +2135,92 @@ button {
     justify-content: center;
   }
 
-  .alt-kecidler {
+  .altKecidler {
     flex-wrap: wrap;
     gap: 10px 24px;
   }
 
-  .alt-kecidler a {
+  .altKecidler a {
     font-size: 0.875rem;
   }
 
-  .bolme-basliq {
+  .bolmeBasliq {
     padding: 2rem 0 1.75rem;
   }
 
-  .bolme-ad {
+  .bolmeAd {
     font-size: 1.75rem;
   }
 
-  .bolme-izah {
+  .bolmeIzah {
     font-size: 0.9rem;
   }
 
-  .kataloq-bolme {
+  .kataloqBolme {
     padding: 1.25rem 0 3rem;
   }
 
-  .bolme-panel {
+  .bolmePanel {
     flex-wrap: wrap;
     gap: 0.75rem;
     padding: 1rem 0;
     margin-bottom: 1.5rem;
   }
 
-  .kataloq-qefes {
+  .kataloqQefes {
     grid-template-columns: repeat(2, 1fr);
     gap: 1.5rem 0.75rem;
   }
 
-  .m-ad,
-  .m-qiymet {
+  .mAd,
+  .mQiymet {
     font-size: 0.8125rem;
   }
 
-  .axtar-bolme {
+  .axtarBolme {
     padding: 1.5rem 0 3.5rem;
   }
 
-  .axtar-basliq {
+  .axtarBasliq {
     font-size: 1.75rem;
     margin-bottom: 1.25rem;
   }
 
-  .axtar-form {
+  .axtarForm {
     margin-bottom: 1.75rem;
   }
 
-  .urek-btn {
+  .urekBtn {
     width: 28px;
     height: 28px;
     top: 6px;
     right: 6px;
   }
 
-  .urek-btn svg {
+  .urekBtn svg {
     width: 14px;
     height: 14px;
   }
 
-  .modal-qutu {
+  .modalQutu {
     grid-template-columns: 1fr;
   }
 }
 
 @media (max-width: 480px) {
-  .yan-qutu {
+  .yanQutu {
     max-width: 100%;
   }
 
-  .qutu-beden {
+  .qutuBeden {
     padding: 1rem 1.125rem;
   }
 
-  .qutu-ayaq {
+  .qutuAyaq {
     padding: 1rem 1.125rem 1.15rem;
   }
 
-  .canta-sekil {
+  .cantaSekil {
     width: 70px;
     height: 82px;
   }
@@ -2187,13 +2233,13 @@ button {
   }
 }
 
-.axtar-bolme {
+.axtarBolme {
   padding: 3rem 0 5.5rem 0;
   min-height: 65vh;
   background-color: #ffffff;
 }
 
-.axtar-basliq {
+.axtarBasliq {
   font-family: var(--serif);
   font-size: clamp(2rem, 3.5vw, 2.5rem);
   font-weight: 700;
@@ -2202,16 +2248,16 @@ button {
   letter-spacing: -0.01em;
 }
 
-.axtar-form {
+.axtarForm {
   max-width: 100%;
   margin-bottom: 3rem;
 }
 
-.axtar-sahe {
+.axtarSahe {
   width: 100%;
 }
 
-.axtar-etiket {
+.axtarEtiket {
   display: block;
   font-family: var(--serif);
   font-size: 0.75rem;
@@ -2219,7 +2265,7 @@ button {
   margin-bottom: 6px;
 }
 
-.axtar-qutu {
+.axtarQutu {
   display: flex;
   align-items: center;
   border: 1px solid #e0e0e0;
@@ -2228,11 +2274,11 @@ button {
   transition: border-color var(--kecid);
 }
 
-.axtar-qutu:focus-within {
+.axtarQutu:focus-within {
   border-color: #111111;
 }
 
-.axtar-ikon {
+.axtarIkon {
   color: #888888;
   display: flex;
   align-items: center;
@@ -2240,12 +2286,12 @@ button {
   flex-shrink: 0;
 }
 
-.axtar-ikon svg {
+.axtarIkon svg {
   width: 16px;
   height: 16px;
 }
 
-.axtar-giris {
+.axtarGiris {
   flex: 1;
   border: none;
   outline: none;
@@ -2255,7 +2301,7 @@ button {
   color: #111111;
 }
 
-.axtar-gonder {
+.axtarGonder {
   background: none;
   border: none;
   padding: 0;
@@ -2269,43 +2315,43 @@ button {
   transition: color var(--kecid), transform var(--kecid);
 }
 
-.axtar-gonder:hover {
+.axtarGonder:hover {
   color: #111111;
 }
 
-.axtar-gonder svg {
+.axtarGonder svg {
   width: 20px;
   height: 20px;
 }
 
-.axtar-qefes {
+.axtarQefes {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 2.5rem 1.75rem;
 }
 
 @media (max-width: 1024px) {
-  .axtar-qefes {
+  .axtarQefes {
     grid-template-columns: repeat(3, 1fr);
     gap: 2rem 1.25rem;
   }
 }
 
 @media (max-width: 768px) {
-  .axtar-qefes {
+  .axtarQefes {
     grid-template-columns: repeat(2, 1fr);
     gap: 1.5rem 1rem;
   }
 }
 
-.axtar-kart {
+.axtarKart {
   text-decoration: none;
   color: inherit;
   display: flex;
   flex-direction: column;
 }
 
-.axtar-sekil-qutu {
+.axtarSekilQutu {
   position: relative;
   aspect-ratio: 1 / 1;
   overflow: hidden;
@@ -2313,7 +2359,7 @@ button {
   margin-bottom: 0.85rem;
 }
 
-.axtar-sekil {
+.axtarSekil {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -2322,17 +2368,17 @@ button {
   transition: transform 0.4s ease;
 }
 
-.axtar-kart:hover .axtar-sekil {
+.axtarKart:hover .axtarSekil {
   transform: scale(1.03);
 }
 
-.axtar-melumat {
+.axtarMelumat {
   display: flex;
   flex-direction: column;
   gap: 4px;
 }
 
-.axtar-ad {
+.axtarAd {
   font-family: var(--serif);
   font-size: 0.875rem;
   font-weight: 700;
@@ -2341,14 +2387,14 @@ button {
   margin: 0;
 }
 
-.axtar-qiymet {
+.axtarQiymet {
   font-family: var(--serif);
   font-size: 0.8125rem;
   font-weight: 400;
   color: #555555;
 }
 
-.axtar-bos {
+.axtarBos {
   grid-column: 1 / -1;
   padding: 3rem 0;
   text-align: center;
@@ -2357,7 +2403,7 @@ button {
   font-size: 1rem;
 }
 
-.fav-sayac {
+.favSayac {
   position: absolute;
   top: -5px;
   right: -7px;
@@ -2375,7 +2421,7 @@ button {
   pointer-events: none;
 }
 
-.urek-btn {
+.urekBtn {
   position: absolute;
   top: 8px;
   right: 8px;
@@ -2394,29 +2440,29 @@ button {
   transition: transform 0.15s ease, background-color 0.15s ease, color 0.15s ease;
 }
 
-.urek-btn svg {
+.urekBtn svg {
   width: 16px;
   height: 16px;
 }
 
-.urek-btn:hover {
+.urekBtn:hover {
   transform: scale(1.08);
   background-color: #ffffff;
 }
 
-.urek-btn.aktiv {
+.urekBtn.aktiv {
   color: #d32f2f;
   background-color: #ffffff;
 }
 
-.fav-emeller {
+.favEmeller {
   display: flex;
   align-items: center;
   gap: 10px;
   margin-top: 6px;
 }
 
-.fav-at-btn {
+.favAtBtn {
   background-color: #ffffff;
   color: #000000;
   border: none;
@@ -2427,11 +2473,11 @@ button {
   cursor: pointer;
 }
 
-.fav-at-btn:hover {
+.favAtBtn:hover {
   opacity: 0.85;
 }
 
-.fav-sil-btn {
+.favSilBtn {
   background: none;
   border: none;
   color: #888888;
@@ -2442,17 +2488,17 @@ button {
   margin-left: auto;
 }
 
-.qutu-ayaq {
+.qutuAyaq {
   padding: 1.25rem 1.5rem 1.35rem;
   border-top: 1px solid #e5e7eb;
   background-color: #f3f4f6;
 }
 
-.kupon-bolme {
+.kuponBolme {
   margin-bottom: 1rem;
 }
 
-.kupon-ac {
+.kuponAc {
   width: 100%;
   display: flex;
   align-items: center;
@@ -2467,24 +2513,24 @@ button {
   cursor: pointer;
 }
 
-.kupon-ox {
+.kuponOx {
   transition: transform 0.2s ease;
 }
 
-.kupon-ac[aria-expanded="false"] .kupon-ox {
+.kuponAc[aria-expanded="false"] .kuponOx {
   transform: rotate(180deg);
 }
 
-.kupon-qutu.bagli {
+.kuponQutu.bagli {
   display: none;
 }
 
-.kupon-setir {
+.kuponSetir {
   display: flex;
   gap: 8px;
 }
 
-.kupon-giris {
+.kuponGiris {
   flex: 1;
   min-width: 0;
   height: 44px;
@@ -2497,11 +2543,11 @@ button {
   outline: none;
 }
 
-.kupon-giris:focus {
+.kuponGiris:focus {
   border-color: #111111;
 }
 
-.kupon-btn {
+.kuponBtn {
   height: 44px;
   padding: 0 18px;
   background-color: #ffffff;
@@ -2514,19 +2560,19 @@ button {
   transition: background-color 0.15s ease, color 0.15s ease;
 }
 
-.kupon-btn:hover {
+.kuponBtn:hover {
   background-color: #111111;
   color: #ffffff;
 }
 
-.kupon-mesaj {
+.kuponMesaj {
   font-family: var(--serif);
   font-size: 0.75rem;
   margin-top: 6px;
   color: #166534;
 }
 
-.sebet-cem-setir {
+.sebetCemSetir {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -2538,7 +2584,7 @@ button {
   padding-top: 0.25rem;
 }
 
-.odenis-btn {
+.odenisBtn {
   width: 100%;
   padding: 0.9rem 1rem;
   background-color: #1d293b;
@@ -2554,11 +2600,11 @@ button {
   transition: background-color 0.2s ease;
 }
 
-.odenis-btn:hover {
+.odenisBtn:hover {
   background-color: #0f172a;
 }
 
-.sebet-guven {
+.sebetGuven {
   display: flex;
   align-items: center;
   justify-content: space-around;
@@ -2566,7 +2612,7 @@ button {
   padding-top: 0.25rem;
 }
 
-.sebet-guven-el {
+.sebetGuvenEl {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -2575,7 +2621,7 @@ button {
   color: #222222;
 }
 
-.canta-setir {
+.cantaSetir {
   display: flex;
   gap: 14px;
   padding: 14px 0;
@@ -2583,7 +2629,7 @@ button {
   align-items: flex-start;
 }
 
-.canta-sekil {
+.cantaSekil {
   width: 82px;
   height: 94px;
   object-fit: cover;
@@ -2591,12 +2637,12 @@ button {
   flex-shrink: 0;
 }
 
-.canta-melumat {
+.cantaMelumat {
   flex: 1;
   min-width: 0;
 }
 
-.canta-ad {
+.cantaAd {
   font-family: var(--serif);
   font-size: 0.9375rem;
   font-weight: 700;
@@ -2605,14 +2651,14 @@ button {
   margin: 0 0 4px 0;
 }
 
-.canta-detal {
+.cantaDetal {
   font-family: var(--serif);
   font-size: 0.8125rem;
   color: #333333;
   margin-bottom: 8px;
 }
 
-.canta-qiymet {
+.cantaQiymet {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -2621,7 +2667,7 @@ button {
   color: #111111;
 }
 
-.canta-idare {
+.cantaIdare {
   display: flex;
   flex-direction: column;
   align-items: flex-end;
@@ -2629,12 +2675,12 @@ button {
   flex-shrink: 0;
 }
 
-.canta-say-qutu {
+.cantaSayQutu {
   position: relative;
   width: 72px;
 }
 
-.canta-say-etiket {
+.cantaSayEtiket {
   position: absolute;
   top: -7px;
   left: 8px;
@@ -2648,7 +2694,7 @@ button {
   z-index: 1;
 }
 
-.canta-say-secim {
+.cantaSaySecim {
   width: 100%;
   height: 44px;
   padding: 0 24px 0 10px;
@@ -2665,7 +2711,7 @@ button {
   background-position: right 8px center;
 }
 
-.canta-sil {
+.cantaSil {
   display: inline-flex;
   align-items: center;
   gap: 5px;
@@ -2678,18 +2724,18 @@ button {
   cursor: pointer;
 }
 
-.canta-sil:hover {
+.cantaSil:hover {
   opacity: 0.65;
 }
 
-.bolme-idare {
+.bolmeIdare {
   display: flex;
   align-items: center;
   gap: 0.75rem;
   flex-wrap: wrap;
 }
 
-.filtr-dugme {
+.filtrDugme {
   font-family: var(--serif);
   font-size: 0.875rem;
   padding: 0.4rem 0.9rem;
@@ -2700,14 +2746,14 @@ button {
   transition: background-color 0.2s, color 0.2s, border-color 0.2s;
 }
 
-.filtr-dugme.aktiv,
-.filtr-dugme:hover {
+.filtrDugme.aktiv,
+.filtrDugme:hover {
   border-color: #000000;
   background-color: #000000;
   color: #ffffff;
 }
 
-.filtr-panel {
+.filtrPanel {
   display: none;
   flex-wrap: wrap;
   align-items: center;
@@ -2720,17 +2766,17 @@ button {
   font-size: 0.875rem;
 }
 
-.filtr-panel.aciq {
+.filtrPanel.aciq {
   display: flex;
 }
 
-.filtr-qrup {
+.filtrQrup {
   display: flex;
   align-items: center;
   gap: 0.45rem;
 }
 
-.filtr-secim {
+.filtrSecim {
   font-family: var(--serif);
   font-size: 0.875rem;
   padding: 0.35rem 0.65rem;
@@ -2740,7 +2786,7 @@ button {
   cursor: pointer;
 }
 
-.filtr-sifirla {
+.filtrSifirla {
   font-family: var(--serif);
   font-size: 0.8125rem;
   padding: 0.38rem 0.85rem;
@@ -2750,12 +2796,12 @@ button {
   cursor: pointer;
 }
 
-.filtr-sifirla:hover {
+.filtrSifirla:hover {
   background-color: #000000;
   color: #ffffff;
 }
 
-.filtr-bos {
+.filtrBos {
   grid-column: 1 / -1;
   text-align: center;
   padding: 3rem 1rem;
@@ -2763,21 +2809,21 @@ button {
   font-family: var(--serif);
 }
 
-.filtr-bos p {
+.filtrBos p {
   margin-bottom: 1rem;
 }
 
-.detal-reng-qutu {
+.detalRengQutu {
   margin-bottom: 1.5rem;
 }
 
-.reng-secimler {
+.rengSecimler {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
 }
 
-.reng-btn {
+.rengBtn {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -2790,12 +2836,12 @@ button {
   cursor: pointer;
 }
 
-.reng-btn.aktiv {
+.rengBtn.aktiv {
   border-color: #000000;
   box-shadow: inset 0 0 0 1px #000000;
 }
 
-.reng-daire {
+.rengDaire {
   width: 14px;
   height: 14px;
   border-radius: 50%;
@@ -2803,13 +2849,13 @@ button {
   flex-shrink: 0;
 }
 
-.axtar-son-qutu {
+.axtarSonQutu {
   margin-bottom: 12px;
   padding-bottom: 12px;
   border-bottom: 1px solid #333333;
 }
 
-.axtar-son-basliq {
+.axtarSonBasliq {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -2818,27 +2864,27 @@ button {
   margin-bottom: 8px;
 }
 
-.axtar-son-cikler {
+.axtarSonCikler {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
   align-items: center;
 }
 
-.axtar-son-aciq {
+.axtarSonAciq {
   justify-content: center;
   margin-top: 0.5rem;
 }
 
-.axtar-son-etiket {
+.axtarSonEtiket {
   font-family: var(--serif);
   font-size: 0.875rem;
   color: #666666;
   margin-right: 4px;
 }
 
-.axtar-son-cik,
-.axtar-son-sil {
+.axtarSonCik,
+.axtarSonSil {
   font-family: var(--serif);
   font-size: 0.8rem;
   padding: 4px 10px;
@@ -2848,32 +2894,32 @@ button {
   cursor: pointer;
 }
 
-.axtar-son-aciq .axtar-son-cik,
-.axtar-son-aciq .axtar-son-sil {
+.axtarSonAciq .axtarSonCik,
+.axtarSonAciq .axtarSonSil {
   color: #111111;
   border-color: #cccccc;
 }
 
 @media (max-width: 768px) {
-  .bolme-idare {
+  .bolmeIdare {
     width: 100%;
     justify-content: space-between;
   }
 
-  .filtr-panel {
+  .filtrPanel {
     margin-top: -0.75rem;
     margin-bottom: 1.25rem;
     gap: 0.65rem 0.75rem;
   }
 
-  .filtr-qrup {
+  .filtrQrup {
     width: calc(50% - 0.375rem);
     flex-direction: column;
     align-items: flex-start;
     gap: 0.25rem;
   }
 
-  .filtr-secim {
+  .filtrSecim {
     width: 100%;
     max-width: 100%;
   }

@@ -145,13 +145,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const sebetQutu = document.getElementById('sebetQutu');
   const arxaFon = document.getElementById('qutuFon');
-  const sebetAcDugmeler = document.querySelectorAll('.sebet-ac');
+  const sebetAcDugmeler = document.querySelectorAll('.sebetAc');
   const sebetBaglaDugme = document.getElementById('sebetBagla');
   const sebetSiyahi = document.getElementById('sebetSiyahi');
   const sebetCem = document.getElementById('sebetCem');
 
   const favoriQutu = document.getElementById('favQutu');
-  const favoriAcDugmeler = document.querySelectorAll('.fav-ac');
+  const favoriAcDugmeler = document.querySelectorAll('.favAc');
   const favoriBaglaDugme = document.getElementById('favBagla');
   const favoriSiyahi = document.getElementById('favSiyahi');
   const favoriSayac = document.getElementById('favSay');
@@ -165,13 +165,13 @@ document.addEventListener('DOMContentLoaded', () => {
   const baxisBasliq = document.getElementById('baxisBasliq');
   const baxisQiymet = document.getElementById('baxisQiymet');
   const baxisSebeteAt = document.getElementById('baxisAt');
-  const baxisOlculer = document.querySelectorAll('#baxisModal .olcu-btn');
+  const baxisOlculer = document.querySelectorAll('#baxisModal .olcuBtn');
 
   const valyutaDugme = document.getElementById('valAc');
   const valyutaMenyu = document.getElementById('valMenyu');
-  const valyutaVariantlar = document.querySelectorAll('.val-secim');
+  const valyutaVariantlar = document.querySelectorAll('.valSecim');
   const headerValyutaSimvol = document.getElementById('valSimvol');
-  const footerValyutalar = document.querySelectorAll('.val-nisan');
+  const footerValyutalar = document.querySelectorAll('.valNisan');
 
   const axtarisDugme = document.getElementById('axtarAc');
   const axtarisModal = document.getElementById('axtarModal');
@@ -227,7 +227,7 @@ document.addEventListener('DOMContentLoaded', () => {
       variant.classList.toggle('aktiv', variant.getAttribute('data-valyuta') === cariValyuta);
     });
 
-    document.querySelectorAll('.val-nisan').forEach(span => {
+    document.querySelectorAll('.valNisan').forEach(span => {
       const kod = span.getAttribute('data-valyuta') || 'GBP';
       span.classList.toggle('aktiv', kod === cariValyuta);
     });
@@ -262,11 +262,11 @@ document.addEventListener('DOMContentLoaded', () => {
   function sebetiYenile() {
     if (!sebetSiyahi) return;
 
-    const sebetAyaq = document.querySelector('.qutu-ayaq');
+    const sebetAyaq = document.querySelector('.qutuAyaq');
     const v = mezenne[cariValyuta] || mezenne.GBP;
 
     if (sebet.length === 0) {
-      sebetSiyahi.innerHTML = '<div class="qutu-bos"><p>Your bag is empty.</p></div>';
+      sebetSiyahi.innerHTML = '<div class="qutuBos"><p>Your bag is empty.</p></div>';
       if (sebetCem) sebetCem.textContent = bagQiymetFormat(0, v.simvol);
       if (sebetAyaq) sebetAyaq.style.display = 'none';
       return;
@@ -295,28 +295,28 @@ document.addEventListener('DOMContentLoaded', () => {
       const reng = mal.color || 'Black';
 
       html += `
-        <div class="canta-setir">
+        <div class="cantaSetir">
           <a href="/product/?id=${mal.id}" style="flex-shrink:0;">
-            <img src="${mal.image}" alt="${mal.title}" class="canta-sekil">
+            <img src="${mal.image}" alt="${mal.title}" class="cantaSekil">
           </a>
-          <div class="canta-melumat">
+          <div class="cantaMelumat">
             <a href="/product/?id=${mal.id}" style="text-decoration:none; color:inherit;">
-              <h4 class="canta-ad">${mal.title}</h4>
+              <h4 class="cantaAd">${mal.title}</h4>
             </a>
-            <div class="canta-detal">${reng} (size ${mal.size || 'M'})</div>
-            <div class="canta-qiymet reqem-eyni" data-qiymet="${mal.basePrice}" data-mehsul="${mal.id}">
+            <div class="cantaDetal">${reng} (size ${mal.size || 'M'})</div>
+            <div class="cantaQiymet reqemEyni" data-qiymet="${mal.basePrice}" data-mehsul="${mal.id}">
               ${etiketSvg}
               <span>${bagQiymetFormat(tekQiymet, v.simvol)}</span>
             </div>
           </div>
-          <div class="canta-idare">
-            <div class="canta-say-qutu">
-              <span class="canta-say-etiket">Quantity</span>
-              <select class="canta-say-secim" data-sira="${sira}" aria-label="Quantity">
+          <div class="cantaIdare">
+            <div class="cantaSayQutu">
+              <span class="cantaSayEtiket">Quantity</span>
+              <select class="cantaSaySecim" data-sira="${sira}" aria-label="Quantity">
                 ${secimler}
               </select>
             </div>
-            <button type="button" class="canta-sil" data-emel="sil" data-sira="${sira}">
+            <button type="button" class="cantaSil" data-emel="sil" data-sira="${sira}">
               ${zibilSvg}
               <span>Remove</span>
             </button>
@@ -387,7 +387,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (sebetBaglaDugme) sebetBaglaDugme.addEventListener('click', sebetiBagla);
   function favoriDugmeHtml(pId) {
     const aktiv = favoriler.includes(pId);
-    return `<button type="button" class="urek-btn ${aktiv ? 'aktiv' : ''}" data-fav="${pId}" aria-label="Toggle favorite">${aktiv ? urekDoluSvg : urekBosSvg}</button>`;
+    return `<button type="button" class="urekBtn ${aktiv ? 'aktiv' : ''}" data-fav="${pId}" aria-label="Toggle favorite">${aktiv ? urekDoluSvg : urekBosSvg}</button>`;
   }
 
   function favorileriYaddaSaxla() {
@@ -396,7 +396,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function favoriDugmeleriYenile() {
-    document.querySelectorAll('.urek-btn').forEach(btn => {
+    document.querySelectorAll('.urekBtn').forEach(btn => {
       const id = btn.getAttribute('data-fav');
       const aktiv = favoriler.includes(id);
       btn.classList.toggle('aktiv', aktiv);
@@ -420,7 +420,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!favoriSiyahi) return;
 
     if (favoriler.length === 0) {
-      favoriSiyahi.innerHTML = '<div class="qutu-bos"><p>Your favorites list is empty.</p></div>';
+      favoriSiyahi.innerHTML = '<div class="qutuBos"><p>Your favorites list is empty.</p></div>';
       return;
     }
 
@@ -431,25 +431,25 @@ document.addEventListener('DOMContentLoaded', () => {
       const qiymet = qiymetFormat(p.price, p.id);
       const sekil = p.featuredImage || p.image;
       html += `
-        <div class="fav-setir" style="display:flex; gap:14px; padding:14px 0; border-bottom:1px solid #222; align-items:center;">
+        <div class="favSetir" style="display:flex; gap:14px; padding:14px 0; border-bottom:1px solid #222; align-items:center;">
           <a href="/product/?id=${p.id}" style="flex-shrink:0;">
-            <img src="${sekil}" alt="${p.name}" class="fav-sekil" style="width:68px; height:80px; object-fit:cover;">
+            <img src="${sekil}" alt="${p.name}" class="favSekil" style="width:68px; height:80px; object-fit:cover;">
           </a>
-          <div class="fav-melumat" style="flex:1;">
+          <div class="favMelumat" style="flex:1;">
             <a href="/product/?id=${p.id}" style="color:inherit; text-decoration:none;">
-              <h4 class="fav-ad" style="font-family:var(--serif); font-size:0.95rem; margin-bottom:4px;">${p.name}</h4>
+              <h4 class="favAd" style="font-family:var(--serif); font-size:0.95rem; margin-bottom:4px;">${p.name}</h4>
             </a>
-            <div class="fav-qiymet reqem-eyni" style="font-weight:700; margin-bottom:8px;">${qiymet}</div>
-            <div class="fav-emeller">
-              <button type="button" class="fav-at-btn" data-fav-at="${p.id}">Add to Bag</button>
-              <button type="button" class="fav-sil-btn" data-fav-sil="${p.id}">Remove</button>
+            <div class="favQiymet reqemEyni" style="font-weight:700; margin-bottom:8px;">${qiymet}</div>
+            <div class="favEmeller">
+              <button type="button" class="favAtBtn" data-fav-at="${p.id}">Add to Bag</button>
+              <button type="button" class="favSilBtn" data-fav-sil="${p.id}">Remove</button>
             </div>
           </div>
         </div>
       `;
     });
 
-    favoriSiyahi.innerHTML = html || '<div class="qutu-bos"><p>Your favorites list is empty.</p></div>';
+    favoriSiyahi.innerHTML = html || '<div class="qutuBos"><p>Your favorites list is empty.</p></div>';
   }
 
   function favoriDeyis(pId) {
@@ -520,7 +520,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   document.addEventListener('click', (e) => {
-    const urekBtn = e.target.closest('.urek-btn');
+    const urekBtn = e.target.closest('.urekBtn');
     if (!urekBtn) return;
     e.preventDefault();
     e.stopPropagation();
@@ -550,7 +550,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     sebetSiyahi.addEventListener('change', (e) => {
-      const sel = e.target.closest('.canta-say-secim');
+      const sel = e.target.closest('.cantaSaySecim');
       if (!sel) return;
       const idx = parseInt(sel.getAttribute('data-sira'), 10);
       const yeniSay = parseInt(sel.value, 10);
@@ -691,14 +691,14 @@ document.addEventListener('DOMContentLoaded', () => {
       baxisQiymet.textContent = qiymetFormat(q, mal.id);
     }
 
-    const baxisOlcuQutu = baxisModal ? baxisModal.querySelector('.olcu-secimler') : null;
+    const baxisOlcuQutu = baxisModal ? baxisModal.querySelector('.olcuSecimler') : null;
     if (baxisOlcuQutu) {
       baxisOlcuQutu.innerHTML = olculer.map(sz =>
-        `<button type="button" class="olcu-btn ${sz === secilenOlcu ? 'aktiv' : ''}" data-olcu="${sz}">${sz}</button>`
+        `<button type="button" class="olcuBtn ${sz === secilenOlcu ? 'aktiv' : ''}" data-olcu="${sz}">${sz}</button>`
       ).join('');
-      baxisOlcuQutu.querySelectorAll('.olcu-btn').forEach(pill => {
+      baxisOlcuQutu.querySelectorAll('.olcuBtn').forEach(pill => {
         pill.addEventListener('click', () => {
-          baxisOlcuQutu.querySelectorAll('.olcu-btn').forEach(p => p.classList.remove('aktiv'));
+          baxisOlcuQutu.querySelectorAll('.olcuBtn').forEach(p => p.classList.remove('aktiv'));
           pill.classList.add('aktiv');
           secilenOlcu = pill.getAttribute('data-olcu') || secilenOlcu;
         });
@@ -758,13 +758,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const secilmisler = siyahi.slice(0, 8);
     qefes.innerHTML = secilmisler.map((p, i) => `
-      <a href="/product/?id=${p.id}" class="m-kart" data-mehsul="${p.id}">
-        <div class="m-sekil-qutu">
-          <img src="${p.featuredImage || p.image}" alt="${p.name}" class="m-sekil"${i < 4 ? ' fetchpriority="high"' : ''}>
+      <a href="/product/?id=${p.id}" class="mKart" data-mehsul="${p.id}">
+        <div class="mSekilQutu">
+          <img src="${p.featuredImage || p.image}" alt="${p.name}" class="mSekil"${i < 4 ? ' fetchpriority="high"' : ''}>
           ${favoriDugmeHtml(p.id)}
         </div>
-        <div class="m-melumat">
-          <h3 class="m-ad">${p.name}</h3>
+        <div class="mMelumat">
+          <h3 class="mAd">${p.name}</h3>
         </div>
       </a>
     `).join('');
@@ -795,18 +795,18 @@ document.addEventListener('DOMContentLoaded', () => {
       const sekil = c.image || tap.image;
       const qiym = c.price || tap.price;
       return `
-        <a href="/product/?id=${c.id}" class="sl-kart" data-mehsul="${c.id}">
-          <div class="sl-sekil-qutu">
-            <img src="${sekil}" alt="${basliq}" class="m-sekil" decoding="async"${i >= 8 ? ' loading="lazy"' : ''}>
+        <a href="/product/?id=${c.id}" class="slKart" data-mehsul="${c.id}">
+          <div class="slSekilQutu">
+            <img src="${sekil}" alt="${basliq}" class="mSekil" decoding="async"${i >= 8 ? ' loading="lazy"' : ''}>
             ${favoriDugmeHtml(c.id)}
           </div>
-          <div class="sl-melumat">
-            <h3 class="sl-ad">${basliq}</h3>
-            <div class="sl-qiymet reqem-eyni" data-qiymet="${qiym}" data-mehsul="${c.id}">${qiymetFormat(qiym, c.id)}</div>
+          <div class="slMelumat">
+            <h3 class="slAd">${basliq}</h3>
+            <div class="slQiymet reqemEyni" data-qiymet="${qiym}" data-mehsul="${c.id}">${qiymetFormat(qiym, c.id)}</div>
           </div>
         </a>
       `;
-    }).join('') + '<div class="sl-bosluq" aria-hidden="true"></div>';
+    }).join('') + '<div class="slBosluq" aria-hidden="true"></div>';
 
     slayderQulaqAs(zolaq);
   }
@@ -1031,34 +1031,34 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function kataloqQefesiQur(siyahi, hedefQefes) {
-    const qefes = hedefQefes || document.getElementById('mehsulQefes') || document.querySelector('.kataloq-qefes');
+    const qefes = hedefQefes || document.getElementById('mehsulQefes') || document.querySelector('.kataloqQefes');
     if (!qefes) return;
 
     if (!siyahi || siyahi.length === 0) {
-      qefes.innerHTML = '<div class="filtr-bos"><p>No products match the selected filters.</p><button type="button" class="filtr-sifirla" data-sifirla="1">Reset Filters</button></div>';
+      qefes.innerHTML = '<div class="filtrBos"><p>No products match the selected filters.</p><button type="button" class="filtrSifirla" data-sifirla="1">Reset Filters</button></div>';
       return;
     }
 
     qefes.innerHTML = siyahi.map((p, i) => `
-      <article class="m-kart" data-mehsul="${p.id}">
-        <div class="m-sekil-qutu">
+      <article class="mKart" data-mehsul="${p.id}">
+        <div class="mSekilQutu">
           <a href="/product/?id=${p.id}" style="display:block;">
-            <img src="${p.featuredImage || p.image}" alt="${p.name}" class="m-sekil" decoding="async"${i < 4 ? ' fetchpriority="high"' : (i >= 8 ? ' loading="lazy"' : '')}>
+            <img src="${p.featuredImage || p.image}" alt="${p.name}" class="mSekil" decoding="async"${i < 4 ? ' fetchpriority="high"' : (i >= 8 ? ' loading="lazy"' : '')}>
           </a>
           ${favoriDugmeHtml(p.id)}
-          <button class="baxis-btn" data-mehsul="${p.id}" aria-label="Quick view ${p.name}">Quick View</button>
+          <button class="baxisBtn" data-mehsul="${p.id}" aria-label="Quick view ${p.name}">Quick View</button>
         </div>
-        <div class="m-melumat">
+        <div class="mMelumat">
           <a href="/product/?id=${p.id}" style="text-decoration:none; color:inherit;">
-            <h3 class="m-ad">${p.name}</h3>
+            <h3 class="mAd">${p.name}</h3>
           </a>
-          <div class="m-qiymet reqem-eyni" data-qiymet="${p.price}" data-mehsul="${p.id}">${qiymetFormat(p.price, p.id)}</div>
-          <button class="m-at-btn" data-mehsul="${p.id}">Add to Bag</button>
+          <div class="mQiymet reqemEyni" data-qiymet="${p.price}" data-mehsul="${p.id}">${qiymetFormat(p.price, p.id)}</div>
+          <button class="mAtBtn" data-mehsul="${p.id}">Add to Bag</button>
         </div>
       </article>
     `).join('');
 
-    qefes.querySelectorAll('.baxis-btn').forEach(d => {
+    qefes.querySelectorAll('.baxisBtn').forEach(d => {
       d.addEventListener('click', (e) => {
         e.preventDefault();
         const id = d.getAttribute('data-mehsul');
@@ -1067,7 +1067,7 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
 
-    qefes.querySelectorAll('.m-at-btn').forEach(d => {
+    qefes.querySelectorAll('.mAtBtn').forEach(d => {
       d.addEventListener('click', (e) => {
         e.preventDefault();
         const id = d.getAttribute('data-mehsul');
@@ -1093,21 +1093,21 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function filtrPanelIdareQur(esasAlCb, qefesAlCb, bolme) {
-    const panelEl = document.querySelector('.bolme-panel');
+    const panelEl = document.querySelector('.bolmePanel');
     if (!panelEl) return () => {};
 
-    const siralaQutu = panelEl.querySelector('.bolme-sirala');
+    const siralaQutu = panelEl.querySelector('.bolmeSirala');
     const secimSirala = document.getElementById('siralaSecim');
-    const sayEl = document.getElementById('bolmeSay') || panelEl.querySelector('.bolme-say');
+    const sayEl = document.getElementById('bolmeSay') || panelEl.querySelector('.bolmeSay');
 
-    let idareQutu = panelEl.querySelector('.bolme-idare');
+    let idareQutu = panelEl.querySelector('.bolmeIdare');
     if (!idareQutu && siralaQutu) {
       idareQutu = document.createElement('div');
-      idareQutu.className = 'bolme-idare';
+      idareQutu.className = 'bolmeIdare';
       const filtrAcBtn = document.createElement('button');
       filtrAcBtn.type = 'button';
       filtrAcBtn.id = 'filtrAcBtn';
-      filtrAcBtn.className = 'filtr-dugme';
+      filtrAcBtn.className = 'filtrDugme';
       filtrAcBtn.textContent = 'Filters';
       idareQutu.appendChild(filtrAcBtn);
       panelEl.insertBefore(idareQutu, siralaQutu);
@@ -1119,7 +1119,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!filtrPanel) {
       filtrPanel = document.createElement('div');
       filtrPanel.id = 'filtrPanel';
-      filtrPanel.className = 'filtr-panel';
+      filtrPanel.className = 'filtrPanel';
       panelEl.insertAdjacentElement('afterend', filtrPanel);
     }
 
@@ -1137,9 +1137,9 @@ document.addEventListener('DOMContentLoaded', () => {
       const qruplar = [];
       if (novler.length > 1) {
         qruplar.push(`
-          <div class="filtr-qrup">
+          <div class="filtrQrup">
             <label for="filtrNov">Category:</label>
-            <select id="filtrNov" class="filtr-secim" data-filtr="nov">
+            <select id="filtrNov" class="filtrSecim" data-filtr="nov">
               <option value="">All Categories</option>
               ${novler.map(n => `<option value="${n}"${hal.nov === n ? ' selected' : ''}>${n}</option>`).join('')}
             </select>
@@ -1148,9 +1148,9 @@ document.addEventListener('DOMContentLoaded', () => {
       }
       if (olculer.length > 1) {
         qruplar.push(`
-          <div class="filtr-qrup">
+          <div class="filtrQrup">
             <label for="filtrOlcu">Size:</label>
-            <select id="filtrOlcu" class="filtr-secim" data-filtr="olcu">
+            <select id="filtrOlcu" class="filtrSecim" data-filtr="olcu">
               <option value="">All Sizes</option>
               ${olculer.map(o => `<option value="${o}"${hal.olcu === o ? ' selected' : ''}>${o}</option>`).join('')}
             </select>
@@ -1159,9 +1159,9 @@ document.addEventListener('DOMContentLoaded', () => {
       }
       if (rengler.length > 1) {
         qruplar.push(`
-          <div class="filtr-qrup">
+          <div class="filtrQrup">
             <label for="filtrReng">Colour:</label>
-            <select id="filtrReng" class="filtr-secim" data-filtr="reng">
+            <select id="filtrReng" class="filtrSecim" data-filtr="reng">
               <option value="">All Colours</option>
               ${rengler.map(r => `<option value="${r}"${hal.reng === r ? ' selected' : ''}>${r}</option>`).join('')}
             </select>
@@ -1169,9 +1169,9 @@ document.addEventListener('DOMContentLoaded', () => {
         `);
       }
       qruplar.push(`
-        <div class="filtr-qrup">
+        <div class="filtrQrup">
           <label for="filtrQiymet">Price:</label>
-          <select id="filtrQiymet" class="filtr-secim" data-filtr="qiymet">
+          <select id="filtrQiymet" class="filtrSecim" data-filtr="qiymet">
             <option value="">All Prices</option>
             <option value="alt25"${hal.qiymet === 'alt25' ? ' selected' : ''}>Under ${qiymetHeddiFormat(25)}</option>
             <option value="25-35"${hal.qiymet === '25-35' ? ' selected' : ''}>${qiymetHeddiFormat(25)} - ${qiymetHeddiFormat(35)}</option>
@@ -1182,11 +1182,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
       const say = aktivSay(hal);
       if (say > 0 || hal.sirala !== 'featured') {
-        qruplar.push('<button type="button" class="filtr-sifirla" id="filtrSifirla">Clear All</button>');
+        qruplar.push('<button type="button" class="filtrSifirla" id="filtrSifirla">Clear All</button>');
       }
       filtrPanel.innerHTML = qruplar.join('');
 
-      filtrPanel.querySelectorAll('.filtr-secim').forEach(sel => {
+      filtrPanel.querySelectorAll('.filtrSecim').forEach(sel => {
         sel.addEventListener('change', (e) => {
           const acar = sel.getAttribute('data-filtr');
           const cari = filtrHalAl(bolme);
@@ -1272,7 +1272,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const tetbiqEt = filtrPanelIdareQur(
       () => mehsulFiltrle(mehsullar, bolme),
-      () => document.getElementById('mehsulQefes') || document.querySelector('.kataloq-qefes'),
+      () => document.getElementById('mehsulQefes') || document.querySelector('.kataloqQefes'),
       bolme
     );
     aktivSiyahiYenile = tetbiqEt;
@@ -1303,7 +1303,7 @@ document.addEventListener('DOMContentLoaded', () => {
       sekilEl.alt = mal.name;
       if (sekilEl.parentElement) {
         sekilEl.parentElement.style.position = 'relative';
-        const eskiBtn = sekilEl.parentElement.querySelector('.urek-btn');
+        const eskiBtn = sekilEl.parentElement.querySelector('.urekBtn');
         if (eskiBtn) eskiBtn.remove();
         sekilEl.parentElement.insertAdjacentHTML('beforeend', favoriDugmeHtml(mal.id));
       }
@@ -1329,8 +1329,8 @@ document.addEventListener('DOMContentLoaded', () => {
     let detalReng = (variantlar[0] && variantlar[0].color) || 'Black';
     let detalOlcu = varsayilanOlcuAl(mal, detalReng);
 
-    const olcuQutuWrap = document.querySelector('.detal-olcu-qutu');
-    const olcuQutu = document.querySelector('.olcu-secimler');
+    const olcuQutuWrap = document.querySelector('.detalOlcuQutu');
+    const olcuQutu = document.querySelector('.olcuSecimler');
 
     const olculeriCek = (reng) => {
       if (!olcuQutu) return;
@@ -1339,11 +1339,11 @@ document.addEventListener('DOMContentLoaded', () => {
         detalOlcu = varsayilanOlcuAl(mal, reng);
       }
       olcuQutu.innerHTML = olcuSiyahisi.map(sz =>
-        `<button type="button" class="olcu-btn ${sz === detalOlcu ? 'aktiv' : ''}" data-olcu="${sz}">${sz}</button>`
+        `<button type="button" class="olcuBtn ${sz === detalOlcu ? 'aktiv' : ''}" data-olcu="${sz}">${sz}</button>`
       ).join('');
-      olcuQutu.querySelectorAll('.olcu-btn').forEach(pill => {
+      olcuQutu.querySelectorAll('.olcuBtn').forEach(pill => {
         pill.addEventListener('click', () => {
-          olcuQutu.querySelectorAll('.olcu-btn').forEach(p => p.classList.remove('aktiv'));
+          olcuQutu.querySelectorAll('.olcuBtn').forEach(p => p.classList.remove('aktiv'));
           pill.classList.add('aktiv');
           detalOlcu = pill.getAttribute('data-olcu') || detalOlcu;
         });
@@ -1351,27 +1351,27 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     if (olcuQutuWrap && variantlar.length > 0) {
-      let rengQutu = document.querySelector('.detal-reng-qutu');
+      let rengQutu = document.querySelector('.detalRengQutu');
       if (!rengQutu) {
         rengQutu = document.createElement('div');
-        rengQutu.className = 'detal-reng-qutu';
+        rengQutu.className = 'detalRengQutu';
         olcuQutuWrap.parentNode.insertBefore(rengQutu, olcuQutuWrap);
       }
       rengQutu.innerHTML = `
-        <div class="detal-olcu-etiket">Colour: <span id="detalRengAd">${detalReng}</span></div>
-        <div class="reng-secimler">
+        <div class="detalOlcuEtiket">Colour: <span id="detalRengAd">${detalReng}</span></div>
+        <div class="rengSecimler">
           ${variantlar.map(v => `
-            <button type="button" class="reng-btn ${v.color === detalReng ? 'aktiv' : ''}" data-reng="${v.color}" title="${v.color}" aria-label="${v.color}">
-              <span class="reng-daire" style="background-color:${v.colorHex || '#111111'};"></span>
-              <span class="reng-metn">${v.color}</span>
+            <button type="button" class="rengBtn ${v.color === detalReng ? 'aktiv' : ''}" data-reng="${v.color}" title="${v.color}" aria-label="${v.color}">
+              <span class="rengDaire" style="background-color:${v.colorHex || '#111111'};"></span>
+              <span class="rengMetn">${v.color}</span>
             </button>
           `).join('')}
         </div>
       `;
-      rengQutu.querySelectorAll('.reng-btn').forEach(btn => {
+      rengQutu.querySelectorAll('.rengBtn').forEach(btn => {
         btn.addEventListener('click', () => {
           detalReng = btn.getAttribute('data-reng') || detalReng;
-          rengQutu.querySelectorAll('.reng-btn').forEach(b => b.classList.remove('aktiv'));
+          rengQutu.querySelectorAll('.rengBtn').forEach(b => b.classList.remove('aktiv'));
           btn.classList.add('aktiv');
           const rengAdEl = document.getElementById('detalRengAd');
           if (rengAdEl) rengAdEl.textContent = detalReng;
@@ -1433,7 +1433,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const sonAxtar = axtarSonAl();
     const sonHtml = (!q && sonAxtar.length > 0)
-      ? `<div class="axtar-son-qutu"><div class="axtar-son-basliq"><span>Recent Searches</span><button type="button" class="axtar-son-sil" id="axtarSonSil">Clear</button></div><div class="axtar-son-cikler">${sonAxtar.map(s => `<button type="button" class="axtar-son-cik" data-sorgu="${s}">${s}</button>`).join('')}</div></div>`
+      ? `<div class="axtarSonQutu"><div class="axtarSonBasliq"><span>Recent Searches</span><button type="button" class="axtarSonSil" id="axtarSonSil">Clear</button></div><div class="axtarSonCikler">${sonAxtar.map(s => `<button type="button" class="axtarSonCik" data-sorgu="${s}">${s}</button>`).join('')}</div></div>`
       : '';
 
     if (uygunlar.length === 0) {
@@ -1442,7 +1442,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     axtarisNetice.innerHTML = sonHtml + uygunlar.map(p => `
-      <div class="axtar-setir" data-id="${p.id}" style="display:flex; gap:12px; align-items:center; padding:10px 0; border-bottom:1px solid #333; cursor:pointer;">
+      <div class="axtarSetir" data-id="${p.id}" style="display:flex; gap:12px; align-items:center; padding:10px 0; border-bottom:1px solid #333; cursor:pointer;">
         <img src="${p.featuredImage || p.image}" alt="${p.name}" style="width:48px; height:58px; object-fit:cover;">
         <div>
           <div style="font-weight:700; font-family:var(--serif); font-size:0.92rem; color:#fff;">${p.name}</div>
@@ -1459,7 +1459,7 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     }
 
-    axtarisNetice.querySelectorAll('.axtar-son-cik').forEach(btn => {
+    axtarisNetice.querySelectorAll('.axtarSonCik').forEach(btn => {
       btn.addEventListener('click', () => {
         const s = btn.getAttribute('data-sorgu') || '';
         if (axtarisGiris) axtarisGiris.value = s;
@@ -1467,7 +1467,7 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
 
-    axtarisNetice.querySelectorAll('.axtar-setir').forEach(setir => {
+    axtarisNetice.querySelectorAll('.axtarSetir').forEach(setir => {
       setir.addEventListener('click', () => {
         const id = setir.getAttribute('data-id');
         if (q) axtarSonElaveEt(sorgu);
@@ -1502,12 +1502,12 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!panel) {
       panel = document.createElement('div');
       panel.id = 'axtarPanel';
-      panel.className = 'bolme-panel';
+      panel.className = 'bolmePanel';
       panel.innerHTML = `
-        <div class="bolme-say" id="bolmeSay">Showing 0 Products</div>
-        <div class="bolme-sirala">
+        <div class="bolmeSay" id="bolmeSay">Showing 0 Products</div>
+        <div class="bolmeSirala">
           <label for="siralaSecim">Sort:</label>
-          <select id="siralaSecim" class="sirala-secim">
+          <select id="siralaSecim" class="siralaSecim">
             <option value="featured">Featured</option>
             <option value="price-asc">Price: Low to High</option>
             <option value="price-desc">Price: High to Low</option>
@@ -1532,15 +1532,15 @@ document.addEventListener('DOMContentLoaded', () => {
       const sonlar = axtarSonAl();
       if (sonlar.length > 0) {
         netice.innerHTML = `
-          <div class="axtar-bos">
-            <div class="axtar-son-cikler axtar-son-aciq">
-              <span class="axtar-son-etiket">Recent searches:</span>
-              ${sonlar.map(s => `<button type="button" class="axtar-son-cik" data-sorgu="${s}">${s}</button>`).join('')}
-              <button type="button" class="axtar-son-sil" id="axtarSehifeSonSil">Clear</button>
+          <div class="axtarBos">
+            <div class="axtarSonCikler axtarSonAciq">
+              <span class="axtarSonEtiket">Recent searches:</span>
+              ${sonlar.map(s => `<button type="button" class="axtarSonCik" data-sorgu="${s}">${s}</button>`).join('')}
+              <button type="button" class="axtarSonSil" id="axtarSehifeSonSil">Clear</button>
             </div>
           </div>
         `;
-        netice.querySelectorAll('.axtar-son-cik').forEach(b => {
+        netice.querySelectorAll('.axtarSonCik').forEach(b => {
           b.addEventListener('click', () => {
             const giris = document.getElementById('axtarSehifeGiris');
             if (giris) giris.value = b.getAttribute('data-sorgu') || '';
@@ -1575,7 +1575,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (esasUygun.length === 0) {
       axtarisToolbarTeminEt(false);
-      netice.innerHTML = `<div class="axtar-bos"><p>No products found matching "${q}".</p></div>`;
+      netice.innerHTML = `<div class="axtarBos"><p>No products found matching "${q}".</p></div>`;
       aktivSiyahiYenile = () => {};
       return;
     }
@@ -1717,7 +1717,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  document.querySelectorAll('.val-nisan').forEach(duyme => {
+  document.querySelectorAll('.valNisan').forEach(duyme => {
     duyme.addEventListener('click', () => {
       const kod = duyme.getAttribute('data-valyuta') || 'GBP';
       valyutaDeyis(kod);
@@ -1745,7 +1745,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (mobilMenyuDugme) mobilMenyuDugme.addEventListener('click', mobilMenyuAcFunksiya);
   if (mobilMenyuBagla) mobilMenyuBagla.addEventListener('click', mobilMenyuBaglaFunksiya);
 
-  const odenisDugmeleri = document.querySelectorAll('.odenis-btn');
+  const odenisDugmeleri = document.querySelectorAll('.odenisBtn');
   odenisDugmeleri.forEach(btn => {
     btn.addEventListener('click', (e) => {
       e.preventDefault();
