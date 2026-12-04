@@ -1,48 +1,4 @@
 {
-  "meta": {
-    "source": "https://peakyblinders.shop/collection/peaky-blinders-official-merchandise/",
-    "collectedAt": "2026-11-09",
-    "productCount": 106,
-    "currency": "GBP",
-    "note": "Product options are grouped by color. Size-level regular and sale prices are retained; stock levels are not included.",
-    "variantSource": "https://peakyblinders.shop/omnis/v3/division/380200/products/{slug}",
-    "variantDataCollectedAt": "2026-11-08",
-    "variantCount": 1523,
-    "currencies": {
-      "GBP": {
-        "symbol": "£",
-        "rate": 1.0,
-        "name": "Pound"
-      },
-      "USD": {
-        "symbol": "$",
-        "rate": 1.3113,
-        "name": "United States Dollar"
-      },
-      "EUR": {
-        "symbol": "€",
-        "rate": 1.1962,
-        "name": "Euro"
-      },
-      "CAD": {
-        "symbol": "$",
-        "rate": 1.8713,
-        "subScript": "c",
-        "name": "Canadian Dollar"
-      },
-      "AUD": {
-        "symbol": "$",
-        "rate": 1.9759,
-        "subScript": "A",
-        "name": "Australian Dollar"
-      },
-      "JPY": {
-        "symbol": "¥",
-        "rate": 208.8597,
-        "name": "Japanese Yen"
-      }
-    }
-  },
   "products": [
     {
       "id": "peaky-blinders-christmas-jumper",

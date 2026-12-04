@@ -3,21 +3,19 @@
   "project": {
     "name": "peakyblinders",
     "rootPath": "c:\\Users\\hsmov\\Desktop\\peakyblinders",
-    "frameworkHints": [
-      "Python"
-    ],
+    "frameworkHints": [],
     "analyzedAt": "2026-12-02T13:09:25.135Z",
-    "updatedAt": "2026-12-04T13:10:21.241Z",
+    "updatedAt": "2026-12-04T14:00:20.418Z",
     "stats": {
-      "folders": 12,
-      "files": 51,
+      "folders": 14,
+      "files": 55,
       "components": 0,
       "routes": 0,
       "apiEndpoints": 0,
       "models": 0,
-      "functions": 7,
-      "configs": 2,
-      "edges": 62
+      "functions": 16,
+      "configs": 3,
+      "edges": 68
     }
   },
   "folders": [
@@ -25,7 +23,7 @@
       "path": ".",
       "name": "peakyblinders",
       "parent": null,
-      "fileCount": 7
+      "fileCount": 8
     },
     {
       "path": ".agents",
@@ -34,8 +32,20 @@
       "fileCount": 0
     },
     {
+      "path": "a",
+      "name": "a",
+      "parent": ".",
+      "fileCount": 2
+    },
+    {
       "path": "accessories",
       "name": "accessories",
+      "parent": ".",
+      "fileCount": 1
+    },
+    {
+      "path": "bag",
+      "name": "bag",
       "parent": ".",
       "fileCount": 1
     },
@@ -114,16 +124,35 @@
       "models": [],
       "renders": []
     },
-    "app.js": {
-      "path": "app.js",
-      "name": "app.js",
-      "dir": ".",
+    "a/index.html": {
+      "path": "a/index.html",
+      "name": "index.html",
+      "dir": "a",
+      "ext": ".html",
+      "language": "html",
+      "category": "logic",
+      "size": 18941,
+      "mtimeMs": 1796392524864,
+      "sha256": "08b45bdefc9b5758dc5a13b9753fd901502c795290c8446ae94c93fae28b4975",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "a/panel.js": {
+      "path": "a/panel.js",
+      "name": "panel.js",
+      "dir": "a",
       "ext": ".js",
       "language": "javascript",
       "category": "logic",
-      "size": 69613,
-      "mtimeMs": 1796389604091,
-      "sha256": "c6f3312fd205bec53abdb9b03a6fc2a33b11592413880303f925ac2be3740ff0",
+      "size": 29800,
+      "mtimeMs": 1796392525308,
+      "sha256": "d8182a5d22f755a44f25174e3776f1c88fba4839f599f5b28736d69276cd5a56",
       "imports": [],
       "exports": [],
       "symbols": [],
@@ -133,6 +162,102 @@
       "apiCalls": [],
       "routes": [],
       "models": []
+    },
+    "accessories/index.html": {
+      "path": "accessories/index.html",
+      "name": "index.html",
+      "dir": "accessories",
+      "ext": ".html",
+      "language": "html",
+      "category": "logic",
+      "size": 40271,
+      "mtimeMs": 1796389584500,
+      "sha256": "0815744d3e48effd9f45d1ba67c699bcce2164c6b648979d83a918b34e949da5",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "app.css": {
+      "path": "app.css",
+      "name": "app.css",
+      "dir": ".",
+      "ext": ".css",
+      "language": "css",
+      "category": "style",
+      "size": 56136,
+      "mtimeMs": 1796391164041,
+      "sha256": "42dbbdcc25c5792e0e836cc9f99147abbafbdc6cd1d75322b741a137dac10a6a",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "app.js": {
+      "path": "app.js",
+      "name": "app.js",
+      "dir": ".",
+      "ext": ".js",
+      "language": "javascript",
+      "category": "logic",
+      "size": 91763,
+      "mtimeMs": 1796392476879,
+      "sha256": "93795b00a4b569579b7bd1aa820743df91c0f44d520d96976bc13f2f0ed0cd2b",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "renders": [],
+      "calls": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": []
+    },
+    "bag/index.html": {
+      "path": "bag/index.html",
+      "name": "index.html",
+      "dir": "bag",
+      "ext": ".html",
+      "language": "html",
+      "category": "logic",
+      "size": 29164,
+      "mtimeMs": 1796390806970,
+      "sha256": "35f33237115c501f6921b8c7f54c7685e0cdf875c7fb57e66cd7685b1d4b61ff",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
+    },
+    "gift-guide/index.html": {
+      "path": "gift-guide/index.html",
+      "name": "index.html",
+      "dir": "gift-guide",
+      "ext": ".html",
+      "language": "html",
+      "category": "logic",
+      "size": 40283,
+      "mtimeMs": 1796389584501,
+      "sha256": "2a7468f3f1d0be8f43a4cf240c08402c4b3696b80e28d6a385eab1af04430872",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": [],
+      "renders": []
     },
     "images/img-01-peaky-blinders.png": {
       "path": "images/img-01-peaky-blinders.png",
@@ -799,232 +924,6 @@
       "models": [],
       "renders": []
     },
-    "products-data.js": {
-      "path": "products-data.js",
-      "name": "products-data.js",
-      "dir": ".",
-      "ext": ".js",
-      "language": "javascript",
-      "category": "logic",
-      "size": 433343,
-      "mtimeMs": 1796318070075,
-      "sha256": "fe88874faf42a4eff383bad80a8416045a46c48c49e5751495a71d611b430d02",
-      "imports": [],
-      "exports": [],
-      "symbols": [],
-      "renders": [],
-      "calls": [],
-      "apiEndpoints": [],
-      "apiCalls": [],
-      "routes": [],
-      "models": []
-    },
-    "products.json": {
-      "path": "products.json",
-      "name": "products.json",
-      "dir": ".",
-      "ext": ".json",
-      "language": "json",
-      "category": "config",
-      "size": 1047421,
-      "mtimeMs": 1796216951129,
-      "sha256": "7b3c6b9f793ec893f9b835e44283c67effd120714d7d02102f4f9acd3d7cc722",
-      "imports": [],
-      "exports": [],
-      "symbols": [],
-      "configSummary": {
-        "kind": "json"
-      },
-      "models": [],
-      "apiEndpoints": [],
-      "apiCalls": [],
-      "routes": [],
-      "renders": []
-    },
-    "server.py": {
-      "path": "server.py",
-      "name": "server.py",
-      "dir": ".",
-      "ext": ".py",
-      "language": "python",
-      "category": "logic",
-      "size": 6646,
-      "mtimeMs": 1796319778209,
-      "sha256": "36f8d4c787c24d7614e8a6313bd5570b4dd9334155e476bc3acaacbe417ee63b",
-      "imports": [
-        {
-          "specifier": "gzip",
-          "line": 1,
-          "kind": "import"
-        },
-        {
-          "specifier": "json",
-          "line": 2,
-          "kind": "import"
-        },
-        {
-          "specifier": "os",
-          "line": 3,
-          "kind": "import"
-        },
-        {
-          "specifier": "sqlite3",
-          "line": 4,
-          "kind": "import"
-        },
-        {
-          "specifier": "http.server",
-          "names": [
-            "SimpleHTTPRequestHandler",
-            "ThreadingHTTPServer"
-          ],
-          "line": 5,
-          "kind": "from"
-        },
-        {
-          "specifier": "urllib.parse",
-          "names": [
-            "parse_qs",
-            "urlparse"
-          ],
-          "line": 6,
-          "kind": "from"
-        }
-      ],
-      "exports": [
-        "db_qur",
-        "MagazaHandler",
-        "MagazaHandler.end_headers",
-        "MagazaHandler.send_json",
-        "MagazaHandler.do_GET",
-        "MagazaHandler.do_POST"
-      ],
-      "symbols": [
-        {
-          "name": "db_qur",
-          "kind": "function",
-          "line": 14,
-          "endLine": 29,
-          "async": false,
-          "exported": true,
-          "decorators": []
-        },
-        {
-          "name": "MagazaHandler",
-          "kind": "class",
-          "line": 32,
-          "endLine": 157,
-          "bases": [
-            "SimpleHTTPRequestHandler"
-          ],
-          "exported": true
-        },
-        {
-          "name": "MagazaHandler.end_headers",
-          "kind": "method",
-          "line": 33,
-          "endLine": 41,
-          "exported": true
-        },
-        {
-          "name": "MagazaHandler._headers_buffer_str",
-          "kind": "method",
-          "line": 43,
-          "endLine": 44,
-          "exported": false
-        },
-        {
-          "name": "MagazaHandler.send_json",
-          "kind": "method",
-          "line": 46,
-          "endLine": 53,
-          "exported": true
-        },
-        {
-          "name": "MagazaHandler._try_send_gzip",
-          "kind": "method",
-          "line": 55,
-          "endLine": 87,
-          "exported": false
-        },
-        {
-          "name": "MagazaHandler.do_GET",
-          "kind": "method",
-          "line": 89,
-          "endLine": 119,
-          "exported": true
-        },
-        {
-          "name": "MagazaHandler.do_POST",
-          "kind": "method",
-          "line": 121,
-          "endLine": 157,
-          "exported": true
-        }
-      ],
-      "apiEndpoints": [],
-      "apiCalls": [],
-      "routes": [],
-      "models": [],
-      "renders": []
-    },
-    "accessories/index.html": {
-      "path": "accessories/index.html",
-      "name": "index.html",
-      "dir": "accessories",
-      "ext": ".html",
-      "language": "html",
-      "category": "logic",
-      "size": 40271,
-      "mtimeMs": 1796389584500,
-      "sha256": "0815744d3e48effd9f45d1ba67c699bcce2164c6b648979d83a918b34e949da5",
-      "imports": [],
-      "exports": [],
-      "symbols": [],
-      "apiEndpoints": [],
-      "apiCalls": [],
-      "routes": [],
-      "models": [],
-      "renders": []
-    },
-    "app.css": {
-      "path": "app.css",
-      "name": "app.css",
-      "dir": ".",
-      "ext": ".css",
-      "language": "css",
-      "category": "style",
-      "size": 47751,
-      "mtimeMs": 1796389820917,
-      "sha256": "3b6ae9ce11dc757b0911bc6a1fc5e2c943e5f7de8d729eea7913c6d82ad5ddf5",
-      "imports": [],
-      "exports": [],
-      "symbols": [],
-      "apiEndpoints": [],
-      "apiCalls": [],
-      "routes": [],
-      "models": [],
-      "renders": []
-    },
-    "gift-guide/index.html": {
-      "path": "gift-guide/index.html",
-      "name": "index.html",
-      "dir": "gift-guide",
-      "ext": ".html",
-      "language": "html",
-      "category": "logic",
-      "size": 40283,
-      "mtimeMs": 1796389584501,
-      "sha256": "2a7468f3f1d0be8f43a4cf240c08402c4b3696b80e28d6a385eab1af04430872",
-      "imports": [],
-      "exports": [],
-      "symbols": [],
-      "apiEndpoints": [],
-      "apiCalls": [],
-      "routes": [],
-      "models": [],
-      "renders": []
-    },
     "index.html": {
       "path": "index.html",
       "name": "index.html",
@@ -1082,6 +981,42 @@
       "models": [],
       "renders": []
     },
+    "package.json": {
+      "path": "package.json",
+      "name": "package.json",
+      "dir": ".",
+      "ext": ".json",
+      "language": "json",
+      "category": "config",
+      "size": 149,
+      "mtimeMs": 1796392272220,
+      "sha256": "8771bd6db91e2279f44a0976e2f9111a3ef1ea0b8528fd2485fbcdbfc4da9065",
+      "imports": [],
+      "exports": [],
+      "symbols": [
+        {
+          "name": "script:start",
+          "kind": "config",
+          "line": 1,
+          "endLine": 1,
+          "exported": true
+        }
+      ],
+      "configSummary": {
+        "kind": "json",
+        "packageName": "peakyblinders-shop",
+        "scripts": [
+          "start"
+        ],
+        "dependencies": [],
+        "devDependencies": []
+      },
+      "models": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "renders": []
+    },
     "product/index.html": {
       "path": "product/index.html",
       "name": "index.html",
@@ -1119,6 +1054,365 @@
       "routes": [],
       "models": [],
       "renders": []
+    },
+    "server.js": {
+      "path": "server.js",
+      "name": "server.js",
+      "dir": ".",
+      "ext": ".js",
+      "language": "javascript",
+      "category": "logic",
+      "size": 21090,
+      "mtimeMs": 1796392271556,
+      "sha256": "02deffe4d59818696b1e66ac5726335baaac39d69346084eaacedc3fe186191f",
+      "imports": [
+        {
+          "specifier": "crypto",
+          "names": [],
+          "line": 1,
+          "kind": "require"
+        },
+        {
+          "specifier": "fs",
+          "names": [],
+          "line": 2,
+          "kind": "require"
+        },
+        {
+          "specifier": "http",
+          "names": [],
+          "line": 3,
+          "kind": "require"
+        },
+        {
+          "specifier": "path",
+          "names": [],
+          "line": 4,
+          "kind": "require"
+        },
+        {
+          "specifier": "zlib",
+          "names": [],
+          "line": 5,
+          "kind": "require"
+        }
+      ],
+      "exports": [],
+      "symbols": [
+        {
+          "name": "bazaOxu",
+          "kind": "function",
+          "line": 39,
+          "endLine": 53,
+          "exported": false,
+          "calls": [
+            "existsSync",
+            "parse",
+            "readFileSync",
+            "isArray"
+          ],
+          "renders": []
+        },
+        {
+          "name": "bazaYaz",
+          "kind": "function",
+          "line": 55,
+          "endLine": 59,
+          "exported": false,
+          "calls": [
+            "writeFileSync",
+            "stringify",
+            "renameSync"
+          ],
+          "renders": []
+        },
+        {
+          "name": "ipAl",
+          "kind": "function",
+          "line": 61,
+          "endLine": 68,
+          "exported": false,
+          "calls": [
+            "trim",
+            "String",
+            "split",
+            "startsWith",
+            "slice"
+          ],
+          "renders": []
+        },
+        {
+          "name": "uaTehilEt",
+          "kind": "function",
+          "line": 70,
+          "endLine": 97,
+          "exported": false,
+          "calls": [
+            "match",
+            "includes",
+            "slice",
+            "test"
+          ],
+          "renders": []
+        },
+        {
+          "name": "kukidenTokenAl",
+          "kind": "function",
+          "line": 99,
+          "endLine": 109,
+          "exported": false,
+          "calls": [
+            "String",
+            "split",
+            "indexOf",
+            "trim",
+            "slice",
+            "decodeURIComponent"
+          ],
+          "renders": []
+        },
+        {
+          "name": "adminYoxla",
+          "kind": "function",
+          "line": 111,
+          "endLine": 116,
+          "exported": false,
+          "calls": [
+            "kukidenTokenAl",
+            "bazaOxu",
+            "Boolean"
+          ],
+          "renders": []
+        },
+        {
+          "name": "qiymetCedveli",
+          "kind": "function",
+          "line": 118,
+          "endLine": 130,
+          "exported": false,
+          "calls": [
+            "Number",
+            "entries",
+            "isInteger",
+            "round"
+          ],
+          "renders": []
+        },
+        {
+          "name": "mehsullariOxu",
+          "kind": "function",
+          "line": 132,
+          "endLine": 135,
+          "exported": false,
+          "calls": [
+            "parse",
+            "readFileSync",
+            "isArray"
+          ],
+          "renders": []
+        },
+        {
+          "name": "mehsullariYaz",
+          "kind": "function",
+          "line": 137,
+          "endLine": 146,
+          "exported": false,
+          "calls": [
+            "writeFileSync",
+            "stringify",
+            "keys",
+            "startsWith",
+            "delete"
+          ],
+          "renders": []
+        },
+        {
+          "name": "slugYarat",
+          "kind": "function",
+          "line": 148,
+          "endLine": 158,
+          "exported": false,
+          "calls": [
+            "replace",
+            "toLowerCase",
+            "String",
+            "map",
+            "has"
+          ],
+          "renders": []
+        },
+        {
+          "name": "jsonGonder",
+          "kind": "function",
+          "line": 160,
+          "endLine": 170,
+          "exported": false,
+          "calls": [
+            "from",
+            "stringify",
+            "writeHead",
+            "end"
+          ],
+          "renders": []
+        },
+        {
+          "name": "jsonGovdeOxu",
+          "kind": "function",
+          "line": 172,
+          "endLine": 195,
+          "exported": false,
+          "calls": [
+            "on",
+            "reject",
+            "destroy",
+            "push",
+            "toString",
+            "concat",
+            "resolve",
+            "parse"
+          ],
+          "renders": []
+        },
+        {
+          "name": "faylGonder",
+          "kind": "function",
+          "line": 197,
+          "endLine": 240,
+          "exported": false,
+          "calls": [
+            "statSync",
+            "writeHead",
+            "end",
+            "toLowerCase",
+            "extname",
+            "has",
+            "includes",
+            "String",
+            "toUTCString",
+            "get",
+            "gzipSync",
+            "readFileSync",
+            "set"
+          ],
+          "renders": []
+        },
+        {
+          "name": "adminYoludurmu",
+          "kind": "function",
+          "line": 242,
+          "endLine": 251,
+          "exported": false,
+          "calls": [
+            "replace",
+            "endsWith",
+            "join",
+            "existsSync",
+            "isDirectory",
+            "statSync"
+          ],
+          "renders": []
+        },
+        {
+          "name": "indikiVaxt",
+          "kind": "function",
+          "line": 253,
+          "endLine": 255,
+          "exported": false,
+          "calls": [
+            "slice",
+            "replace",
+            "toISOString"
+          ],
+          "renders": []
+        },
+        {
+          "name": "vaxtTeqdimEt",
+          "kind": "function",
+          "line": 257,
+          "endLine": 571,
+          "exported": false,
+          "calls": [
+            "decodeURIComponent",
+            "trim",
+            "String",
+            "get",
+            "jsonGonder",
+            "bazaOxu",
+            "catch",
+            "then",
+            "jsonGovdeOxu",
+            "isArray",
+            "indikiVaxt",
+            "bazaYaz",
+            "slice",
+            "includes",
+            "uaTehilEt",
+            "ipAl",
+            "max",
+            "min",
+            "parseInt",
+            "unshift",
+            "writeHead",
+            "end",
+            "adminYoxla",
+            "timingSafeEqual",
+            "from",
+            "toString",
+            "randomBytes",
+            "kukidenTokenAl",
+            "mehsullariOxu",
+            "round"
+          ],
+          "renders": []
+        }
+      ],
+      "renders": [],
+      "calls": [
+        "existsSync",
+        "parse",
+        "readFileSync",
+        "isArray",
+        "writeFileSync",
+        "stringify",
+        "renameSync",
+        "trim",
+        "String",
+        "split",
+        "startsWith",
+        "slice",
+        "match",
+        "includes",
+        "test",
+        "indexOf",
+        "decodeURIComponent",
+        "kukidenTokenAl",
+        "bazaOxu",
+        "Boolean",
+        "Number",
+        "entries",
+        "isInteger",
+        "round",
+        "keys",
+        "delete",
+        "replace",
+        "toLowerCase",
+        "map",
+        "has",
+        "from",
+        "writeHead",
+        "end",
+        "on",
+        "reject",
+        "destroy",
+        "push",
+        "toString",
+        "concat",
+        "resolve"
+      ],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": []
     },
     "sweatshirts/index.html": {
       "path": "sweatshirts/index.html",
@@ -1176,6 +1470,48 @@
       "routes": [],
       "models": [],
       "renders": []
+    },
+    "products-data.js": {
+      "path": "products-data.js",
+      "name": "products-data.js",
+      "dir": ".",
+      "ext": ".js",
+      "language": "javascript",
+      "category": "logic",
+      "size": 432521,
+      "mtimeMs": 1796392654484,
+      "sha256": "03ec3a4eb8558d5e3521cccddf9982cc43609df985eb849dabf0de0c7efa43c6",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "renders": [],
+      "calls": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "models": []
+    },
+    "products.json": {
+      "path": "products.json",
+      "name": "products.json",
+      "dir": ".",
+      "ext": ".json",
+      "language": "json",
+      "category": "config",
+      "size": 1009911,
+      "mtimeMs": 1796392654478,
+      "sha256": "cd823acff66e3e43eea514d0c6b78238b83907191c976951b242837f762c3f2d",
+      "imports": [],
+      "exports": [],
+      "symbols": [],
+      "configSummary": {
+        "kind": "json"
+      },
+      "models": [],
+      "apiEndpoints": [],
+      "apiCalls": [],
+      "routes": [],
+      "renders": []
     }
   },
   "graph": {
@@ -1188,7 +1524,7 @@
         "line": 1,
         "group": "structure",
         "meta": {
-          "fileCount": 7,
+          "fileCount": 8,
           "parent": null
         }
       },
@@ -1205,10 +1541,34 @@
         }
       },
       {
+        "id": "folder:a",
+        "kind": "folder",
+        "label": "a",
+        "filePath": "a",
+        "line": 1,
+        "group": "structure",
+        "meta": {
+          "fileCount": 2,
+          "parent": "."
+        }
+      },
+      {
         "id": "folder:accessories",
         "kind": "folder",
         "label": "accessories",
         "filePath": "accessories",
+        "line": 1,
+        "group": "structure",
+        "meta": {
+          "fileCount": 1,
+          "parent": "."
+        }
+      },
+      {
+        "id": "folder:bag",
+        "kind": "folder",
+        "label": "bag",
+        "filePath": "bag",
         "line": 1,
         "group": "structure",
         "meta": {
@@ -1342,6 +1702,40 @@
         }
       },
       {
+        "id": "file:a/index.html",
+        "kind": "logic",
+        "label": "index.html",
+        "filePath": "a/index.html",
+        "line": 1,
+        "endLine": 1,
+        "group": "logic",
+        "meta": {
+          "language": "html",
+          "size": 18941,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:a/panel.js",
+        "kind": "logic",
+        "label": "panel.js",
+        "filePath": "a/panel.js",
+        "line": 1,
+        "endLine": 1,
+        "group": "logic",
+        "meta": {
+          "language": "javascript",
+          "size": 29800,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
         "id": "file:accessories/index.html",
         "kind": "logic",
         "label": "index.html",
@@ -1368,7 +1762,7 @@
         "group": "style",
         "meta": {
           "language": "css",
-          "size": 47751,
+          "size": 56136,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -1385,7 +1779,24 @@
         "group": "logic",
         "meta": {
           "language": "javascript",
-          "size": 69613,
+          "size": 91763,
+          "symbolCount": 0,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
+        "id": "file:bag/index.html",
+        "kind": "logic",
+        "label": "index.html",
+        "filePath": "bag/index.html",
+        "line": 1,
+        "endLine": 1,
+        "group": "logic",
+        "meta": {
+          "language": "html",
+          "size": 29164,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -2056,6 +2467,23 @@
         }
       },
       {
+        "id": "file:package.json",
+        "kind": "config",
+        "label": "package.json",
+        "filePath": "package.json",
+        "line": 1,
+        "endLine": 1,
+        "group": "config",
+        "meta": {
+          "language": "json",
+          "size": 149,
+          "symbolCount": 1,
+          "hasComponent": false,
+          "exports": [],
+          "envKeys": []
+        }
+      },
+      {
         "id": "file:product/index.html",
         "kind": "logic",
         "label": "index.html",
@@ -2082,7 +2510,7 @@
         "group": "logic",
         "meta": {
           "language": "javascript",
-          "size": 433343,
+          "size": 432521,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -2099,7 +2527,7 @@
         "group": "config",
         "meta": {
           "language": "json",
-          "size": 1047421,
+          "size": 1009911,
           "symbolCount": 0,
           "hasComponent": false,
           "exports": [],
@@ -2124,26 +2552,19 @@
         }
       },
       {
-        "id": "file:server.py",
+        "id": "file:server.js",
         "kind": "logic",
-        "label": "server.py",
-        "filePath": "server.py",
+        "label": "server.js",
+        "filePath": "server.js",
         "line": 1,
         "endLine": 1,
         "group": "logic",
         "meta": {
-          "language": "python",
-          "size": 6646,
-          "symbolCount": 8,
+          "language": "javascript",
+          "size": 21090,
+          "symbolCount": 16,
           "hasComponent": false,
-          "exports": [
-            "db_qur",
-            "MagazaHandler",
-            "MagazaHandler.end_headers",
-            "MagazaHandler.send_json",
-            "MagazaHandler.do_GET",
-            "MagazaHandler.do_POST"
-          ],
+          "exports": [],
           "envKeys": []
         }
       },
@@ -2208,9 +2629,23 @@
         "label": ""
       },
       {
+        "id": "folder:.->folder:a:contains",
+        "source": "folder:.",
+        "target": "folder:a",
+        "kind": "contains",
+        "label": ""
+      },
+      {
         "id": "folder:.->folder:accessories:contains",
         "source": "folder:.",
         "target": "folder:accessories",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:.->folder:bag:contains",
+        "source": "folder:.",
+        "target": "folder:bag",
         "kind": "contains",
         "label": ""
       },
@@ -2285,6 +2720,20 @@
         "label": ""
       },
       {
+        "id": "folder:a->file:a/index.html:contains",
+        "source": "folder:a",
+        "target": "file:a/index.html",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:a->file:a/panel.js:contains",
+        "source": "folder:a",
+        "target": "file:a/panel.js",
+        "kind": "contains",
+        "label": ""
+      },
+      {
         "id": "folder:accessories->file:accessories/index.html:contains",
         "source": "folder:accessories",
         "target": "file:accessories/index.html",
@@ -2302,6 +2751,13 @@
         "id": "folder:.->file:app.js:contains",
         "source": "folder:.",
         "target": "file:app.js",
+        "kind": "contains",
+        "label": ""
+      },
+      {
+        "id": "folder:bag->file:bag/index.html:contains",
+        "source": "folder:bag",
+        "target": "file:bag/index.html",
         "kind": "contains",
         "label": ""
       },
@@ -2579,6 +3035,13 @@
         "label": ""
       },
       {
+        "id": "folder:.->file:package.json:contains",
+        "source": "folder:.",
+        "target": "file:package.json",
+        "kind": "contains",
+        "label": ""
+      },
+      {
         "id": "folder:product->file:product/index.html:contains",
         "source": "folder:product",
         "target": "file:product/index.html",
@@ -2607,9 +3070,9 @@
         "label": ""
       },
       {
-        "id": "folder:.->file:server.py:contains",
+        "id": "folder:.->file:server.js:contains",
         "source": "folder:.",
-        "target": "file:server.py",
+        "target": "file:server.js",
         "kind": "contains",
         "label": ""
       },
@@ -2639,7 +3102,13 @@
   "dependencyIndex": {
     "outgoing": {
       ".gitignore": [],
+      "a/index.html": [],
+      "a/panel.js": [],
+      "accessories/index.html": [],
+      "app.css": [],
       "app.js": [],
+      "bag/index.html": [],
+      "gift-guide/index.html": [],
       "images/img-01-peaky-blinders.png": [],
       "images/img-02-peaky-blinders-apparel.png": [],
       "images/img-03.png": [],
@@ -2675,24 +3144,28 @@
       "images/img-33-shop-gifts.jpg": [],
       "images/img-35-king-of-hearts-backprint.png": [],
       "images/img-36-shelby-co-ltd-t-shirt.png": [],
-      "products-data.js": [],
-      "products.json": [],
-      "server.py": [],
-      "accessories/index.html": [],
-      "app.css": [],
-      "gift-guide/index.html": [],
       "index.html": [],
       "men/index.html": [],
       "oversized/index.html": [],
+      "package.json": [],
       "product/index.html": [],
       "search/index.html": [],
+      "server.js": [],
       "sweatshirts/index.html": [],
       "t-shirts/index.html": [],
-      "women/index.html": []
+      "women/index.html": [],
+      "products-data.js": [],
+      "products.json": []
     },
     "incoming": {
       ".gitignore": [],
+      "a/index.html": [],
+      "a/panel.js": [],
+      "accessories/index.html": [],
+      "app.css": [],
       "app.js": [],
+      "bag/index.html": [],
+      "gift-guide/index.html": [],
       "images/img-01-peaky-blinders.png": [],
       "images/img-02-peaky-blinders-apparel.png": [],
       "images/img-03.png": [],
@@ -2728,97 +3201,167 @@
       "images/img-33-shop-gifts.jpg": [],
       "images/img-35-king-of-hearts-backprint.png": [],
       "images/img-36-shelby-co-ltd-t-shirt.png": [],
-      "products-data.js": [],
-      "products.json": [],
-      "server.py": [],
-      "accessories/index.html": [],
-      "app.css": [],
-      "gift-guide/index.html": [],
       "index.html": [],
       "men/index.html": [],
       "oversized/index.html": [],
+      "package.json": [],
       "product/index.html": [],
       "search/index.html": [],
+      "server.js": [],
       "sweatshirts/index.html": [],
       "t-shirts/index.html": [],
-      "women/index.html": []
+      "women/index.html": [],
+      "products-data.js": [],
+      "products.json": []
     }
   },
   "symbolIndex": {
-    "db_qur": [
+    "script:start": [
       {
-        "filePath": "server.py",
+        "filePath": "package.json",
+        "kind": "config",
+        "line": 1,
+        "endLine": 1
+      }
+    ],
+    "bazaOxu": [
+      {
+        "filePath": "server.js",
         "kind": "function",
-        "line": 14,
-        "endLine": 29
-      }
-    ],
-    "MagazaHandler": [
-      {
-        "filePath": "server.py",
-        "kind": "class",
-        "line": 32,
-        "endLine": 157
-      }
-    ],
-    "MagazaHandler.end_headers": [
-      {
-        "filePath": "server.py",
-        "kind": "method",
-        "line": 33,
-        "endLine": 41
-      }
-    ],
-    "MagazaHandler._headers_buffer_str": [
-      {
-        "filePath": "server.py",
-        "kind": "method",
-        "line": 43,
-        "endLine": 44
-      }
-    ],
-    "MagazaHandler.send_json": [
-      {
-        "filePath": "server.py",
-        "kind": "method",
-        "line": 46,
+        "line": 39,
         "endLine": 53
       }
     ],
-    "MagazaHandler._try_send_gzip": [
+    "bazaYaz": [
       {
-        "filePath": "server.py",
-        "kind": "method",
+        "filePath": "server.js",
+        "kind": "function",
         "line": 55,
-        "endLine": 87
+        "endLine": 59
       }
     ],
-    "MagazaHandler.do_GET": [
+    "ipAl": [
       {
-        "filePath": "server.py",
-        "kind": "method",
-        "line": 89,
-        "endLine": 119
+        "filePath": "server.js",
+        "kind": "function",
+        "line": 61,
+        "endLine": 68
       }
     ],
-    "MagazaHandler.do_POST": [
+    "uaTehilEt": [
       {
-        "filePath": "server.py",
-        "kind": "method",
-        "line": 121,
-        "endLine": 157
+        "filePath": "server.js",
+        "kind": "function",
+        "line": 70,
+        "endLine": 97
+      }
+    ],
+    "kukidenTokenAl": [
+      {
+        "filePath": "server.js",
+        "kind": "function",
+        "line": 99,
+        "endLine": 109
+      }
+    ],
+    "adminYoxla": [
+      {
+        "filePath": "server.js",
+        "kind": "function",
+        "line": 111,
+        "endLine": 116
+      }
+    ],
+    "qiymetCedveli": [
+      {
+        "filePath": "server.js",
+        "kind": "function",
+        "line": 118,
+        "endLine": 130
+      }
+    ],
+    "mehsullariOxu": [
+      {
+        "filePath": "server.js",
+        "kind": "function",
+        "line": 132,
+        "endLine": 135
+      }
+    ],
+    "mehsullariYaz": [
+      {
+        "filePath": "server.js",
+        "kind": "function",
+        "line": 137,
+        "endLine": 146
+      }
+    ],
+    "slugYarat": [
+      {
+        "filePath": "server.js",
+        "kind": "function",
+        "line": 148,
+        "endLine": 158
+      }
+    ],
+    "jsonGonder": [
+      {
+        "filePath": "server.js",
+        "kind": "function",
+        "line": 160,
+        "endLine": 170
+      }
+    ],
+    "jsonGovdeOxu": [
+      {
+        "filePath": "server.js",
+        "kind": "function",
+        "line": 172,
+        "endLine": 195
+      }
+    ],
+    "faylGonder": [
+      {
+        "filePath": "server.js",
+        "kind": "function",
+        "line": 197,
+        "endLine": 240
+      }
+    ],
+    "adminYoludurmu": [
+      {
+        "filePath": "server.js",
+        "kind": "function",
+        "line": 242,
+        "endLine": 251
+      }
+    ],
+    "indikiVaxt": [
+      {
+        "filePath": "server.js",
+        "kind": "function",
+        "line": 253,
+        "endLine": 255
+      }
+    ],
+    "vaxtTeqdimEt": [
+      {
+        "filePath": "server.js",
+        "kind": "function",
+        "line": 257,
+        "endLine": 571
       }
     ]
   },
   "stats": {
-    "folders": 12,
-    "files": 51,
+    "folders": 14,
+    "files": 55,
     "components": 0,
     "routes": 0,
     "apiEndpoints": 0,
     "models": 0,
-    "functions": 7,
-    "configs": 2,
-    "edges": 62
+    "functions": 16,
+    "configs": 3,
+    "edges": 68
   }
 }
