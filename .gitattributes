@@ -1,0 +1,4 @@
+# GitHub bu layihəni "HTML saytı" kimi deyil, Node.js tətbiqi kimi tanısın.
+# Ocaq/oxşar platformalar repo dilinə görə runtime seçir; HTML faylları
+# statistikadan çıxarılır, ona görə əsas dil JavaScript olur.
+*.html linguist-detectable=false
