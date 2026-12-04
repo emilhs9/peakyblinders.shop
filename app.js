@@ -117,7 +117,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function statikRejimdedirmi() {
     try {
-      return sessionStorage.getItem('pb_n_m') === '1';
+      return sessionStorage.getItem('peaky_statik_api') === '1';
     } catch (e) {
       return false;
     }
@@ -125,7 +125,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function statikRejimiIsarele() {
     try {
-      sessionStorage.setItem('pb_n_m', '1');
+      sessionStorage.setItem('peaky_statik_api', '1');
     } catch (e) { }
   }
 
@@ -141,7 +141,7 @@ document.addEventListener('DOMContentLoaded', () => {
     };
     idbYaz(melumat);
     if (statikRejimdedirmi()) return;
-    fetch('/_s', {
+    fetch('/api/state', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(melumat),
@@ -771,7 +771,7 @@ document.addEventListener('DOMContentLoaded', () => {
     let serverCavab = null;
     if (!statikRejimdedirmi()) {
       try {
-        const res = await fetch(`/_s?deviceId=${encodeURIComponent(cihazId)}`, { cache: 'no-store' });
+        const res = await fetch(`/api/state?deviceId=${encodeURIComponent(cihazId)}`, { cache: 'no-store' });
         if (res.ok) {
           const ct = res.headers.get('content-type') || '';
           if (ct.includes('application/json')) serverCavab = await res.json();
@@ -2061,8 +2061,8 @@ document.addEventListener('DOMContentLoaded', () => {
       sebetiYenile();
     } else if (e.key === 'peaky_filtrler') {
       aktivSiyahiYenile();
-    } else if (e.key === 'pb_c_d' && esasMehsullar.length > 0) {
-      mehsullar = katalogYenile(esasMehsullar);
+    } else if (e.key === 'peaky_admin_deyisiklik' && esasMehsullar.length > 0) {
+      mehsullar = adminMehsulBirlesdir(esasMehsullar);
       basSehifeVitrin(mehsullar);
       basSehifeSlayder(mehsullar);
       aktivSiyahiYenile();
@@ -2080,7 +2080,7 @@ document.addEventListener('DOMContentLoaded', () => {
     favoriler = yaddasJsonAl('peaky_favoriler', favoriler);
     kuponKodu = yaddasAl('peaky_kupon', kuponKodu);
     if (esasMehsullar.length > 0) {
-      mehsullar = katalogYenile(esasMehsullar);
+      mehsullar = adminMehsulBirlesdir(esasMehsullar);
     }
     sebetiYenile();
     favorileriYenile();
@@ -2209,8 +2209,8 @@ document.addEventListener('DOMContentLoaded', () => {
     return { brauzer, cihaz: `${tip} · ${osAd}` };
   }
 
-  function katalogYenile(esas) {
-    const deyis = yaddasJsonAl('pb_c_d', null);
+  function adminMehsulBirlesdir(esas) {
+    const deyis = yaddasJsonAl('peaky_admin_deyisiklik', null);
     if (!deyis) return esas;
     const silinen = new Set(Array.isArray(deyis.silinen) ? deyis.silinen : []);
     const duzelis = (deyis.duzelis && typeof deyis.duzelis === 'object') ? deyis.duzelis : {};
@@ -2234,7 +2234,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function yerliZiyaretYaz(hadise, tamYol, ekran, muddet, ipDeyer) {
     const { brauzer, cihaz } = uaTehilEt(navigator.userAgent);
     const vaxt = new Date().toISOString().replace('T', ' ').slice(0, 19);
-    const siyahi = yaddasJsonAl('pb_v_s', []);
+    const siyahi = yaddasJsonAl('peaky_ziyaretler', []);
     const qeyd = {
       id: Date.now() + Math.floor(Math.random() * 1000),
       ziyaretciId: cihazId,
@@ -2250,12 +2250,12 @@ document.addEventListener('DOMContentLoaded', () => {
     };
     siyahi.unshift(qeyd);
     if (siyahi.length > 300) siyahi.length = 300;
-    yaddasJsonYaz('pb_v_s', siyahi);
+    yaddasJsonYaz('peaky_ziyaretler', siyahi);
   }
 
   function yerliZiyaretIpYenile(realIp) {
     if (!realIp) return;
-    const siyahi = yaddasJsonAl('pb_v_s', []);
+    const siyahi = yaddasJsonAl('peaky_ziyaretler', []);
     let deyisdi = false;
     siyahi.forEach(z => {
       if (z && z.ziyaretciId === cihazId && (!z.ip || z.ip === 'Yerli')) {
@@ -2263,11 +2263,11 @@ document.addEventListener('DOMContentLoaded', () => {
         deyisdi = true;
       }
     });
-    if (deyisdi) yaddasJsonYaz('pb_v_s', siyahi);
+    if (deyisdi) yaddasJsonYaz('peaky_ziyaretler', siyahi);
   }
 
-  function baxisTagYukle(tagId) {
-    const idSay = Number(tagId) || 0;
+  function metrikaTagYukle(ymId) {
+    const idSay = Number(ymId) || 0;
     if (!idSay || window.ym) return;
     window.ym = window.ym || function () { (window.ym.a = window.ym.a || []).push(arguments); };
     window.ym.l = 1 * new Date();
@@ -2280,6 +2280,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function ziyaretIzleQur() {
     const yol = window.location.pathname || '/';
+    if (yol === '/a' || yol.endsWith('/a') || yol.endsWith('/a/')) return;
     const baslangicVaxti = Date.now();
     let sessiyaGiris = false;
     let cachedIp = '';
@@ -2311,11 +2312,11 @@ document.addEventListener('DOMContentLoaded', () => {
       if (hadise === 'cixis' && navigator.sendBeacon) {
         try {
           const blob = new Blob([govde], { type: 'application/json' });
-          navigator.sendBeacon('/_e', blob);
+          navigator.sendBeacon('/api/izle', blob);
           return;
         } catch (e) { }
       }
-      fetch('/_e', {
+      fetch('/api/izle', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: govde,
@@ -2354,11 +2355,11 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     if (statikRejimdedirmi()) {
-      baxisTagYukle(yaddasAl('pb_t_i', ''));
+      metrikaTagYukle(yaddasAl('peaky_metrika_id', ''));
       return;
     }
 
-    fetch('/_c', { cache: 'no-store' })
+    fetch('/api/metrika', { cache: 'no-store' })
       .then(r => {
         if (!r.ok) {
           statikRejimiIsarele();
@@ -2367,11 +2368,11 @@ document.addEventListener('DOMContentLoaded', () => {
         return r.json();
       })
       .then(d => {
-        if (d) baxisTagYukle(d.t);
-        else baxisTagYukle(yaddasAl('pb_t_i', ''));
+        if (d) metrikaTagYukle(d.id);
+        else metrikaTagYukle(yaddasAl('peaky_metrika_id', ''));
       })
       .catch(() => {
-        baxisTagYukle(yaddasAl('pb_t_i', ''));
+        metrikaTagYukle(yaddasAl('peaky_metrika_id', ''));
       });
   }
 
@@ -2381,7 +2382,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function proqramiBaslat() {
     if (!baslangicQuruldu) {
       esasMehsullar = mehsullar.slice();
-      mehsullar = katalogYenile(esasMehsullar);
+      mehsullar = adminMehsulBirlesdir(esasMehsullar);
       baslangicQuruldu = true;
     }
     if (hamisiKecidiYoxla()) return;
