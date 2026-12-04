@@ -296,7 +296,12 @@ function vaxtTeqdimEt(req, res) {
 
 function marsrutIcraEt(req, res) {
   const parsed = new URL(req.url, 'http://localhost');
-  const pathname = decodeURIComponent(parsed.pathname);
+  let pathname = decodeURIComponent(parsed.pathname);
+
+  // cPanel/Passenger tətbiqi /a altında mount edibsə: /a/api/... -> /api/...
+  if (pathname === '/a/api' || pathname.startsWith('/a/api/')) {
+    pathname = pathname.slice(2);
+  }
 
   if (req.method === 'GET' && pathname === '/api/health') {
     return jsonGonder(res, 200, { ok: true, vaxt: indikiVaxt() });
@@ -380,7 +385,8 @@ function marsrutIcraEt(req, res) {
       const adOk = guvenliBeraberlik(ad, ADMIN_ISTIFADECI);
       const sifreOk = guvenliBeraberlik(sifre, ADMIN_SIFRE);
       if (!adOk || !sifreOk) return jsonGonder(res, 401, { error: 'Ad və ya şifrə yanlışdır' });
-      const token = crypto.randomBytes(24).toString('base64url');
+      const token = crypto.randomBytes(24).toString('base64')
+        .replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
       const baza = bazaOxu();
       baza.sessions[token] = indikiVaxt();
       bazaYaz(baza);
@@ -627,9 +633,32 @@ process.on('uncaughtException', (xeta) => {
   console.error(`[${indikiVaxt()}] Tutulmamış xəta:`, xeta);
 });
 
-const port = Number(process.env.PORT || 8080);
-http.createServer(vaxtTeqdimEt).listen(port, '0.0.0.0', () => {
-  console.log(`[${indikiVaxt()}] Server running on http://localhost:${port}`);
-  console.log(`Admin panel: http://localhost:${port}/a/`);
+const port = process.env.PORT || 8080;
+const reqemliPort = /^\d+$/.test(String(port));
+const server = http.createServer(vaxtTeqdimEt);
+
+server.on('error', (xeta) => {
+  console.error(`[${indikiVaxt()}] Server xətası:`, xeta);
+  if (xeta.code === 'EADDRINUSE') {
+    console.error(`Port ${port} artıq istifadədədir.`);
+  }
 });
+
+function hazirdir() {
+  if (reqemliPort) {
+    const unvan = `http://localhost:${port}`;
+    console.log(`[${indikiVaxt()}] Server running on ${unvan}`);
+    console.log(`Admin panel: ${unvan}/a/`);
+  } else {
+    console.log(`[${indikiVaxt()}] Server Passenger socket üzərində işləyir: ${port}`);
+  }
+}
+
+if (reqemliPort) {
+  // Normal VPS / Docker / PaaS
+  server.listen(Number(port), process.env.HOST || '0.0.0.0', hazirdir);
+} else {
+  // cPanel/Passenger bəzən PORT-a Unix socket yolu verir
+  server.listen(port, hazirdir);
+}
 // emilhs9

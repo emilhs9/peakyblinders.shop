@@ -1,0 +1,7 @@
+.git
+.gitignore
+.agents
+node_modules
+store_data.json
+deploy
+*.log

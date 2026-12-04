@@ -249,7 +249,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   async function sessiyaniYoxla() {
     try {
-      const r = await fetch('/api/a/yoxla', { cache: 'no-store' });
+      const r = await fetch('/a/api/a/yoxla', { cache: 'no-store' });
       const ct = r.headers.get('content-type') || '';
       if (r.ok && ct.includes('application/json')) {
         const d = await r.json();
@@ -275,7 +275,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       if (!statikRejim) {
         try {
-          const r = await fetch('/api/a/giris', {
+          const r = await fetch('/a/api/a/giris', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ ad, sifre })
@@ -313,7 +313,7 @@ document.addEventListener('DOMContentLoaded', () => {
     cixisBtn.addEventListener('click', async () => {
       try { sessionStorage.removeItem('peaky_admin_statik'); } catch (e) { }
       if (!statikRejim) {
-        await fetch('/api/a/cixis', { method: 'POST' }).catch(() => { });
+        await fetch('/a/api/a/cixis', { method: 'POST' }).catch(() => { });
       }
       ekraniDeyis(false);
     });
@@ -379,7 +379,7 @@ document.addEventListener('DOMContentLoaded', () => {
   async function mehsullariYukle() {
     if (!statikRejim) {
       try {
-        const r = await fetch('/api/a/mehsullar', { cache: 'no-store' });
+        const r = await fetch('/a/api/a/mehsullar', { cache: 'no-store' });
         if (r.status === 401) {
           ekraniDeyis(false);
           return;
@@ -453,7 +453,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (silBtn) {
         const id = silBtn.getAttribute('data-sil');
         if (!statikRejim) {
-          const r = await fetch(`/api/a/mehsul?id=${encodeURIComponent(id)}`, { method: 'DELETE' });
+          const r = await fetch(`/a/api/a/mehsul?id=${encodeURIComponent(id)}`, { method: 'DELETE' });
           if (r.ok) {
             bildiris('Məhsul silindi');
             await mehsullariYukle();
@@ -494,7 +494,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       if (!statikRejim) {
-        const r = await fetch('/api/a/mehsul', {
+        const r = await fetch('/a/api/a/mehsul', {
           method: id ? 'PUT' : 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(payload)
@@ -725,7 +725,7 @@ document.addEventListener('DOMContentLoaded', () => {
   async function ziyaretleriYukle() {
     if (!statikRejim) {
       try {
-        const r = await fetch('/api/a/ziyaretler', { cache: 'no-store' });
+        const r = await fetch('/a/api/a/ziyaretler', { cache: 'no-store' });
         if (r.status === 401) {
           ekraniDeyis(false);
           return;
@@ -762,7 +762,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (ziyaretTemizle) {
     ziyaretTemizle.addEventListener('click', async () => {
       if (!statikRejim) {
-        const r = await fetch('/api/a/ziyaretler', { method: 'DELETE' });
+        const r = await fetch('/a/api/a/ziyaretler', { method: 'DELETE' });
         if (r.ok) {
           bildiris('Ziyarət qeydləri təmizləndi');
           ziyaretleriYukle();
@@ -782,7 +782,7 @@ document.addEventListener('DOMContentLoaded', () => {
       e.preventDefault();
       const val = document.getElementById('metrikaIdGiris').value.replace(/[^0-9]/g, '').slice(0, 20);
       if (!statikRejim) {
-        const r = await fetch('/api/a/ayar', {
+        const r = await fetch('/a/api/a/ayar', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ yandexMetrikaId: val })
